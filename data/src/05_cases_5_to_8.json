@@ -1,0 +1,471 @@
+[
+  {
+    "rank": 5,
+    "id": "case_05_practice_and_learning",
+    "fileSlug": "05_2024.6_社会实践与学术学习并重_二元共生思辨型",
+    "exam": "2024年6月 · 卷二真题",
+    "shortTitle": "社会实践与学术学习",
+    "title": "社会实践与学术学习同等重要",
+    "freqBadge": "TOP 05 · 二元并重必会范式",
+    "typeTag": "观点阐述 · 二元共生防单边倒",
+    "skeleton": "骨架 C · 二元共生 + 让步融合",
+    "corpusBridge": "调用《WritingStudio》TOP 03 大学教育与职业发展 + TOP 01 独立学习：complementary rather than competing / conceptual rigor / empirical testing / holistic development",
+    "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay commenting on the statement \"Social practice and academic learning are equally important for college students.\" You can cite examples to illustrate your point. You should write at least 150 words but no more than 200 words.",
+    "fourCuts": {
+      "scope": "social practice（社会实践）≡ academic learning（学术学习）× college students（大学生）。核心是“二者并重、彼此成就”。",
+      "relation": "equally important（等重互补）→ 必须用骨架 C！既不能踩低课堂理论，也不能把社会实践当成可有可无的课外消遣。",
+      "hiddenTask": "① 学术学习赋予什么不可替代的能力？② 社会实践弥补了课堂的什么盲区？③ 偏废任何一方会有什么后果？④ 大学生如何平衡整合二者？",
+      "corpusMapping": "联动【TOP 03 大学教育】与【TOP 01 独立学习】，提取 conceptual rigor、real-world ambiguity、civic empathy、holistic growth。",
+      "fatalTrap": "❌ 写成“死读书没用，社会实践比课堂学习重要得多”（直接违背 equally important！）；或两段各夸各的、完全不写二者如何相互赋能。",
+      "goldenThesis": "✅ 学术学习构筑思维深度与理论底盘，社会实践提供现实检验与协作历练；二者不是争夺时间的对手，而是托举全面成长的双翼。"
+    },
+    "threeMinOutline": [
+      "P1（~50词）：指出校园常见误区（常把专业学习与社会实践看作零和竞争）→ 明确立场：二者相辅相成（complementary rather than competing），缺一不可。",
+      "P2（~102词）：前半段论证学术学习的独特价值（系统框架+批判分析）→ Yet theory divorced from reality... 自然桥接至社会实践的价值（在复杂真实情境中检验认知、锻造沟通与共情）→ 点破单边偏废的双向风险（只读不练变空谈，只练不读缺后劲）。",
+      "P3（~46词）：高校优化学分/实践嵌入机制 + 学生带着专业问题进实践、带着实践反思回课堂 → 凝练收束。"
+    ],
+    "paragraphs": [
+      {
+        "label": "第一段 · 破除零和误区 + 二元共生定调",
+        "sentences": [
+          {
+            "role": "破除常见误区",
+            "roleType": "explain",
+            "en": "On many university campuses, academic study and social practice are mistakenly treated as rivals competing for students' limited time.",
+            "zh": "在许多大学校园里，学术学习与社会实践常常被误当成争夺学生有限时间的对手。",
+            "mentorNote": "没有给强制首句时，直接用“破除校园真实误区”切入，比“As we all know, both are important”高出两个档次！"
+          },
+          {
+            "role": "破题定调·Thesis",
+            "roleType": "thesis",
+            "en": "In reality, the two are deeply complementary: classroom scholarship equips undergraduates with intellectual rigor, while hands-on engagement transforms abstract knowledge into lived wisdom.",
+            "zh": "事实上，二者高度互补：课堂治学赋予本科生思维严谨性，而社会实践则将抽象知识转化为鲜活智慧。",
+            "mentorNote": "【高光位 ①】冒号后用对称结构同时精准界定双方不可替代的定位，一眼锁定 equally important！"
+          }
+        ]
+      },
+      {
+        "label": "第二段 · 双方不可替代性 + 偏废风险反证",
+        "sentences": [
+          {
+            "role": "PEEL·学术学习价值",
+            "roleType": "point",
+            "en": "Academic learning forms the indispensable cognitive foundation of higher education.",
+            "zh": "学术学习构成了高等教育不可或缺的认知基石。",
+            "mentorNote": "先稳稳托住 academic learning，绝不贬低理论价值。"
+          },
+          {
+            "role": "PEEL·机理展开",
+            "roleType": "explain",
+            "en": "Through systematic reading, analytical reasoning, and disciplined inquiry, students acquire the conceptual lenses needed to diagnose complex issues rather than react merely to surface appearances.",
+            "zh": "通过系统阅读、分析推理与严谨探究，学生获得了剖析复杂问题所需的理论视角，而不至于只停留在表面现象上。",
+            "mentorNote": "conceptual lenses（理论透镜）形象又学术，把“读书到底有什么用”讲得入木三分。"
+          },
+          {
+            "role": "语义桥接·转向实践",
+            "roleType": "cohesion",
+            "en": "Yet theory sealed inside lecture halls inevitably meets its limits when confronted with real-world ambiguity.",
+            "zh": "然而，被封闭在教室里的理论一旦面对现实世界的复杂与不确定性，便不可避免地显露局限。",
+            "mentorNote": "【连贯绝招】用 Yet theory sealed inside lecture halls 自然承上启下，完美引出社会实践为何同样不可替代！"
+          },
+          {
+            "role": "PEEL·实践独特价值",
+            "roleType": "evidence",
+            "en": "Whether through community volunteering, field surveys, or corporate internships, social practice exposes students to diverse perspectives, tests textbook assumptions, and cultivates empathy and teamwork that exams can scarcely measure.",
+            "zh": "无论是社区志愿服务、田野调研还是企业实习，社会实践都能让学生接触多元视角、检验书本假设，并锤炼出考试难以衡量的共情力与团队协作力。",
+            "mentorNote": "三连当代大学生实践微场景 + 三连并列动词（exposes / tests / cultivates），画面充实且节奏极佳。"
+          },
+          {
+            "role": "双向反证亮点",
+            "roleType": "concede",
+            "en": "Neglecting either side carries clear costs: study without practice risks drifting into sterile abstraction, whereas practice without reflection easily stalls at repetitive trial and error.",
+            "zh": "忽视任何一方都要付出清晰代价：只学不练容易滑向空洞玄谈，而只练不思则易停留在低水平重复试错。",
+            "mentorNote": "【高光位 ②】堪称 14 分神句！对称呈现偏废 A 与偏废 B 的双向后果，把 equally important 证得铁板一块！"
+          }
+        ]
+      },
+      {
+        "label": "第三段 · 知行互嵌落地 + 升华收束",
+        "sentences": [
+          {
+            "role": "机制与个人融合",
+            "roleType": "action",
+            "en": "Achieving this balance calls for purposeful integration rather than mechanical scheduling.",
+            "zh": "实现这种平衡需要的不是机械地均分时间，而是有意识地让二者彼此融合。",
+            "mentorNote": "this balance 回指全文主轴，提出“融合优于机械分割”的深刻洞见。"
+          },
+          {
+            "role": "具体落地方式",
+            "roleType": "action",
+            "en": "Universities should embed credit-bearing service learning and research fieldwork into curricula, while students ought to bring real-world questions back into classrooms to deepen their study.",
+            "zh": "高校应将计入学分的实践课程与实地调研融入培养方案，而学生则应带着现实中的真问题回到课堂，反哺专业钻研。",
+            "mentorNote": "“带着真问题回课堂”把理论与实践的闭环彻底打通！"
+          },
+          {
+            "role": "收束升华",
+            "roleType": "close",
+            "en": "Only when intellectual depth and social engagement reinforce each other can higher education nurture truly well-rounded citizens.",
+            "zh": "唯有当思想深度与社会历练相互滋养时，高等教育方能培育出真正全面发展的公民。",
+            "mentorNote": "【高光位 ③】Only when ... can ... 倒装收束，reinforce each other 精准收合“二元共生”主题！"
+          }
+        ]
+      }
+    ],
+    "cohesionXray": [
+      "对称双线贯通：rivals → deeply complementary → intellectual rigor vs. lived wisdom → study without practice vs. practice without reflection → intellectual depth and social engagement reinforce each other。",
+      "丝滑转折：从学术学习过渡到社会实践，不用 On the other hand，而用语义桥接句 Yet theory sealed inside lecture halls inevitably meets its limits...，高级感爆棚。"
+    ]
+  },
+  {
+    "rank": 6,
+    "id": "case_06_friendly_discussion",
+    "fileSlug": "06_2023.6_分歧与友好理性讨论_观点思辨让步型",
+    "exam": "2023年6月 · 卷二真题",
+    "shortTitle": "分歧与友好理性讨论",
+    "title": "面对不同意见通过友好讨论与理性论证达成共识",
+    "freqBadge": "TOP 06 · 思辨与让步反驳核心样本",
+    "typeTag": "给定首句 · 思辨沟通 + 价值厘清",
+    "skeleton": "骨架 C · 破除对抗 + 建设性共识",
+    "corpusBridge": "调用《WritingStudio》TOP 04 人际沟通与团队亲情：constructive dialogue / psychological safety / echo chambers / mutual respect / common ground",
+    "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"When faced with differing opinions, we should try to reach agreement through friendly discussion and reasonable argument.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
+    "fourCuts": {
+      "scope": "differing opinions（意见分歧）× friendly discussion（友好讨论）+ reasonable argument（理性论证）→ reach agreement（达成共识）。",
+      "relation": "态度（friendly）与方法（reasonable）双轮驱动，缺一不可！",
+      "hiddenTask": "① 为什么情绪对抗解决不了分歧？② “友好”与“理性”各自在化解分歧中起什么作用？③ 澄清误区：友好讨论不是和稀泥、放弃原则！",
+      "corpusMapping": "调用【TOP 04 人际沟通】的 constructive dialogue、psychological safety、bridge divides、seek common ground，联动【TOP 02 科技AI】的 online polarization。",
+      "fatalTrap": "❌ 写成低幼道德说教“好朋友不应该吵架，要互相谦让”，完全忽略 reasonable argument（基于证据与逻辑的理性论证）。",
+      "goldenThesis": "✅ 观点分歧本身并非进步的障碍，情绪化的彼此攻讦才是；以友好守护心理安全、以理性依托证据交锋，才能把分歧锻造成更周全的共识。"
+    },
+    "threeMinOutline": [
+      "P1（~52词）：原样抄首句 → 锚定当今舆论极化背景 → Thesis：分歧本身并不可怕，以尊重和理性驾驭分歧反而能催生更佳决策。",
+      "P2（~98词）：拆解双要素——① 情绪化争吵让人陷入防御姿态（defensive posture），而友好讨论营造心理安全；② Coupled with reasonable argument 自然接入理性论证（摆事实、照见盲区）→ ③ Admittedly 让步澄清“友好讨论绝非无原则附和，而是对事不对人”。",
+      "P3（~46词）：日常践行（先倾听再回应、区分观点与人格）→ 凝练收束。"
+    ],
+    "paragraphs": [
+      {
+        "label": "第一段 · 舆论极化背景 + 思辨定调",
+        "sentences": [
+          {
+            "role": "照抄给定首句",
+            "roleType": "prompt",
+            "en": "When faced with differing opinions, we should try to reach agreement through friendly discussion and reasonable argument.",
+            "zh": "当面对不同意见时，我们应当努力通过友好讨论与理性论证达成共识。",
+            "mentorNote": "一字不差照抄给定首句。"
+          },
+          {
+            "role": "当代语境切入",
+            "roleType": "explain",
+            "en": "In an era when online exchanges frequently degenerate into hostile name-calling, this principle carries renewed urgency.",
+            "zh": "在网络交流动辄沦为充满敌意的互相贴标签与辱骂的时代，这一原则具有全新的紧迫意义。",
+            "mentorNote": "用 this principle 精准回指首句理念，借“网络戾气”瞬间把人际沟通题拉出时代感！"
+          },
+          {
+            "role": "破题定调·Thesis",
+            "roleType": "thesis",
+            "en": "Disagreement itself rarely harms cooperation; rather, it is defensive hostility that blocks mutual understanding and sound judgment.",
+            "zh": "分歧本身很少损害合作；真正阻碍相互理解与明智判断的，是充满防备的敌意。",
+            "mentorNote": "【高光位 ①】点破本质矛盾（Disagreement vs. defensive hostility），思想成熟度瞬间飙升！"
+          }
+        ]
+      },
+      {
+        "label": "第二段 · 拆清“友好”与“理性”双引擎 + 澄清“和稀泥”误区",
+        "sentences": [
+          {
+            "role": "PEEL·“友好”的机理",
+            "roleType": "point",
+            "en": "Friendly discussion matters first because it creates the psychological safety required for honest exchange.",
+            "zh": "友好讨论之所以居首，是因为它能营造坦诚交流所需的心理安全感。",
+            "mentorNote": "绝不说“友好让人开心”，而是用 psychological safety（心理安全感）精准点出沟通心理学核心机制！"
+          },
+          {
+            "role": "反面机理对比",
+            "roleType": "explain",
+            "en": "When conversations turn aggressive, participants focus on protecting their ego rather than testing their ideas, turning solvable disputes into lasting deadlocks.",
+            "zh": "一旦对话变得咄咄逼人，参与者就会忙于维护自尊而非检验观点，把原本可解的分歧拖入持久僵局。",
+            "mentorNote": "protecting their ego rather than testing their ideas 一针见血，把“吵架为什么没用”说透了。"
+          },
+          {
+            "role": "语义桥接·“理性”的机理",
+            "roleType": "cohesion",
+            "en": "Coupled with reasonable argument, however, respectful dialogue transforms clashing views into sharper collective insight.",
+            "zh": "然而，当尊重的对话与理性论证相结合时，碰撞的观点便能转化为更敏锐的集体洞见。",
+            "mentorNote": "【连贯绝招】过去分词 Coupled with reasonable argument 一句把“友好”与“理性”拧成一股绳，精准回应题干双关键词！"
+          },
+          {
+            "role": "当代团队微案例",
+            "roleType": "evidence",
+            "en": "In academic seminars or workplace teams, weighing verifiable evidence and questioning hidden assumptions often uncovers blind spots that a single mind would overlook.",
+            "zh": "在学术研讨或职场团队中，权衡可核查的证据并审视隐含假设，往往能揭露单个人容易忽视的盲区。",
+            "mentorNote": "学术研讨+职场团队微场景，具体、现代、绝不幼稚。"
+          },
+          {
+            "role": "让步反驳亮点",
+            "roleType": "concede",
+            "en": "Admittedly, prioritizing civility does not mean sacrificing principles for superficial harmony; instead, it means challenging flawed claims rigorously while treating the speaker with dignity.",
+            "zh": "诚然，重视文明友善并不意味着为了表面一团和气而牺牲原则；相反，它意味着严厉审视有缺陷的论点，同时给予发言者应有的尊严。",
+            "mentorNote": "【高光位 ②】全篇最高光的思辨句！把“对事不对人”翻译成极具哲学质感的 challenging flawed claims rigorously while treating the speaker with dignity！"
+          }
+        ]
+      },
+      {
+        "label": "第三段 · 沟通习惯落地 + 凝练收束",
+        "sentences": [
+          {
+            "role": "具体沟通动作",
+            "roleType": "action",
+            "en": "Cultivating such constructive dialogue starts with disciplined listening—seeking to understand an opposing view accurately before rushing to refute it, and grounding counterarguments in facts rather than emotion.",
+            "zh": "培养这种建设性对话始于有节制的倾听——在急于反驳前先准确理解对方立场，并以事实而非情绪支撑反论。",
+            "mentorNote": "such constructive dialogue 摘要回指全文，两条动作（先理解再反驳 + 以事实立论）极具实操感。"
+          },
+          {
+            "role": "收束升华",
+            "roleType": "close",
+            "en": "By uniting warmth with reason, we turn inevitable differences into bridges toward wiser consensus.",
+            "zh": "将温和与理性融为一体，我们便能把不可避免的分歧化作通向更明智共识的桥梁。",
+            "mentorNote": "【高光位 ③】uniting warmth with reason 完美呼应 friendly discussion & reasonable argument，收尾如诗般干净！"
+          }
+        ]
+      }
+    ],
+    "cohesionXray": [
+      "核心双词闭环：首句 friendly + reasonable → 中段 psychological safety + verifiable evidence → 尾句 warmth + reason，全程无一字跑偏。",
+      "连贯胶水：this principle → Friendly discussion → Coupled with reasonable argument → such constructive dialogue，全篇零 Firstly/Secondly。"
+    ]
+  },
+  {
+    "rank": 7,
+    "id": "case_07_urban_nature",
+    "fileSlug": "07_2026.6_城市化与热爱自然_跨主题语料联动型",
+    "exam": "2026年6月 · 卷二真题",
+    "shortTitle": "城市化与热爱自然",
+    "title": "城市化背景下城市居民培养对自然的热爱",
+    "freqBadge": "TOP 07 · 跨主题联动高分示范",
+    "typeTag": "给定首句 · 生态 + 心理跨库拼装",
+    "skeleton": "骨架 A · 身心价值 + 生态内驱 + 城市落地",
+    "corpusBridge": "跨库联动《WritingStudio》TOP 07 城市化环保 + TOP 06 心理健康：concrete jungle / restore mental tranquility / ecological stewardship / urban green corridors",
+    "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"With the trend of urbanization, it is vitally important for city residents to develop a stronger love for nature.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
+    "fourCuts": {
+      "scope": "urbanization（城市化语境）× city residents（城市居民）× love for nature（对自然的情感热爱）。",
+      "relation": "vitally important（强价值深化）+ 隐含因果：城市化越快、钢筋水泥越密，越容易割裂人与自然，因而越需主动培养热爱。",
+      "hiddenTask": "① 城市居民培养“对自然的热爱”对自己有什么好处（疗愈高压焦虑）？② 对地球与城市可持续发展有什么深层意义（从热爱生发出持久环保自觉）？③ 城市与居民如何重构自然连接？",
+      "corpusMapping": "演示“跨主题抽词伙”绝技：一半抽【TOP 06 心理健康】（alleviate chronic stress / digital fatigue），一半抽【TOP 07 环保生态】（ecological stewardship / green corridors）！",
+      "fatalTrap": "❌ 机械套用“环保污染模板”（工厂排废气、海洋塑料），通篇不提 city residents 的心理感受和 love for nature 的情感内驱力。",
+      "goldenThesis": "✅ 在高密度城市生活中重拾对自然的热爱，既是抚平现代焦虑的良药，更是把生态保护从被动合规转化为内在自觉的源头活水。"
+    },
+    "threeMinOutline": [
+      "P1（~52词）：原样抄首句 → 指出高密度建筑与屏幕隔绝了人与自然的日常接触 → Thesis：培养对自然的热爱兼具“身心疗愈”与“生态内驱”双重价值。",
+      "P2（~98词）：微观层面（心理健康联动：绿地与自然节律缓解焦虑与数字疲劳）→ Beyond personal restoration 过渡至宏观层面（生态联动：人只会真心守护自己热爱的东西，唯有热爱才能让低碳环保持久）→ 轻度让步：城市现代化与自然并非零和博弈。",
+      "P3（~48词）：市政规划（口袋公园/绿道）+ 居民微行动（周末徒步、社区园艺、减少一次性消耗）→ Only when ... can ... 倒装收尾。"
+    ],
+    "paragraphs": [
+      {
+        "label": "第一段 · 城市疏离痛点 + 双重价值立意",
+        "sentences": [
+          {
+            "role": "照抄给定首句",
+            "roleType": "prompt",
+            "en": "With the trend of urbanization, it is vitally important for city residents to develop a stronger love for nature.",
+            "zh": "随着城市化趋势的发展，城市居民培养对大自然更深厚的热爱至关重要。",
+            "mentorNote": "准确照抄给定首句，注意 urbanization 拼写。"
+          },
+          {
+            "role": "城市化语境锚定",
+            "roleType": "explain",
+            "en": "While sprawling skylines and dense transit networks bring undeniable convenience, life inside concrete jungles increasingly insulates urbanites from seasonal rhythms and living ecosystems.",
+            "zh": "尽管林立的高楼与密集的交通网带来了无可否认的便利，但钢筋水泥丛林中的生活正日益将城市居民与四季节律和鲜活生态隔离开来。",
+            "mentorNote": "先用 While 客观肯定城市化便利（绝不极端批判城市！），再用 insulates urbanites from... 精准引出“自然缺失”痛点。"
+          },
+          {
+            "role": "破题定调·Thesis",
+            "roleType": "thesis",
+            "en": "Rekindling an emotional bond with nature is therefore vital not only for healing urban stress, but also for sustaining environmental stewardship.",
+            "zh": "因此，重燃与自然的情感纽带，不仅对抚平城市压力至关重要，更是维系生态守护的关键所在。",
+            "mentorNote": "【高光位 ①】emotional bond with nature 精准承接 love for nature，not only ... but also ... 一句预告跨主题双翼（心理 + 生态）！"
+          }
+        ]
+      },
+      {
+        "label": "第二段 · 心理疗愈（微观）+ 生态内驱（宏观）+ 城市自然共生让步",
+        "sentences": [
+          {
+            "role": "PEEL·心理疗愈维度",
+            "roleType": "point",
+            "en": "At the individual level, regular contact with natural spaces acts as an irreplaceable antidote to modern burnout.",
+            "zh": "在个人层面，经常接触自然空间是缓解现代倦怠无可替代的解药。",
+            "mentorNote": "antidote to modern burnout（现代倦怠的解药）地道而凝练，跨主题借力心理健康语料！"
+          },
+          {
+            "role": "PEEL·机理印证",
+            "roleType": "explain",
+            "en": "Surrounded daily by traffic noise and glowing screens, city dwellers experience measurable drops in anxiety and mental fatigue even after brief walks through wooded parks or riverside trails.",
+            "zh": "每日置身于交通喧嚣与电子屏幕之中，城市居民哪怕只是在林荫公园或滨水步道短暂漫步，焦虑与精神疲惫也会显著下降。",
+            "mentorNote": "分词短语 Surrounded daily by... 简洁交代城市高压，wooded parks / riverside trails 画面极贴近现实生活。"
+          },
+          {
+            "role": "语义递进·生态内驱",
+            "roleType": "cohesion",
+            "en": "Beyond personal restoration, genuine affection for the natural world supplies the deepest motivation for ecological protection.",
+            "zh": "在个人身心修复之外，对自然界发自内心的热爱为生态保护提供了最深层的内生动力。",
+            "mentorNote": "【连贯绝招】Beyond personal restoration 摘要概括前两句的身心疗愈，丝滑升华到生态保护的深层哲学！"
+          },
+          {
+            "role": "核心因果深化",
+            "roleType": "evidence",
+            "en": "Regulations and fines can enforce basic compliance, yet people truly protect what they cherish—translating appreciation for urban trees and clean waterways into lasting low-carbon habits.",
+            "zh": "法规与罚款固然能维持基本合规，但人们唯有真心珍视才会由衷守护——从而把对城市林木与清澈水系的喜爱转化为持久的低碳习惯。",
+            "mentorNote": "绝妙的因果桥！精准回答了“为什么题目说的是 love for nature，而不仅仅是 obey environmental laws”！"
+          },
+          {
+            "role": "轻度让步平衡",
+            "roleType": "concede",
+            "en": "Admittedly, urban growth inevitably alters physical landscapes; yet thoughtful planning proves that bustling cities and thriving greenery need not be mutually exclusive.",
+            "zh": "诚然，城市扩张不可避免地改变原有地貌；然而精心的规划证明，繁华都市与盎然绿意绝非水火不容。",
+            "mentorNote": "【高光位 ②】破除“城市化与自然必然对立”的狭隘认知，自然引出尾段的城市规划对策！"
+          }
+        ]
+      },
+      {
+        "label": "第三段 · 市政规划 + 居民日常双落地",
+        "sentences": [
+          {
+            "role": "双主体对策",
+            "roleType": "action",
+            "en": "Nurturing this connection thus demands both civic vision and everyday participation: planners should weave accessible pocket parks and green corridors into neighborhoods, while residents can step away from screens to explore local trails or tend balcony gardens.",
+            "zh": "培育这种联系既需要城市规划者的远见，也离不开居民的日常参与：规划者应将触手可及的口袋公园与绿色廊道织入社区，而居民则可暂别屏幕，走近本地步道或照料阳台绿植。",
+            "mentorNote": "this connection 摘要回指，pocket parks（口袋公园）与 green corridors（绿道）是当代城市规划超高分地道热词！"
+          },
+          {
+            "role": "倒装收束亮点",
+            "roleType": "close",
+            "en": "Only when cities embrace nature as a living partner rather than a distant backdrop can urban life remain both prosperous and humane.",
+            "zh": "唯有当城市将自然拥抱为鲜活的伙伴而非遥远的背景板时，都市生活方能兼具繁荣与温度。",
+            "mentorNote": "【高光位 ③】Only when ... can ... 倒装 + living partner vs. distant backdrop 精彩对照，prosperous and humane 完美收尾！"
+          }
+        ]
+      }
+    ],
+    "cohesionXray": [
+      "跨主题无缝缝合：把 TOP 06（心理健康：burnout / mental fatigue）与 TOP 07（生态环保：ecological protection / low-carbon habits）用 Beyond personal restoration 一句无痕缝合成一篇浑然天成的高分文！",
+      "关键词神扣题：全文紧扣“热爱（affection / cherish）”是环保的内驱力，绝不落入干巴巴的环保政策俗套。"
+    ]
+  },
+  {
+    "rank": 8,
+    "id": "case_08_quote_and_survey",
+    "fileSlug": "08_2025.12_微笑是最短距离与感恩调查_哲理调查兜底型",
+    "exam": "2025年12月 · 卷二（名言）& 卷一（调查）双兜底",
+    "shortTitle": "名言哲理与调查类兜底",
+    "title": "名言“微笑是人与人之间最短的距离”（附调查类《感恩父母》破题范式）",
+    "freqBadge": "TOP 08 · 防突袭保命双兜底",
+    "typeTag": "名言破喻为实 + 调查归因建议",
+    "skeleton": "骨架 C（破喻双层展开）+ 调查三步保底法",
+    "corpusBridge": "调用《WritingStudio》TOP 10 名言哲理 + TOP 04 人际沟通与团队亲情：unspoken goodwill / dissolve defensiveness / social trust / sincere empathy",
+    "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay commenting on the saying \"A smile is the shortest distance between two people.\" You can cite examples to illustrate your point. You should write at least 150 words but no more than 200 words.",
+    "fourCuts": {
+      "scope": "名言比喻解码：a smile ≠ 嘴角上扬肌肉运动，而是“无声的善意与共情（unspoken goodwill & approachability）”；shortest distance = 跨越戒备与隔阂的快捷桥梁。",
+      "relation": "由表象（微小善意姿态）→ 深层效应（建立信任、润滑协作、温暖社会），并加一句辩证限定（微笑源于真诚尊重，而非虚伪敷衍）。",
+      "hiddenTask": "名言题三大必答步：① 首段必须“破喻为实”（绝不围着原话空转）；② 中段从个人日常与职场/公共社会双层展开；③ 尾段落脚到具体微习惯。",
+      "corpusMapping": "调用【TOP 10 名言哲理】破喻句型 + 【TOP 04 人际沟通】dissolve awkwardness、foster instant trust、mutual respect。",
+      "fatalTrap": "❌ ① 首段把名言换词抄三遍空喊“非常有道理”；② 跑偏去写“微笑有益身体健康、减少皱纹”，丢掉 between two people（人际距离）核心！",
+      "goldenThesis": "✅ 这句隽永格言道破了人际联结的真谛：一个真诚的微笑是跨越戒备、传递善意与迅速建立信任的最低成本桥梁。"
+    },
+    "threeMinOutline": [
+      "P1（~50词）：精准引述名言 → 立刻“破喻为实”（微笑 = 善意与平易近人的无声信号，最短距离 = 迅速消融情感壁垒）→ 点明在疏离的现代社会中弥足珍贵。",
+      "P2（~98词）：微观层面（校园/日常：化解陌生拘谨、传递接纳信号）→ Beyond private encounters 过渡至宏观职场与公共空间（润滑跨文化与团队协作）→ Admittedly 让步界定（微笑不是迎合或伪装，真诚尊重才是底色）。",
+      "P3（~48词）：落脚日常微行（抬头离开屏幕、主动给予温和目光与真诚微笑）→ 隽永凝练收束。"
+    ],
+    "paragraphs": [
+      {
+        "label": "第一段 · 引述原句 + 一步“破喻为实”",
+        "sentences": [
+          {
+            "role": "精准引述+破喻",
+            "roleType": "prompt",
+            "en": "The timeless saying that \"a smile is the shortest distance between two people\" captures a profound truth about human connection.",
+            "zh": "“微笑是人与人之间最短的距离”这句历久弥新的格言，道破了人际联结的一条深刻真理。",
+            "mentorNote": "名言题优雅开篇：用同位语从句自然嵌入原话，立刻定位到核心主题域 human connection。"
+          },
+          {
+            "role": "解码比喻·立意",
+            "roleType": "thesis",
+            "en": "Far more than a fleeting facial expression, a genuine smile acts as an unspoken signal of goodwill and empathy that dissolves emotional barriers faster than elaborate words ever could.",
+            "zh": "真诚的微笑远不止是转瞬即逝的面部表情，而是一种无声的善意与共情信号，它消融情感壁垒的速度远非华丽辞藻可比。",
+            "mentorNote": "【高光位 ①】教科书级“破喻为实”！把 smile 精准解码成 unspoken signal of goodwill and empathy，把 shortest distance 落地成 dissolves emotional barriers！"
+          }
+        ]
+      },
+      {
+        "label": "第二段 · 微观破冰 → 宏观协作 → 真诚边界让步",
+        "sentences": [
+          {
+            "role": "PEEL·微观人际机理",
+            "roleType": "point",
+            "en": "In everyday life, this simple gesture lowers social defensiveness and lays the groundwork for instant trust.",
+            "zh": "在日常生活中，这一简单姿态能够卸下社交防备，为即刻建立信任奠定基础。",
+            "mentorNote": "this simple gesture 摘要回指，精准解释微笑发挥作用的心理学机理（lowers social defensiveness）。"
+          },
+          {
+            "role": "现代微场景落地",
+            "roleType": "evidence",
+            "en": "For a freshman entering an unfamiliar dormitory or a newcomer joining a busy office, a warm, welcoming smile immediately replaces quiet anxiety with a sense of belonging.",
+            "zh": "对于初入陌生宿舍的新生或刚加入忙碌办公室的新人而言，一个温暖友善的微笑立刻就能把隐秘的不安化作归属感。",
+            "mentorNote": "大学生宿舍新生 + 职场新人两个极其鲜活的微场景，比编造虚假名人故事高级一万倍！"
+          },
+          {
+            "role": "语义递进·公共与跨文化",
+            "roleType": "cohesion",
+            "en": "Beyond private encounters, such approachable warmth also lubricates teamwork and bridges cultural divides.",
+            "zh": "在私人交往之外，这种平易近人的温情同样能润滑团队协作并跨越文化鸿沟。",
+            "mentorNote": "【连贯绝招】Beyond private encounters + such approachable warmth 摘要回指，把视野顺滑拉升到公共协作与跨文化沟通！"
+          },
+          {
+            "role": "宏观展开解释",
+            "roleType": "explain",
+            "en": "Even when language or background differs, a friendly demeanor communicates respect and invites open cooperation rather than guarded competition.",
+            "zh": "即便语言或背景各异，友善的举止也能传递尊重，激发开放合作而非戒备竞争。",
+            "mentorNote": "紧扣“距离”的隐喻——连语言和文化距离都能缩短，论证张力拉满。"
+          },
+          {
+            "role": "让步反驳亮点",
+            "roleType": "concede",
+            "en": "Admittedly, a forced smile cannot mask insincerity or resolve deep conflicts on its own; yet when paired with genuine respect, it opens the very door through which honest dialogue begins.",
+            "zh": "诚然，勉强挤出的笑容无法掩盖虚伪，也不能独自化解深层矛盾；然而当它与真诚尊重相伴时，便推开了通往坦诚对话的第一扇门。",
+            "mentorNote": "【高光位 ②】拒绝鸡汤化！用一句极其清醒的让步界定（不神话微笑，把它定位于“推开坦诚对话之门”）直接封神！"
+          }
+        ]
+      },
+      {
+        "label": "第三段 · 当代生活微行动 + 隽永收尾",
+        "sentences": [
+          {
+            "role": "生活微行落地",
+            "roleType": "action",
+            "en": "In a fast-paced digital age where people routinely retreat behind phone screens, choosing to look up and offer a sincere smile to classmates, colleagues, or service workers costs nothing yet enriches daily life immensely.",
+            "zh": "在人们习惯性躲在手机屏幕后的快节奏数字时代，选择抬起头向同学、同事或服务人员报以真诚微笑，分文不费却极大丰盈日常生活。",
+            "mentorNote": "精准扣回当代手机低头族痛点，把哲理拉回触手可及的日常微行。"
+          },
+          {
+            "role": "收束升华",
+            "roleType": "close",
+            "en": "Ultimately, it is through these small acts of everyday kindness that strangers become allies and distant hearts grow close.",
+            "zh": "归根结底，正是通过这些细微的日常善意，陌生人化作同行者，疏离的心灵得以彼此贴近。",
+            "mentorNote": "【高光位 ③】It is through ... that ... 强调句收束，distant hearts grow close 优雅回扣标题 shortest distance！"
+          }
+        ]
+      }
+    ],
+    "cohesionXray": [
+      "名言破喻三步完美示范：解码隐喻（unspoken signal of goodwill）→ 微观校园/职场 + 宏观跨文化双层展开 → 真诚边界让步 → 抬眼离屏微行动收尾。",
+      "首尾金环：shortest distance → dissolves emotional barriers → bridges cultural divides → distant hearts grow close。"
+    ],
+    "extraBonus": {
+      "title": "【附赠保底】若撞上“调查现象 / 书信建议类”（如 2025.12 卷一《很多大学生从未向父母说谢谢》）怎么办？",
+      "steps": [
+        "① 第 1 段（概要+破题，~45词）：1 句客观概括调查核心发现（如 A recent survey reveals a striking paradox: while most college students deeply cherish their parents, remarkably few have ever voiced a simple 'thank you'.），切忌照抄一堆杂乱百分比！紧接 1 句指出其背后折射出的情感表达习惯问题。",
+        "② 第 2 段（深挖原因，~95词）：用 PEEL 拆清 2 个真实原因——文化含蓄（Chinese cultural reserve favors quiet action over verbal affection）+ 习惯性习以为常（taking parental sacrifice for granted under daily academic rush），用 Such unspoken assumptions 摘要名词衔接。",
+        "③ 第 3 段（温和落地建议，~50词）：呼吁把感恩化作具体日常微行动（一句真诚致谢、一通主动报平安的电话、一次分担家务）；若题目要求写**建议信**，只需首行顶格加 Dear Sir or Madam,、首句写 I am writing to share my reflections on ... and propose practical suggestions.、末尾规范落款 Yours sincerely, / Li Ming 即可零失误通关！"
+      ]
+    }
+  }
+]

@@ -1,0 +1,1826 @@
+{
+  "generatedAt": "2026-12-10",
+  "stats": {
+    "cases": 8,
+    "threeBandEssays": 6,
+    "trapAtlas": 10,
+    "quizzes": 8,
+    "skeletons": 3,
+    "annotatedSentences": 81
+  },
+  "grading": {
+    "title": "阅卷老师 30 秒视域与「同题三档解剖」",
+    "subtitle": "不要背抽象评分标准——直接钻进阅卷老师的眼睛里，看同一道真题凭什么一份 8 分、一份 11 分、一份稳拿 14 分。",
+    "fScanSteps": [
+      {
+        "window": "0–5 秒",
+        "zone": "宏观视觉与生死底线",
+        "whatExaminerSees": "段落比例（标准 3–4 段）、总字数是否落在 180–215 词安全区、给定首句是否一字不差完整抄写、卷面有无大块涂改。",
+        "verdict": "这一步决定你有没有“入场券”。字数低于 140 词、一整坨不分段、或漏抄给定首句，立刻被心理降档。"
+      },
+      {
+        "window": "6–15 秒",
+        "zone": "F 型眼动扫描 4 大黄金锚点",
+        "whatExaminerSees": "① 首段尾句（Thesis 立场是否精准咬住题干限定词）；② 主体段首句（Topic Sentence 有无实质内容）；③ 中段的转折/让步句（有无思辨深度）；④ 尾段收束句。",
+        "verdict": "阅卷人 70% 的档次直觉在这 10 秒内就已形成：13–15 档（眼前一亮）、10–12 档（稳妥平淡）还是 7–9 档（一眼套作）。"
+      },
+      {
+        "window": "16–30 秒",
+        "zone": "抽检语言质感与语法硬伤",
+        "whatExaminerSees": "随机细读主体段 2–3 个中长句：动词搭配是否地道？句间衔接靠逻辑还是靠背诵序号？是否存在逗号拼接（Comma Splice）、缺谓语、单复数裸奔等低级硬伤？",
+        "verdict": "最终微调 ±1 分并敲定成绩。只要 4 个锚点精准且抽检无硬伤，即使全文只放了 3 处亮点，也能稳稳锁定 13–14 分！"
+      }
+    ],
+    "sixKillers": [
+      {
+        "name": "开篇万能废话套作",
+        "symptom": "不管什么题目，第一句必写 With the rapid development of society and economy, ... is becoming more and more important.",
+        "cost": "第 5 秒直接暴露“背模板拼凑”，阅卷人心理上限立刻被锁死在 9–10 分。"
+      },
+      {
+        "name": "写宽跑题（忽略限定词）",
+        "symptom": "题目问“AI 对人类创造力的负面担忧”，却花 120 词大谈 AI 取代工厂工人、泄露隐私、自动驾驶。",
+        "cost": "属于典型“擦边偏题”，语言再流畅也极难越过 9 分线。"
+      },
+      {
+        "name": "同义反复车轱辘话",
+        "symptom": "主体段只反复喊口号：“自律很重要。如果自律就会成功。不自律就会失败。所以我们一定要自律。”",
+        "cost": "缺少“机理解释（Why/How）”，思想空洞，典型 10–11 分天花板。"
+      },
+      {
+        "name": "机械序号拼盘感",
+        "symptom": "通篇只有 Firstly, ... Secondly, ... Thirdly, ... Besides, ... In a word, ...，句与句毫无语义回指。",
+        "cost": "读起来像生硬翻译的中文提纲，缺乏英文语篇应有的连贯流（Flow）。"
+      },
+      {
+        "name": "硬塞生僻词导致搭配灾难",
+        "symptom": "为了炫耀词汇，写出诸如 foster a huge damage / solve the pressure / obtain a good habit 等中式硬拼。",
+        "cost": "阅卷老师宁可看到精准的 address the challenge，也极反感词不达意的“伪高级词”。"
+      },
+      {
+        "name": "四类零容忍语法硬伤",
+        "symptom": "① 逗号拼接两个完整句（I think it is good, it helps us.）；② 动词原形连用；③ 可数名词单数裸奔（student should learn skill）；④ 主谓不一致。",
+        "cost": "只要在抽检中连续出现 2–3 处，直接从良好档滑入 8 分及格档。"
+      }
+    ],
+    "examinerLoves": [
+      {
+        "trait": "精准咬题的“缩口立意”",
+        "why": "能一眼看出考生读懂了题干最精细的限定关系，而不是拿一篇背好的万能文章生套。"
+      },
+      {
+        "trait": "先解释机理、再轻度让步的“成年人思辨”",
+        "why": "不喊绝对口号（must/always），能用一句 Admittedly..., yet... 展示理性平衡感，瞬间和 90% 考生拉开代差。"
+      },
+      {
+        "trait": "用摘要名词（Shell Nouns）织出的隐性连贯网",
+        "why": "诸如 Such overreliance / This structural shift / This imbalance 既丝滑承接上文，又自然体现学术名词化功底。"
+      },
+      {
+        "trait": "克制、精准的“三处高光”",
+        "why": "通篇干净地道无硬伤，在首段定调、中段让步、尾段倒装三处利落亮剑，阅卷体验极度舒适。"
+      }
+    ],
+    "threeBandCases": [
+      {
+        "id": "band_ai_creativity",
+        "exam": "2025年6月 · 卷三真题",
+        "topic": "AI 技术对人类创造力的负面担忧",
+        "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"With the increasing application of AI technology, there is a growing concern that it may negatively impact human creativity.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
+        "takeaway": "同一道真题，8 分输在“套模板+写跑偏（跑去写失业）+语法硬伤”；11 分赢在切题无大错，但输在“泛泛而谈、缺机理与辩证”；14 分只靠“死锁创造力机理 + 摘要名词回指 + 辩证平衡”直接封神。",
+        "bands": [
+          {
+            "score": "8 分档（勉强及格 / 套作偏题）",
+            "shortScore": "8 分",
+            "bandKey": "band8",
+            "wordCount": 157,
+            "verdict": "【阅卷官判词 · 8 分】首段刚抄完给定句就立刻拐回烂大街的“科技利弊”套话；主体段跑去谈失业、懒惰和隐私，与题干核心限定词“human creativity（人类创造力）”严重脱节；全篇充斥逗号拼接、中式搭配（do our thinking / make our brain lazy）与机械序号，20 秒内锁定 7–9 分低档。",
+            "paragraphs": [
+              {
+                "text": "With the increasing application of AI technology, there is a growing concern that it may negatively impact human creativity. With the rapid development of science and technology, AI is becoming more and more popular in our daily life. Every coin has two sides, different people have different opinions about this phenomenon.",
+                "diagnosis": "❌ 致命伤 1：刚抄完首句，第 2–3 句立刻塞入全中国最烂大街的三连废话（rapid development / Every coin has two sides / different people have different opinions），且第 3 句出现典型逗号拼接语法错误（Comma Splice）。"
+              },
+              {
+                "text": "Firstly, AI can help us do many things, so many student become very lazy and don't want to think by themselves, it will make our brain not smart. Secondly, AI technology will take away a lot of jobs in factories and companies, which causes serious unemployment problem in society. Thirdly, using AI too much will also cause privacy leak because our personal data is collected by big companies.",
+                "diagnosis": "❌ 致命伤 2（严重跑题 + 硬伤密集）：Secondly 写失业、Thirdly 写隐私，完全抛弃了题干限定的“创造力”！同时出现 many student（单复数错）、逗号拼接（...themselves, it will...）、make our brain not smart（小学口语）等连环失分点。"
+              },
+              {
+                "text": "In a word, although AI has some bad effects, we should use it in a right way. If we try our best to study hard and keep creative, I believe our future will be more and more bright.",
+                "diagnosis": "❌ 致命伤 3：空洞口号收尾（use it in a right way / try our best），既没提出任何针对“守护创造力”的具体做法，也用了错误比较级 more and more bright（应为 brighter）。"
+              }
+            ]
+          },
+          {
+            "score": "11 分档（良好稳妥 / 平淡达标）",
+            "shortScore": "11 分",
+            "bandKey": "band11",
+            "wordCount": 176,
+            "verdict": "【阅卷官判词 · 11 分】紧紧扣住了 AI 与创造力的关系，结构清楚，语言基本正确无理解障碍，是一篇典型的“稳过线但冲不了高分”的良卷。失分天花板在于：① 论证停留在表层重复（“直接给答案所以变懒”），未拆解算法重组为何侵蚀原创力的深层机理；② 衔接偏机械（First of all / What is more / In conclusion）；③ 词汇句式偏高中/四级，缺少让人眼前一亮的辩证层次。",
+            "paragraphs": [
+              {
+                "text": "With the increasing application of AI technology, there is a growing concern that it may negatively impact human creativity. Indeed, tools like ChatGPT can write articles and draw pictures in seconds, which makes many people worry that humans will lose their ability to create original ideas. In my opinion, this concern is reasonable, so we should be careful about how we use AI.",
+                "diagnosis": "⚠️ 中规中矩：切题准确、语法安全，但 write articles / draw pictures / In my opinion / be careful 表达偏平白口语，Thesis 立场较泛（只说要小心，没说清辩证关系）。"
+              },
+              {
+                "text": "First of all, when students use AI to finish their homework or essays directly, they skip the process of thinking independently. Over time, they may rely too much on machines and find it hard to come up with new ideas on their own. What is more, AI generates answers based on existing data on the Internet. Therefore, if people always accept AI's suggestions, their works will look very similar and lack true imagination.",
+                "diagnosis": "⚠️ 良好但缺张力：抓住了“跳过独立思考”和“基于已有数据导致雷同”两个正确方向！但句间仍靠 First of all / What is more 机械拼接，且全段单边倒批判 AI，缺乏“AI 用对了也能激发灵感”的成年人思辨。"
+              },
+              {
+                "text": "In conclusion, AI is a powerful tool, but it should not replace human thinking. Individuals should treat AI as an assistant rather than a substitute, and schools should encourage students to think deeply so that human creativity can be protected.",
+                "diagnosis": "⚠️ 稳妥收尾：给出了个人和学校两个主体方向，语言零硬伤，但在阅卷人 30 秒扫视中缺少高级学术词伙与收束气势，最终稳落 11 分档。"
+              }
+            ]
+          },
+          {
+            "score": "14 分档（优秀高分 / 逻辑连贯+精准亮点）",
+            "shortScore": "14 分",
+            "bandKey": "band14",
+            "wordCount": 198,
+            "verdict": "【阅卷官判词 · 14 分】堪称六级范本！① 开篇一句话把“担忧”精准定调为“问题不在工具本身，而在人机边界”；② 主体段先用 PEEL 拆清“认知卸载 → 跳过试错摩擦 → 同质化产出”的完整机理，再用 Such cognitive offloading 摘要名词丝滑回指，随即一句 Yet this erosion is by no means inevitable 漂亮反转让步，展现外刊级辩证深度；③ 尾段精准落地个人+教育评价改革，并用 Only when 部分倒装收束，全文零硬伤、高光恰到好处！",
+            "paragraphs": [
+              {
+                "text": "With the increasing application of AI technology, there is a growing concern that it may negatively impact human creativity. Yet a closer look suggests that what threatens originality is not artificial intelligence itself, but our uncritical reliance on it. While passive dependence risks dulling imaginative thinking, thoughtful collaboration can actually expand our creative horizons.",
+                "diagnosis": "✅ 14 分破题定调：照抄首句后，用 not ... but ... 精准切割争议焦点，尾句 While..., ... 一锤定音亮出“倾斜式辩证立场”，阅卷人第 8 秒直接划入优秀档！"
+              },
+              {
+                "text": "The danger stems primarily from how generative tools reshape the creative process. When learners routinely outsource brainstorming and drafting to algorithms, they bypass the productive struggle from which breakthroughs genuinely emerge. Such cognitive offloading gradually breeds homogenized outputs, as models merely recombine existing patterns rather than challenge established assumptions. Yet this erosion is by no means inevitable. When freed from repetitive information retrieval and routine formatting, creators can devote far more mental energy to cross-disciplinary inquiry, aesthetic judgment, and bold conceptual leaps—realms where lived human experience remains irreplaceable.",
+                "diagnosis": "✅ 14 分逻辑引擎：前 3 句完美走完 PEEL（主题句 → 跳过 productive struggle 机理 → Such cognitive offloading 摘要名词回指 + 算法重组解释）；第 4 句 Yet this erosion is by no means inevitable 语义级转折引出辩证反面，丝滑连贯无任何 Firstly/Secondly 机械味！"
+              },
+              {
+                "text": "Safeguarding creativity in the AI era therefore demands deliberate boundaries. Individuals should use algorithms as a springboard for questioning rather than a shortcut for answers, while educators ought to reward original reasoning over polished final products. Only when human curiosity remains firmly in the driver's seat will technology amplify, rather than eclipse, our creative potential.",
+                "diagnosis": "✅ 14 分收束钩子：therefore 自然因果衔接 → 个人与教育双主体对策具体可感 → 尾句 Only when ... will ... 部分倒装 + amplify rather than eclipse 精准动词对照，高级感拉满且语法 100% 稳妥！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "band_self_discipline",
+        "exam": "2024年12月 · 卷一真题",
+        "topic": "自律在学生个人成长中的重要性",
+        "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"Nowadays, more and more students have realized the importance of self-discipline in their personal growth.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
+        "takeaway": "老生常谈的“自律/好习惯”话题最容易写成空洞鸡汤（8–10 分）。看 14 分如何把“自律”放进当代“碎片化数字干扰（digital distractions）”的真实场景，并用“自由与自律并非对立”的思辨瞬间杀出重围！",
+        "bands": [
+          {
+            "score": "8 分档（空洞鸡汤 / 逻辑循环）",
+            "shortScore": "8 分",
+            "bandKey": "band8",
+            "wordCount": 147,
+            "verdict": "【阅卷官判词 · 8 分】典型“假大空鸡汤文”：全文来回翻炒“自律很重要 → 让我们成功 → 我们要自律”的同义反复，没有任何具体时代语境与因果机理；出现无主句、词性误用（success 作动词/形容词混用、important 作名词）和逗号拼接。",
+            "paragraphs": [
+              {
+                "text": "Nowadays, more and more students have realized the importance of self-discipline in their personal growth. As we all know, self-discipline is very important for everyone, it is the key to success. Without self-discipline, nobody can achieve anything great in the life.",
+                "diagnosis": "❌ 致命伤：As we all know 套话 + 逗号拼接（...everyone, it is...）+ 全段毫无信息增量，只是把首句换个小学说法重复两遍。"
+              },
+              {
+                "text": "First, self-discipline helps students study well. If a student has good self-discipline, he will finish homework on time and get high scores in exams. Second, self-discipline is good for our health. We should go to bed early and do exercise every day, this can make us strong. Third, many famous people like Edison and Kobe Bryant are very self-disciplined, so they become very success.",
+                "diagnosis": "❌ 致命伤：初高中水平泛泛举例（按时交作业、早睡早起、爱迪生和科比老掉牙模板例证），且连续出现逗号拼接和词性硬伤（become very success）。"
+              },
+              {
+                "text": "All in all, self-discipline plays a very important role in our growth. As college students, we must develop self-discipline from now on and try our best to overcome all difficulties so that we can have a wonderful and bright future in society.",
+                "diagnosis": "❌ 致命伤：口号式喊话收尾（try our best / overcome all difficulties / wonderful and bright future），既未给出任何“如何培养自律”的可操作建议，又堆砌了最典型的模板尾句。"
+              }
+            ]
+          },
+          {
+            "score": "11 分档（清楚切题 / 深度不足）",
+            "shortScore": "11 分",
+            "bandKey": "band11",
+            "wordCount": 151,
+            "verdict": "【阅卷官判词 · 11 分】能结合大学生脱离家长监督、手机干扰等真实场景来谈自律，语言流畅基本无错，轻松稳拿 11 分。但仍停留在“管住自己少玩手机、按计划学习”的表层论述，缺少对“自律为何带来长远自由与抗挫韧性”的深层挖掘，表达也偏平实。",
+            "paragraphs": [
+              {
+                "text": "Nowadays, more and more students have realized the importance of self-discipline in their personal growth. Unlike high school, university life gives students a great deal of free time without strict supervision from teachers or parents. Under such circumstances, self-discipline becomes essential for making meaningful progress.",
+                "diagnosis": "✅ 切入不错：比 8 分强在放进了“大学脱离监管”的具体背景；但末句仍略平淡，尚未点出全文将展开的深层逻辑框架。"
+              },
+              {
+                "text": "On the one hand, self-discipline enables students to resist daily temptations such as short videos and online games. By sticking to a reasonable schedule, they can focus on their studies and improve their academic performance steadily. On the other hand, practicing self-discipline builds strong willpower. When students push themselves to complete difficult tasks instead of giving up halfway, they gradually gain confidence and learn to manage pressure effectively.",
+                "diagnosis": "⚠️ 稳妥达标：双面展开清晰（抵制诱惑 + 锻炼意志），无明显语法错误；但 On the one hand / On the other hand 属于四六级高频套路衔接，且未探讨“过度紧绷并非自律”或“自律反哺自由”的思辨层次。"
+              },
+              {
+                "text": "To cultivate this valuable quality, students should start by setting clear and achievable daily goals rather than making unrealistic plans. With consistent effort, self-discipline will turn into a lifelong habit that supports both academic success and personal happiness.",
+                "diagnosis": "⚠️ 良好收尾：提出“设定可实现的小目标”很务实，语法干净，但整体语言密度和思想锐度刚好停在 11 分档。"
+              }
+            ]
+          },
+          {
+            "score": "14 分档（外刊质感 / 思辨深刻）",
+            "shortScore": "14 分",
+            "bandKey": "band14",
+            "wordCount": 188,
+            "verdict": "【阅卷官判词 · 14 分】把一个最容易写俗的老题目写出了令人拍案叫绝的现代感与哲学深度！① 首段精准锚定“算法注意力争夺战”这一当代语境，并给出极亮眼的立意——“自律不是苦行束缚，而是通往真正自由的架构”；② 中段用 PEEL 链条将“延迟满足 → 复利积累”讲透，并用 This inner steadiness 摘要名词衔接至“情绪韧性”，中间嵌入一句 Admittedly 破除“自律等于压抑天性”的误解；③ 尾段以微习惯+环境设计落地，极具实操说服力！",
+            "paragraphs": [
+              {
+                "text": "Nowadays, more and more students have realized the importance of self-discipline in their personal growth. In an age engineered to hijack attention through endless notifications and algorithmic feeds, autonomy without restraint easily dissolves into aimless distraction. Far from being a rigid cage, genuine self-discipline serves as the quiet architecture that turns abstract ambition into lasting capability.",
+                "diagnosis": "✅ 14 分开篇降维打击：立刻将“自律”置于 algorithmic feeds 争夺注意力的当代痛点，并用 Far from being a rigid cage, ... serves as the quiet architecture... 一句惊艳隐喻直接定调，毫无模板味！"
+              },
+              {
+                "text": "Foremost among its rewards is the power of delayed gratification. Complex mastery—whether acquiring a foreign language or conducting independent research—demands sustained focus long before visible rewards arrive. By choosing deep effort over instant comfort, students unlock compounding progress that fleeting bursts of motivation can never replicate. This inner steadiness also fortifies emotional resilience: when setbacks occur, disciplined learners rely on dependable routines rather than fragile moods to regain momentum. Admittedly, discipline is often mistaken for joyless self-denial; yet in practice, honoring clear boundaries liberates students from chronic procrastination and guilt.",
+                "diagnosis": "✅ 14 分连贯范本：Foremost among... 替代 Firstly → 拆解 delayed gratification 与 compounding progress 的因果机理 → This inner steadiness 摘要名词回指自然过渡到情绪韧性 → Admittedly..., yet... 一句让步反驳“自律不是苦行，而是免于拖延内疚的自由”，直接把思想拉高一个维度！"
+              },
+              {
+                "text": "Cultivating such self-command requires smart systems rather than heroic willpower. Starting with modest, trackable daily habits and intentionally curating distraction-free study spaces makes consistency sustainable. Ultimately, it is through these quiet daily choices that young people author their own growth.",
+                "diagnosis": "✅ 14 分高级收束：提出“靠环境与微习惯系统，而非空喊毅力”的现代认知观点，尾句 it is through ... that ... 强调句收得干净利落、余韵悠长！"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "fourCuts": {
+    "title": "真题审题「四刀拆题法」与 10 大跑题雷区排雷",
+    "subtitle": "考场 30 分钟，前 2 分钟审题决定你能不能进 13–15 分池。用可机械执行的“四刀法”，彻底消灭写跑偏、写空泛、漏答隐含任务的硬伤。",
+    "fourCuts": [
+      {
+        "cut": "第一刀：切「限定词（Scope）」",
+        "goal": "画出讨论围栏，严防写宽跑题",
+        "how": "用笔圈出题干中所有限定范围的名词与定语（对象是谁？聚焦在哪个具体维度？）。凡是超出这个交集的“万能素材”，再高级也必须忍痛砍掉！",
+        "examplePrompt": "2025.6 卷三：AI technology ... negatively impact human creativity",
+        "badMove": "看见 AI 就狂背提前准备好的“AI 导致工人失业 + 算法泄露隐私 + 自动驾驶风险”。",
+        "goodMove": "死死锁住 AI × human creativity 交集，只谈“外包思考导致创造力钝化”与“释放重复劳动反哺高阶原创”。"
+      },
+      {
+        "cut": "第二刀：切「关系词（Relation）」",
+        "goal": "锁定逻辑骨架（单因价值 / 隐忧辩证 / 二元并重）",
+        "how": "盯紧题干中的核心判断词：是 crucial / vital（单边价值深化），还是 growing concern（隐忧需辩证），还是 equally important / differing opinions（二元互补或平衡）？关系词直接决定了选哪套骨架。",
+        "examplePrompt": "2024.6 卷二：Social practice and academic learning are equally important.",
+        "badMove": "花两大段痛批书本死读书、鼓吹社会实践远比课堂学习重要——直接违背 equally important！",
+        "goodMove": "锁定“理论赋予高度、实践赋予落地”的双向共生关系，破除“重此轻彼”的片面论。"
+      },
+      {
+        "cut": "第三刀：切「隐含任务（Hidden Task）」",
+        "goal": "答全阅卷官心里的“隐形得分点”",
+        "how": "近年六级 70% 只给一句现象/观点句（不给 1-2-3 中文提纲），但每道题背后都藏着必须回答的隐含问题：看到 importance/crucial → 必答 Why（深层机理）+ How（怎么落地）；看到 concern/problem → 必答 Why（根源）+ Nuance（辩证）+ How（破局）；看到名言比喻 → 必先 Decode（破喻为实）！",
+        "examplePrompt": "2025.6 卷二：growing awareness of using social media properly and responsibly",
+        "badMove": "通篇只抱怨社交媒体有假新闻和网暴，最后一句草草写“所以我们应该合理使用”。",
+        "goodMove": "明确拆出两半任务：先讲清不负责任使用的具体危害（虚假信息/极化/隐私），再具体界定“负责任使用”的三大动作（核查信源、理性发言、守住数字边界）。"
+      },
+      {
+        "cut": "第四刀：切「语料映射（Corpus Mapping）」",
+        "goal": "30 秒把真题对接到你已背好的词伙库",
+        "how": "不要考场临时生造中式英语！立刻问自己：这道题对应《WritingStudio 十大主题》里的哪 1–2 个主题？立刻在草稿纸上写出 4–5 个现成地道词伙 + 2 个分论点，文章的英文质感立刻成型。",
+        "examplePrompt": "2026.6 卷二：With the trend of urbanization, ... develop a stronger love for nature.",
+        "badMove": "只盯着“环保”拼命写垃圾分类和少开汽车，和“城市居民热爱自然”贴合度很弱。",
+        "goodMove": "跨主题联动【TOP 07 城市化环保】+【TOP 06 心理健康】：抽出 concrete jungle、reconnect with nature、restore mental tranquility、urban stewardship 四个词伙，瞬间写出降维级好文！"
+      }
+    ],
+    "trapAtlas": [
+      {
+        "exam": "2025.6 卷三",
+        "prompt": "AI technology may negatively impact human creativity.",
+        "scope": "AI × 人类创造力（不是泛谈科技）",
+        "fatalTrap": "❌ 跑去写 AI 取代岗位失业、侵犯数据隐私或网购便利。",
+        "goldenThesis": "✅ 盲目将构思外包给 AI 会造成“认知卸载”与产出同质化，但若以人类好奇心为主导协同使用，AI 反能解放精力拓展创意边界。"
+      },
+      {
+        "exam": "2025.6 卷二",
+        "prompt": "Growing awareness of using social media properly and responsibly.",
+        "scope": "社交媒体 × “正确且负责任地使用”（强调主体行为边界）",
+        "fatalTrap": "❌ 写成年青人沉迷刷手机导致近视、挂科（只谈沉迷，漏掉“社会责任与公共发言”）。",
+        "goldenThesis": "✅ 社交媒体已成为公共话语场，个体需通过核查事实、克制情绪表达与尊重隐私，同时配合平台治理，共同维护清朗数字生态。"
+      },
+      {
+        "exam": "2025.6 卷一",
+        "prompt": "Job application requirements getting higher; college students ought to be better prepared.",
+        "scope": "求职门槛提高 × 大学生主动筹备路径",
+        "fatalTrap": "❌ 花大篇幅抱怨经济下行、内卷严重或批评企业要求太苛刻，变成吐槽文。",
+        "goldenThesis": "✅ 市场筛选趋严折射出产业升级对复合能力的刚需，大学生应通过夯实专业、实习实践与迭代软技能实现从校园到职场的主动跃迁。"
+      },
+      {
+        "exam": "2024.12 卷一",
+        "prompt": "Importance of self-discipline in students' personal growth.",
+        "scope": "自律 × 大学生个人成长（避免写成空洞鸡汤）",
+        "fatalTrap": "❌ 反复同义循环“自律很重要→考高分→成功”，配爱迪生/科比等烂大街旧例子。",
+        "goldenThesis": "✅ 在算法争夺注意力的时代，自律不是苦行束缚，而是借由延迟满足与稳健习惯撬动复利成长与情绪韧性的内在架构。"
+      },
+      {
+        "exam": "2024.12 卷二",
+        "prompt": "Set realistic goals and work persistently towards the likelihood of success.",
+        "scope": "“切合实际的目标”与“持之以恒努力”双条件并重",
+        "fatalTrap": "❌ 只讲“坚持就是胜利（Never give up）”，完全漏掉前面最关键的限定词 realistic goals！",
+        "goldenThesis": "✅ 脱离现实的空想容易在受挫后迅速崩塌，而缺乏坚持的规划终成泡影；唯有锚定务实目标并辅以持续行动，才能稳步抵达成功。"
+      },
+      {
+        "exam": "2024.6 卷二",
+        "prompt": "Social practice and academic learning are equally important.",
+        "scope": "社会实践 ≡ 学术学习（等重互补）",
+        "fatalTrap": "❌ 贬低课堂理论“没用”、一边倒夸社会实践更重要（严重违背 equally important）。",
+        "goldenThesis": "✅ 学术学习构筑思维深度与方法框架，社会实践提供现实检验与协作磨砺，二者犹如鸟之双翼、不可偏废。"
+      },
+      {
+        "exam": "2024.6 卷三",
+        "prompt": "Cultivating independent learning ability is increasingly crucial for personal development.",
+        "scope": "独立自主学习能力 × 长期个人发展",
+        "fatalTrap": "❌ 把“独立学习”误解成“一个人闭门自学、拒绝团队合作或否定老师作用”。",
+        "goldenThesis": "✅ 知识快速迭代使课堂传授只能成为起点，主动规划目标、筛选信息与反思修正的自主学习力，才是终身竞争的护城河。"
+      },
+      {
+        "exam": "2023.6 卷二",
+        "prompt": "When faced with differing opinions, reach agreement through friendly discussion and reasonable argument.",
+        "scope": "面对分歧 × 友好讨论与理性论证（建设性共识机制）",
+        "fatalTrap": "❌ 写成“我们要团结友爱不要吵架”的低幼道德说教，漏掉“理性论证（reasonable argument）与多元视角融合”。",
+        "goldenThesis": "✅ 分歧本身并非合作之敌，情绪对抗才是；以尊重为底色、以证据为依托的建设性对话，能将观点碰撞转化为更周全的决策。"
+      },
+      {
+        "exam": "2026.6 卷二",
+        "prompt": "With the trend of urbanization, vitally important for city residents to develop a stronger love for nature.",
+        "scope": "城市化语境 × 城市居民培养“对自然的热爱”",
+        "fatalTrap": "❌ 把“热爱自然”直接等价成干巴巴的工业减排政策，完全没写城市居民与自然疏离后的情感与身心连接。",
+        "goldenThesis": "✅ 钢筋水泥的高压生活正割裂人与自然的情感纽带；重拾对自然的热爱既能疗愈现代焦虑，又能从内在催生持久的生态守护行动。"
+      },
+      {
+        "exam": "2025.12 卷二",
+        "prompt": "A smile is the shortest distance between two people.",
+        "scope": "名言哲理破喻：微笑（善意与共情）× 拉近人际距离",
+        "fatalTrap": "❌ 字面打转“笑一笑有益面部肌肉和身体健康”，没有把比喻转化为人际信任与情感破冰。",
+        "goldenThesis": "✅ 微笑本质上是跨越猜忌与隔阂的无声善意信号；在快节奏且偏冷漠的现代社交中，真诚的温和态度能以极低成本建立人际信任与协作温度。"
+      }
+    ],
+    "diagnosticQuizzes": [
+      {
+        "id": "q1",
+        "exam": "2025.6 卷三真题",
+        "prompt": "With the increasing application of AI technology, there is a growing concern that it may negatively impact human creativity.",
+        "question": "考场前 2 分钟列提纲，下面哪一个立意最精准且最易冲 14 分？",
+        "options": [
+          {
+            "label": "A",
+            "text": "主体段分别论证 AI 带来三大危害：导致大量工厂与白领失业、引发个人数据隐私泄露、让学生变懒不爱思考。",
+            "correct": false,
+            "explain": "典型跑题！前两点（失业、隐私）完全偏离了题干限定词 human creativity，阅卷老师扫到主体段首句就会降档。"
+          },
+          {
+            "label": "B",
+            "text": "主体段先剖析“过度外包构思给算法”如何跳过思维摩擦导致同质化，再辩证转折：合理协同可释放精力助推高阶原创；尾段给个人与教育界对策。",
+            "correct": true,
+            "explain": "完全命中 14 分靶心！死锁 AI × 创造力交集，既有因果机理解释又有辩证深度，对策精准可落地。"
+          },
+          {
+            "label": "C",
+            "text": "全篇赞美人工智能提高学习与工作效率的巨大好处，结论称人们对 AI 的担忧完全多余，我们应当全面拥抱 AI。",
+            "correct": false,
+            "explain": "忽视了题干的 growing concern（合理担忧），态度过于绝对片面，缺乏六级高分最看重的学术审慎（Hedging）与思辨感。"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "exam": "2024.6 卷二真题",
+        "prompt": "Social practice and academic learning are equally important for college students.",
+        "question": "针对“equally important（同等重要）”这一关系词，哪种结构最安全高分？",
+        "options": [
+          {
+            "label": "A",
+            "text": "先批评大学只教枯燥理论脱离社会，再用两段全力论证实习和志愿活动比课堂考试重要得多。",
+            "correct": false,
+            "explain": "直接违背题干关系词 equally important！把“并重互补”写成“单边踩一捧一”，属于逻辑审题硬伤。"
+          },
+          {
+            "label": "B",
+            "text": "主体段分述理论学习构筑知识框架与分析能力、社会实践检验认知并锤炼协作力，并用一句指出偏废任何一方的代价，尾段呼吁高校与学生知行合一。",
+            "correct": true,
+            "explain": "精准命中二元共生骨架（骨架 C）！既各自说清不可替代的价值，又讲透相互赋能关系，逻辑天衣无缝。"
+          },
+          {
+            "label": "C",
+            "text": "详细讲述自己大二暑假去支教的个人流水账故事，结尾感慨社会实践让人成长。",
+            "correct": false,
+            "explain": "写成纯记叙文流水账，既缺少议论深度，又把 academic learning 彻底丢掉了。"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "exam": "2024.12 卷二真题",
+        "prompt": "One should set realistic goals and work persistently towards the likelihood of success.",
+        "question": "很多考生拿到这题只写“坚持就能成功”，丢了哪个致命得分点？",
+        "options": [
+          {
+            "label": "A",
+            "text": "漏掉了前半句的核心限定条件 realistic goals（切合实际的目标）——未解释为何盲目定高目标反而摧毁坚持的动力。",
+            "correct": true,
+            "explain": "精准！这是典型的“双条件并列题”。高分立意必须把“目标务实（找准方向与阶段反馈）”和“持续努力（复利抵达）”织成因果闭环。"
+          },
+          {
+            "label": "B",
+            "text": "漏掉了引用三位历史名人的励志故事。",
+            "correct": false,
+            "explain": "六级并不要求堆砌古老名人故事（爱迪生/居里夫人反而常显陈旧），现代学业/科研/职业场景的微案例更受青睐。"
+          },
+          {
+            "label": "C",
+            "text": "漏掉了讨论“成功并不等于赚大钱”的价值观批判。",
+            "correct": false,
+            "explain": "过度发散去重新定义成功，容易喧宾夺主，偏离“设定务实目标 + 持之以恒”的主轴。"
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "exam": "2025.6 卷二真题",
+        "prompt": "As social media is used more and more extensively, there is a growing awareness of the importance of using it properly and responsibly.",
+        "question": "这句给定首句里藏着哪两个“隐含任务（Hidden Tasks）”？",
+        "options": [
+          {
+            "label": "A",
+            "text": "只需要列举微信、微博、抖音等社交媒体如何方便大家联系朋友和看新闻。",
+            "correct": false,
+            "explain": "只停留在背景层面，没有触及 properly and responsibly（正确且负责任）的核心议题。"
+          },
+          {
+            "label": "B",
+            "text": "隐含任务 = ① 为什么必须负责任（失范使用引发虚假信息、网络暴力与隐私侵权）；② 怎样才算正确负责任（核实信源、理性评论、尊重边界与平台监管）。",
+            "correct": true,
+            "explain": "完全正确！抓出 Why（不负责的后果）+ How（负责任的落地标准），三段式骨架立刻血肉丰满。"
+          },
+          {
+            "label": "C",
+            "text": "呼吁政府彻底禁止大学生使用社交媒体，回归纸质阅读。",
+            "correct": false,
+            "explain": "极端化绝对立场违背学术写作客观理性原则，属于典型低分思维。"
+          }
+        ]
+      },
+      {
+        "id": "q5",
+        "exam": "2026.6 卷二真题",
+        "prompt": "With the trend of urbanization, it is vitally important for city residents to develop a stronger love for nature.",
+        "question": "如何把这道题写得既紧扣“城市化”，又有别于千篇一律的“环保老套路”？",
+        "options": [
+          {
+            "label": "A",
+            "text": "全篇谈工厂废气排放、塑料袋污染和国家植树造林政策，完全不提城市居民的生活体验。",
+            "correct": false,
+            "explain": "偷换成了宏大工业环保题，遗漏了题干主语 city residents 和核心情感 develop a stronger love for nature。"
+          },
+          {
+            "label": "B",
+            "text": "双向切入：微观写城市高压下亲近自然能疗愈焦虑、恢复专注（心理健康联动）；宏观写唯有先发自内心热爱自然，才能将环保从外部约束变为自觉行动（生态守护联动）。",
+            "correct": true,
+            "explain": "绝妙的跨主题破题！紧扣 city residents + love for nature，微观宏观层层递进，阅卷人眼前一亮。"
+          },
+          {
+            "label": "C",
+            "text": "批判城市化毫无好处，呼吁所有城里人辞职搬回农村种地。",
+            "correct": false,
+            "explain": "把城市化当成反派彻底否定，不符合常识也不切题。"
+          }
+        ]
+      },
+      {
+        "id": "q6",
+        "exam": "2023.6 卷二真题",
+        "prompt": "When faced with differing opinions, we should try to reach agreement through friendly discussion and reasonable argument.",
+        "question": "为了避免写成低幼的“不要吵架要友好”，14 分立意应该怎么升维？",
+        "options": [
+          {
+            "label": "A",
+            "text": "把重点拉高到“理性协作与决策质量”：情绪对抗会封闭思维导致双输，而友好氛围（安全表达）+ 理性举证（修正盲区）能把分歧转化为更高维度的共识；并让步说明“友好≠无原则妥协”。",
+            "correct": true,
+            "explain": "满分思辨！把 friendly 和 reasonable 两个关键词的功能拆得明明白白，再加一句“求同存异≠放弃原则”的让步限定，直接冲 14 分。"
+          },
+          {
+            "label": "B",
+            "text": "论证人们不应该有不同的意见，大家都保持一致就能避免矛盾。",
+            "correct": false,
+            "explain": "违背题干前提（分歧是客观常态，关键是如何化解并达成共识）。"
+          },
+          {
+            "label": "C",
+            "text": "写自己和室友因为空调温度吵架，后来互相道歉和好了。",
+            "correct": false,
+            "explain": "琐碎生活流水账可以压缩成 1 句微案例，但不能充当全篇唯一论据，否则格局过小。"
+          }
+        ]
+      },
+      {
+        "id": "q7",
+        "exam": "2025.12 卷二真题",
+        "prompt": "Write an essay commenting on the saying \"A smile is the shortest distance between two people.\"",
+        "question": "名言哲理题首段最关键的第一步（破喻为实）该怎么写？",
+        "options": [
+          {
+            "label": "A",
+            "text": "把原话反复换词抄两遍，感叹这句话非常有名、充满智慧、值得所有人铭记。",
+            "correct": false,
+            "explain": "经典 8 分模板废话！名言题最忌讳围着字面空喊“非常有道理”。"
+          },
+          {
+            "label": "B",
+            "text": "立刻把比喻解码成具体价值：a smile = 无声的善意与共情（unspoken goodwill and empathy）；shortest distance = 消弭戒备与隔阂的快捷桥梁（dissolve defensiveness and foster instant trust）。",
+            "correct": true,
+            "explain": "教科书级破喻！一旦在首段把抽象比喻落地为“人际信任、心理安全感、协作破冰”，后文论证就如鱼得水。"
+          },
+          {
+            "label": "C",
+            "text": "论证微笑是一种医学疗法，可以降低血压、预防感冒。",
+            "correct": false,
+            "explain": "完全跑偏到健康科普，丢掉了 between two people（人际沟通）的核心主轴。"
+          }
+        ]
+      },
+      {
+        "id": "q8",
+        "exam": "2025.6 卷一真题",
+        "prompt": "As requirements for job applications are getting increasingly higher, college students ought to be better prepared for their future careers.",
+        "question": "主体段要写“为什么必须提前准备 + 怎么准备”，怎样避免写成杂乱无章的愿望清单？",
+        "options": [
+          {
+            "label": "A",
+            "text": "列举 8 条零碎建议：早起、背单词、考驾照、买西装、写简历、多交朋友、不玩游戏、锻炼身体。",
+            "correct": false,
+            "explain": "清单体大忌！每条只写半句、毫无深度展开，阅卷老师会觉得思维零散、字数凑数。"
+          },
+          {
+            "label": "B",
+            "text": "归拢成“硬实力 + 软实力/实践”两大支柱：先解释产业迭代使单一文凭不再保底，再聚焦“专业跨界深耕 + 实习实践转化”两条高含金量路径并辅以高校/个人双主体支撑。",
+            "correct": true,
+            "explain": "极度成熟的高分组织方式！少即是多——把 2 个维度讲深讲透，远胜罗列 8 条蜻蜓点水的清单。"
+          },
+          {
+            "label": "C",
+            "text": "花两段抨击招聘企业“唯名校论”和年龄歧视，建议国家强制给毕业生分配工作。",
+            "correct": false,
+            "explain": "偏离主语 college students ought to be better prepared（强调大学生自身主动准备），且建议不切实际。"
+          }
+        ]
+      }
+    ]
+  },
+  "structure": {
+    "title": "谋篇布局与“流水级”逻辑连贯心法",
+    "subtitle": "告别死记硬背的万能模板。掌握 3 套高弹性逻辑骨架 + 主体段 PEEL 四步推进引擎 + 4 招隐性粘合术，让你的每个句子像齿轮一样严丝合缝。",
+    "skeletons": [
+      {
+        "code": "骨架 A",
+        "name": "价值深化 + 多主体落地型",
+        "share": "覆盖 ~55% 近年真题（最高频！）",
+        "fitFor": "给定首句强调某品质/能力/趋势“日益重要”（如自律、独立学习、数字素养、职业准备、城市热爱自然、青年责任感）。",
+        "formula": "P1 承接定调（45–55词）→ P2 微观机理 + 宏观/长远深化 + 轻度让步（95–105词）→ P3 多主体落地 + 升华收尾（45–55词）",
+        "paragraphs": [
+          {
+            "part": "第一段 · 破题定调（3 句 / ~50 词）",
+            "steps": [
+              "① 原样照抄给定首句（若无首句，用 1 句精准当代现象切入）；",
+              "② 1 句解释为什么这一趋势在“当下时代背景”尤其迫切（锚定现实痛点，不写空话）；",
+              "③ 1 句 Thesis 亮明核心判断（预告下文将探讨其核心价值与践行路径）。"
+            ]
+          },
+          {
+            "part": "第二段 · 双层价值 + 轻度思辨（4–5 句 / ~100 词）",
+            "steps": [
+              "① 维度一（微观个人层）：主题句 + 机理解释（为什么 A 会带来 B）；",
+              "② 摘要名词回指过渡至维度二（长远/社会/情绪韧性层）+ 简短当代场景印证；",
+              "③ 可选 1 句轻度让步或反面印证（若缺乏该品质会付出什么代价，或破除一种常见误区）。"
+            ]
+          },
+          {
+            "part": "第三段 · 多主体落地 + 倒装/强调收束（3 句 / ~50 词）",
+            "steps": [
+              "① 承上启下引出行动呼唤（Cultivating ... therefore requires ...）；",
+              "② 明确拆分 2 个行为主体（如个体如何建立日常机制 + 高校/平台/社会如何提供支撑）；",
+              "③ 用 1 句干净的 Only when/by 倒装句或 It is ... that 强调句凝练收束。"
+            ]
+          }
+        ],
+        "realCases": "TOP 01 自律成长 · TOP 03 社交媒体 · TOP 04 职业准备 · TOP 07 城市热爱自然"
+      },
+      {
+        "code": "骨架 B",
+        "name": "隐忧剖析 + 辩证平衡型",
+        "share": "覆盖 ~25% 近年真题（科技与社会热点高发！）",
+        "fitFor": "题干出现 growing concern / negative impact / problem / overprotective 等隐忧或社会现象（如 AI 冲击创造力、算法茧房、过度保护、追星、网络谣言）。",
+        "formula": "P1 切准争议焦点（45–55词）→ P2 拆解风险机理 + 辩证转折（95–105词）→ P3 划定理性边界 + 平衡收束（45–55词）",
+        "paragraphs": [
+          {
+            "part": "第一段 · 切割焦点（3 句 / ~50 词）",
+            "steps": [
+              "① 照抄给定首句或客观陈述担忧现象；",
+              "② 1 句精准切割核心矛盾（不是技术/现象本身有罪，而是使用方式/失衡导致风险）；",
+              "③ 1 句亮出“倾斜式辩证立场”（While 承认风险, ... 指出理性驾驭可化弊为利）。"
+            ]
+          },
+          {
+            "part": "第二段 · 先破深层机理，再做辩证反转（5 句 / ~100 词）",
+            "steps": [
+              "① 先用 2–3 句深挖隐忧背后的真实机理（绝不停留在口号层面，用摘要名词顺滑推演）；",
+              "② 用一句强语义转折（Yet this erosion is by no means inevitable.）漂亮切入另一面；",
+              "③ 阐明在合理边界内，该现象/工具反而能释放哪些正向潜能。"
+            ]
+          },
+          {
+            "part": "第三段 · 边界治理 + 平衡展望（3 句 / ~50 词）",
+            "steps": [
+              "① 明确破局核心在于“设立边界而非一刀切禁止”；",
+              "② 个人自律/判断力 + 机构/学校/法规制度双线并进；",
+              "③ 1 句精准动词对比句收尾（如 amplify rather than eclipse）。"
+            ]
+          }
+        ],
+        "realCases": "TOP 02 AI 冲击人类创造力 · TOP 03 社交媒体规范（混合应用）"
+      },
+      {
+        "code": "骨架 C",
+        "name": "二元共生 + 让步融合型",
+        "share": "覆盖 ~20% 近年真题（最易拉出 14 分差距！）",
+        "fitFor": "对比类、并重关系类、分歧讨论类、以及可拆成二元张力的名言哲理题（如社会实践 vs 学术学习、友好理性讨论、自由与规则、过程与结果）。",
+        "formula": "P1 呈现张力与立场（45–50词）→ P2 双方各自不可替代的价值 + 破除单边偏废（100词）→ P3 现实融合落地（45–50词）",
+        "paragraphs": [
+          {
+            "part": "第一段 · 亮出二元关系（3 句 / ~50 词）",
+            "steps": [
+              "① 切入二元话题（或破喻转译名言背后对应的两种力量）；",
+              "② 指出常见误区（人们常误将 A 与 B 视为非此即彼的对立面）；",
+              "③ 亮出核心立场：A 与 B 实则相互赋能、缺一不可（complementary rather than competing）。"
+            ]
+          },
+          {
+            "part": "第二段 · 双向赋能 + 反面印证（4–5 句 / ~100 词）",
+            "steps": [
+              "① 论证 A 的独特价值（如学术学习构筑思维深度与理论底盘）；",
+              "② 用 Conversely / Yet without B... 自然桥接到 B 的独特价值（如社会实践检验假设、锤炼实操）；",
+              "③ 点出二者结合产生的化学反应，或加一句精确让步（如“友好讨论≠无原则附和”）。"
+            ]
+          },
+          {
+            "part": "第三段 · 融合践行（3 句 / ~45 词）",
+            "steps": [
+              "① 给出在校园/职场中同时兼顾 A 与 B 的具体机制；",
+              "② 凝练一句收尾，强调唯有双向平衡方能行稳致远。"
+            ]
+          }
+        ],
+        "realCases": "TOP 05 社会实践与学术学习并重 · TOP 06 分歧与友好讨论 · TOP 08 名言哲理破喻"
+      }
+    ],
+    "peelEngine": {
+      "intro": "为什么你总觉得主体段“写完主题句就没话可说，只能换个词重复一遍”？因为缺少 PEEL 四步多米诺推进引擎。每段只要按 P → E → E → L 走一遍，95 词自然水到渠成，且逻辑密度直接达到 14 分！",
+      "steps": [
+        {
+          "letter": "P",
+          "name": "Point · 精准主题句",
+          "desc": "1 句亮出清晰、具体的分论点，直接包含题干核心关键词或精准同义替换。"
+        },
+        {
+          "letter": "E",
+          "name": "Explain · 拆解因果机理（最关键！）",
+          "desc": "追问自己“为什么 A 会导致 B？”把中间跳过的逻辑链补出来——这是 11 分与 14 分的真正分水岭。"
+        },
+        {
+          "letter": "E",
+          "name": "Evidence / Contrast · 具象落地或反面印证",
+          "desc": "用 1 句当代微场景（无需编造假数据）或“如果不这样做会怎样”的反面推演，把抽象道理钉在地上。"
+        },
+        {
+          "letter": "L",
+          "name": "Link · 摘要回指与顺滑过渡",
+          "desc": "用摘要名词承接本层核心意思，丝滑滑向下一层论点或让步转折，绝不生硬断崖。"
+        }
+      ],
+      "makeovers": [
+        {
+          "topic": "改造示范 1｜2025.6《求职要求提高与职业准备》",
+          "beforeLabel": "❌ 改造前（10 分平淡版 · 只喊口号缺机理）",
+          "beforeText": "First, college students should do internships before graduation. Internships are very important for finding a good job. Many companies like students with work experience. If you don't have internships, it is very hard to get an offer.",
+          "beforeProblem": "4 句话全在同义反复“实习很重要”，完全没解释企业为什么看重实习、实习究竟改变了学生什么能力。",
+          "afterLabel": "✅ 改造后（14 分 PEEL 引擎版 · 逻辑步步推进）",
+          "afterParts": [
+            {
+              "tag": "P · 主题句",
+              "text": "Foremost among effective preparations is bridging classroom theory with real-world workplace demands through early internships."
+            },
+            {
+              "tag": "E · 机理解释",
+              "text": "Academic courses primarily cultivate conceptual frameworks, yet employers increasingly screen for candidates who can translate abstract knowledge into tangible solutions under real deadlines."
+            },
+            {
+              "tag": "E · 具象印证",
+              "text": "By tackling live projects—whether analyzing user data or coordinating across teams—undergraduates uncover skill gaps early and build verifiable portfolios rather than relying on a bare diploma."
+            },
+            {
+              "tag": "L · 回扣过渡",
+              "text": "Such hands-on exposure not only sharpens technical competence but also clarifies career direction before graduation arrives."
+            }
+          ]
+        },
+        {
+          "topic": "改造示范 2｜2025.6《负责任使用社交媒体》",
+          "beforeLabel": "❌ 改造前（9 分泛谈版 · 逻辑跳跃）",
+          "beforeText": "Social media has a lot of fake news. People share them very fast and this is very bad for society. Also, some people say bad words online and hurt others. So we must be responsible.",
+          "beforeProblem": "主语跳来跳去，词汇低幼（a lot of / very bad / say bad words），没有揭示算法放大与个体责任之间的深层联系。",
+          "afterLabel": "✅ 改造后（14 分 PEEL 引擎版 · 丝滑连贯）",
+          "afterParts": [
+            {
+              "tag": "P · 主题句",
+              "text": "The urgency of responsible digital conduct stems largely from the unprecedented amplification power of social platforms."
+            },
+            {
+              "tag": "E · 机理解释",
+              "text": "Because engagement-driven algorithms reward outrage and sensationalism, a single unverified rumor or impulsive remark can reach millions before facts ever catch up."
+            },
+            {
+              "tag": "E · 反面印证",
+              "text": "Once unleashed, such viral misinformation erodes public trust and inflicts lasting psychological harm on targeted individuals."
+            },
+            {
+              "tag": "L · 顺滑过渡",
+              "text": "Pause-and-verify habits therefore cease to be minor personal virtues; they become essential civic safeguards."
+            }
+          ]
+        }
+      ]
+    },
+    "cohesionMastery": [
+      {
+        "num": "第 1 招",
+        "title": "旧信息 → 新信息链（Given-to-New Flow）",
+        "principle": "英文最舒服的阅读节奏是：上一句结尾抛出【新概念 B】，下一句开头立刻把【B】作为主语或状语接住，再引出【新概念 C】。形成 A→B，B→C，C→D 的连锁多米诺，阅卷人读起来毫无卡顿！",
+        "badExample": "AI generates essays quickly. Students lose creativity easily. Critical thinking requires effort.",
+        "goodExample": "AI generates polished drafts in seconds. Yet relying on [such effortless outputs] skips [the mental friction of drafting]. It is precisely [this productive struggle] that forges genuine creativity.",
+        "note": "看方括号里的接力棒：polished drafts → such effortless outputs → mental friction → this productive struggle，一环扣一环！"
+      },
+      {
+        "num": "第 2 招",
+        "title": "学术摘要名词回指（Shell Nouns 宝库）",
+        "principle": "绝不要满篇用孤零零的 This / It 指代前一整句话！把 This 升级成「This/Such + 精准抽象名词」，一句话同时完成【无缝衔接上文】+【学术词汇提档】双重加分！",
+        "shellNouns": [
+          {
+            "phrase": "This shift / This structural shift",
+            "zh": "这一转变",
+            "use": "承接社会、技术或观念变化（AI 普及、城市化、就业门槛升级）"
+          },
+          {
+            "phrase": "Such overreliance / Such passive dependence",
+            "zh": "这种过度依赖",
+            "use": "承接依赖 AI、算法、手机或父母过度保护"
+          },
+          {
+            "phrase": "This imbalance / This mismatch",
+            "zh": "这种失衡/错配",
+            "use": "承接重理论轻实践、工作生活失衡、供给与需求脱节"
+          },
+          {
+            "phrase": "Such cognitive offloading",
+            "zh": "这种认知卸载",
+            "use": "承接把思考、记忆、构思外包给工具"
+          },
+          {
+            "phrase": "This inner steadiness / This discipline",
+            "zh": "这种内在定力",
+            "use": "承接自律、坚持、延迟满足等个人品质"
+          },
+          {
+            "phrase": "Such constructive dialogue",
+            "zh": "这种建设性对话",
+            "use": "承接理性讨论、求同存异、化解分歧"
+          },
+          {
+            "phrase": "These mounting pressures",
+            "zh": "这些日益加剧的压力",
+            "use": "承接学业焦虑、就业内卷、城市快节奏"
+          },
+          {
+            "phrase": "This erosion / This disconnection",
+            "zh": "这种侵蚀/割裂",
+            "use": "承接创造力退化、人与自然疏离、亲情淡漠"
+          },
+          {
+            "phrase": "Such hands-on exposure",
+            "zh": "这种实践历练",
+            "use": "承接实习、调研、志愿服务等社会实践"
+          },
+          {
+            "phrase": "This shared endeavor / Such concerted effort",
+            "zh": "这一共同努力",
+            "use": "尾段承接个人+学校+社会多主体协同举措"
+          }
+        ]
+      },
+      {
+        "num": "第 3 招",
+        "title": "语义级过渡，彻底戒掉 Firstly / Secondly / Thirdly",
+        "principle": "序号词把文章切成了孤立的 PPT 列表；语义级过渡词则直接告诉读者“下一句和上一句是什么逻辑关系”（首要、递进、反转、深化、因果）。",
+        "matrix": [
+          {
+            "fn": "引出第一层核心原因/价值",
+            "avoid": "Firstly, ... / First of all, ...",
+            "use": "Foremost among these factors is ... / The primary driver lies in ..."
+          },
+          {
+            "fn": "自然递进到第二层（由个人→长远/社会）",
+            "avoid": "Secondly, ... / Besides, ...",
+            "use": "Equally noteworthy is ... / Beyond individual gains, ... / Just as crucially, ..."
+          },
+          {
+            "fn": "优雅让步后转折（14 分王牌！）",
+            "avoid": "However, every coin has two sides.",
+            "use": "Admittedly, ...; yet ... / While this concern is well-founded, ... / Yet this erosion is by no means inevitable."
+          },
+          {
+            "fn": "引入具体当代场景印证",
+            "avoid": "For example, ...",
+            "use": "A telling illustration can be seen in ... / Take, for instance, ... / Consider how ..."
+          },
+          {
+            "fn": "收尾由论证自然滑向对策",
+            "avoid": "In conclusion, we should...",
+            "use": "Addressing this challenge therefore calls for ... / Safeguarding ... demands ..."
+          }
+        ]
+      },
+      {
+        "num": "第 4 招",
+        "title": "「三处精准放亮点」原则（绝不句句炫技！）",
+        "principle": "一篇 195 词的六级作文大约只有 9–11 句话。强行把 10 句话全都写成套娃长难句，不仅极易犯语法错，反而显得累赘难读。真正的 14 分高手采用“7 句干净地道 + 3 处精准高光”的黄金配比：",
+        "hooks": [
+          {
+            "spot": "高光位 ① · 首段尾句（Thesis 定调句）",
+            "move": "用 While A..., B... 或 not ... but ... 一句定调，展示审题锐度。"
+          },
+          {
+            "spot": "高光位 ② · 主体段中后段（让步反驳句）",
+            "move": "用 Admittedly..., yet... 或一句精准的「摘要名词 + 因果推进」拉出思辨高度。"
+          },
+          {
+            "spot": "高光位 ③ · 尾段收束句（压轴定音句）",
+            "move": "用 Only when/by ... can/will ...（部分倒装）或 It is through ... that ...（强调句），零风险拿满尾印象分。"
+          }
+        ]
+      }
+    ]
+  },
+  "cases": [
+    {
+      "rank": 1,
+      "id": "case_01_self_discipline",
+      "fileSlug": "01_2024.12_自律与个人成长_现象价值深化型",
+      "exam": "2024年12月 · 卷一真题",
+      "shortTitle": "自律与个人成长",
+      "title": "自律在学生个人成长中的重要性",
+      "freqBadge": "TOP 01 · 最高频题型（占比 ~30%）",
+      "typeTag": "给定首句 · 个人品质价值深化",
+      "skeleton": "骨架 A · 价值深化 + 多主体落地",
+      "corpusBridge": "调用《WritingStudio》TOP 01 独立学习与个人成长：delayed gratification / compounding progress / emotional resilience / distraction-free environment",
+      "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"Nowadays, more and more students have realized the importance of self-discipline in their personal growth.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
+      "fourCuts": {
+        "scope": "self-discipline（自律）× students' personal growth（大学生个人成长），切忌泛泛而谈“成功学”或跑偏到“时间管理软件推荐”。",
+        "relation": "importance（单边核心价值深化）→ 但要通过“破除误解（自律≠苦行压抑）”增加成年人思辨张力。",
+        "hiddenTask": "① 为什么“当下”大学生尤其需要自律（脱离监管 + 算法争夺注意力）？② 自律究竟通过什么机理促进成长（延迟满足 + 情绪韧性）？③ 怎样可持续地培养自律？",
+        "corpusMapping": "直接从【TOP 01 独立学习与个人成长】提取 delayed gratification、compounding progress、emotional resilience，再联动【TOP 06 心理健康】化解“拖延内疚感”。",
+        "fatalTrap": "❌ 写成年年撞车的空洞鸡汤（自律很重要 → 按时写作业 → 爱迪生很自律 → 我们必须自律），缺乏时代语境与因果机理，死锁 9–10 分。",
+        "goldenThesis": "✅ 在算法疯狂争夺注意力的时代，自律不是冰冷束缚，而是借由延迟满足与稳健习惯撬动复利成长与情绪韧性的内在架构。"
+      },
+      "threeMinOutline": [
+        "P1（~52词）：原样抄首句 → 锚定当代痛点（算法推送劫持注意力）→ 亮明反常识立意（自律不是牢笼，而是把野心转化为实力的静默架构）。",
+        "P2（~98词）：Foremost 引出“延迟满足→复利成长”机理（外语/科研微场景）→ This inner steadiness 摘要名词衔接至“情绪韧性” → Admittedly..., yet... 让步反驳“自律=压抑，实则带来免于拖延内疚的自由”。",
+        "P3（~48词）：破局方法（靠微习惯与无干扰环境系统，而非空喊苦撑）→ It is through ... that ... 强调句高级收尾。"
+      ],
+      "paragraphs": [
+        {
+          "label": "第一段 · 破题定调（切入时代痛点 + 反常识隐喻立意）",
+          "sentences": [
+            {
+              "role": "照抄给定首句",
+              "roleType": "prompt",
+              "en": "Nowadays, more and more students have realized the importance of self-discipline in their personal growth.",
+              "zh": "如今，越来越多的学生已经意识到自律在个人成长中的重要性。",
+              "mentorNote": "给定首句必须一字不差、完整放在第一段第一句！千万不要自以为是地改写或塞到第二句，否则直接触碰形式扣分红线。"
+            },
+            {
+              "role": "时代痛点锚定",
+              "roleType": "explain",
+              "en": "In an age engineered to hijack attention through endless notifications and algorithmic feeds, autonomy without restraint easily dissolves into aimless distraction.",
+              "zh": "在这个通过无休止的弹窗与算法推送刻意劫持注意力的时代，缺乏克制的自由极易滑向漫无目的的分心。",
+              "mentorNote": "点睛之笔！立刻把老套的“自律”放进当代大学生最真实的手机/算法干扰语境，engineered to hijack attention 与 autonomy without restraint 瞬间拉开和模板文的代差。"
+            },
+            {
+              "role": "破题定调·Thesis",
+              "roleType": "thesis",
+              "en": "Far from being a rigid cage, genuine self-discipline serves as the quiet architecture that turns abstract ambition into lasting capability.",
+              "zh": "真正的自律远非僵硬的牢笼，而是一套将抽象抱负转化为持久实力的静默架构。",
+              "mentorNote": "【高光位 ①】用 Far from being... 破除刻板印象，直接给出贯穿全文的核心定义，阅卷人看到首段尾句基本已把你划入 13–15 优秀候选池！"
+            }
+          ]
+        },
+        {
+          "label": "第二段 · PEEL 机理深化 + 摘要名词过渡 + 让步反驳",
+          "sentences": [
+            {
+              "role": "PEEL·主题句",
+              "roleType": "point",
+              "en": "Foremost among its rewards is the power of delayed gratification.",
+              "zh": "自律带来的首要回报，便是延迟满足的力量。",
+              "mentorNote": "用 Foremost among... 替代烂大街的 Firstly，简洁有力；一句点出认知心理学高频学术词 delayed gratification（延迟满足）。"
+            },
+            {
+              "role": "PEEL·机理解释",
+              "roleType": "explain",
+              "en": "Complex mastery—whether acquiring a foreign language or conducting independent research—demands sustained focus long before visible rewards arrive.",
+              "zh": "复杂能力的精进——无论是掌握一门外语还是开展独立科研——都要求在看得见的回报到来之前保持长期专注。",
+              "mentorNote": "插入破折号微举例（外语学习/独立科研），贴合大学生真实学习生活，用一句自然解释清楚“为什么必须延迟满足”。"
+            },
+            {
+              "role": "PEEL·结果推进",
+              "roleType": "evidence",
+              "en": "By choosing deep effort over instant comfort, students unlock compounding progress that fleeting bursts of motivation can never replicate.",
+              "zh": "通过选择深度投入而非即时安逸，学生得以撬动复利式成长——这是三分钟热度永远无法复制的。",
+              "mentorNote": "compounding progress（复利进步）对比 fleeting bursts of motivation（转瞬即逝的热血），极具外刊说服力。"
+            },
+            {
+              "role": "摘要名词回指",
+              "roleType": "cohesion",
+              "en": "This inner steadiness also fortifies emotional resilience: when setbacks occur, disciplined learners rely on dependable routines rather than fragile moods to regain momentum.",
+              "zh": "这种内在定力还能增强情绪韧性：当挫折来袭时，自律的学习者依靠稳固的日常节奏而非脆弱的情绪来重拾动力。",
+              "mentorNote": "【连贯绝招】绝不用 Secondly！直接用 This inner steadiness（摘要名词回指前句深度投入带来的稳态）丝滑推导出第二个维度“情绪韧性”，冒号展开极其利落。"
+            },
+            {
+              "role": "让步反驳亮点",
+              "roleType": "concede",
+              "en": "Admittedly, discipline is often mistaken for joyless self-denial; yet in practice, honoring clear boundaries liberates students from chronic procrastination and guilt.",
+              "zh": "诚然，自律常被误解为毫无乐趣的自我克制；然而在实践中，守住清晰边界恰恰把学生从长期拖延与内疚中解放出来。",
+              "mentorNote": "【高光位 ②】神来之笔！主动回应反对声音并用“自律带来免于拖延与内疚的真自由”反驳，和首段 Far from being a rigid cage 形成完美首尾闭环！"
+            }
+          ]
+        },
+        {
+          "label": "第三段 · 系统化落地对策 + 强调句收束",
+          "sentences": [
+            {
+              "role": "对策总起",
+              "roleType": "action",
+              "en": "Cultivating such self-command requires smart systems rather than heroic willpower.",
+              "zh": "培养这种自我掌控力靠的不是悲壮的硬扛，而是聪明的日常系统。",
+              "mentorNote": "用 such self-command 再次回指“自律”（避免全文重复 8 次 self-discipline），点出极具现代感的落地方针。"
+            },
+            {
+              "role": "具体落地动作",
+              "roleType": "action",
+              "en": "Starting with modest, trackable daily habits and intentionally curating distraction-free study spaces makes consistency sustainable.",
+              "zh": "从适度且可追踪的微习惯起步，并有意识地打造无干扰的学习空间，能让坚持变得可持续。",
+              "mentorNote": "动名词并列作主语 + 两条真正能执行的建议（微习惯 + 物理环境设计），彻底告别“we should try our best”式空话。"
+            },
+            {
+              "role": "强调句收束",
+              "roleType": "close",
+              "en": "Ultimately, it is through these quiet daily choices that young people author their own growth.",
+              "zh": "归根结底，正是通过这些静默的日常选择，年轻人亲手书写了属于自己的成长。",
+              "mentorNote": "【高光位 ③】It is through ... that ... 强调句零语法风险，动词 author（书写/主导）点石成金，余韵十足！"
+            }
+          ]
+        }
+      ],
+      "cohesionXray": [
+        "首段 → 中段：首段结尾抛出 quiet architecture（静默架构）→ 中段首句用 its rewards 直接指代 self-discipline，零断层进入论证。",
+        "中段内部连贯：deep effort / compounding progress → 下一句主语立刻用摘要名词 This inner steadiness（这种内在定力）接棒，推出情绪韧性。",
+        "闭环呼应：首段 Far from being a rigid cage ↔ 中段结尾 liberates students from chronic procrastination ↔ 尾段 quiet daily choices，整篇文章像一体铸造！"
+      ],
+      "wordCount": 188,
+      "sentenceCount": 11
+    },
+    {
+      "rank": 2,
+      "id": "case_02_ai_creativity",
+      "fileSlug": "02_2025.6_AI对人类创造力的担忧_科技隐忧辩证型",
+      "exam": "2025年6月 · 卷三真题",
+      "shortTitle": "AI 与人类创造力",
+      "title": "AI 技术对人类创造力的负面担忧",
+      "freqBadge": "TOP 02 · 时代头号风口（AI 必考靶心）",
+      "typeTag": "给定首句 · 科技隐忧辩证平衡",
+      "skeleton": "骨架 B · 隐忧剖析 + 辩证平衡",
+      "corpusBridge": "调用《WritingStudio》TOP 02 科技AI与数字素养：cognitive offloading / homogenized outputs / algorithmic recombination / human-in-the-loop",
+      "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"With the increasing application of AI technology, there is a growing concern that it may negatively impact human creativity.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
+      "fourCuts": {
+        "scope": "AI technology × human creativity（人类创造力）。严禁跑题去谈工厂失业、隐私泄露、无人驾驶或网购便利！",
+        "relation": "growing concern（合理担忧，非绝对定论）→ 最佳立场是“辩证平衡”：盲目外包确实侵蚀创意，理性协同反能放大原创力。",
+        "hiddenTask": "① 为什么 AI 会伤害人类创造力（讲清机制，不只喊“变懒”）？② AI 真的注定摧毁创造力吗（辩证反转）？③ 个人与教育界如何划定人机边界？",
+        "corpusMapping": "直接提取【TOP 02 科技AI】的 cognitive offloading、homogenized outputs、cross-disciplinary inquiry 与【TOP 01 独立学习】的 original reasoning。",
+        "fatalTrap": "❌ 看见 AI 两个字母就默写提前准备好的“AI 利弊万能文（失业+隐私+效率）”，完全没紧扣 creativity，惨落 8 分。",
+        "goldenThesis": "✅ 威胁原创力的并非人工智能本身，而是人类不加批判的被动依赖；划清边界并合理协同，技术反能拓展创造边界。"
+      },
+      "threeMinOutline": [
+        "P1（~55词）：原样抄首句 → not AI itself, but our uncritical reliance 精准切割矛盾 → While passive dependence..., thoughtful collaboration... 亮明辩证立场。",
+        "P2（~96词）：先拆隐忧机理（外包构思 → 跳过 productive struggle → Such cognitive offloading 回指 → 算法重组致产出同质化）→ Yet this erosion is by no means inevitable 漂亮反转 → 解放重复检索后聚焦跨学科与审美飞跃。",
+        "P3（~45词）：deliberate boundaries 总起 → 个人（把 AI 当发问跳板而非捷径）+ 教育（奖励原创推理而非光鲜成品）→ Only when ... will ... 倒装收束。"
+      ],
+      "paragraphs": [
+        {
+          "label": "第一段 · 切割争议焦点 + 倾斜式辩证立意",
+          "sentences": [
+            {
+              "role": "照抄给定首句",
+              "roleType": "prompt",
+              "en": "With the increasing application of AI technology, there is a growing concern that it may negatively impact human creativity.",
+              "zh": "随着人工智能技术的日益应用，人们越来越担心它可能会对人类创造力产生负面影响。",
+              "mentorNote": "一字不差照抄给定首句，稳妥拿下第一视觉分。"
+            },
+            {
+              "role": "精准切割焦点",
+              "roleType": "explain",
+              "en": "Yet a closer look suggests that what threatens originality is not artificial intelligence itself, but our uncritical reliance on it.",
+              "zh": "然而进一步审视就会发现，真正威胁原创力的并非人工智能本身，而是我们对它不加批判的依赖。",
+              "mentorNote": "用 originality 精准同义替换 creativity，用 not A, but B 结构一句话把泛泛的“技术恐惧”精准缩口到“人的使用方式”！"
+            },
+            {
+              "role": "破题定调·Thesis",
+              "roleType": "thesis",
+              "en": "While passive dependence risks dulling imaginative thinking, thoughtful collaboration can actually expand our creative horizons.",
+              "zh": "尽管被动依赖可能会钝化想象力，但富有深度的协同合作反而能拓展我们的创造视野。",
+              "mentorNote": "【高光位 ①】用对称的 While 句型（passive dependence vs. thoughtful collaboration）立下全文骨架 B 的双翼，后续两段全部从这里自然长出来。"
+            }
+          ]
+        },
+        {
+          "label": "第二段 · 先破风险机理，再强力辩证反转",
+          "sentences": [
+            {
+              "role": "PEEL·主题句",
+              "roleType": "point",
+              "en": "The danger stems primarily from how generative tools reshape the creative process.",
+              "zh": "这种风险主要源于生成式工具重塑创作过程的方式。",
+              "mentorNote": "用 The danger 直接回指前段风险，把视角聚焦到“创作过程（creative process）”这一精准切口。"
+            },
+            {
+              "role": "PEEL·机理解释",
+              "roleType": "explain",
+              "en": "When learners routinely outsource brainstorming and drafting to algorithms, they bypass the productive struggle from which breakthroughs genuinely emerge.",
+              "zh": "当学习者习惯性地将头脑风暴和起草外包给算法时，他们便跳过了真正孕育突破的“有益思维摩擦”。",
+              "mentorNote": "绝佳的机理解释！不是空说“变懒”，而是道破认知本质：跳过 productive struggle（有益挣扎）就没有真正突破，from which 定语从句精准高级。"
+            },
+            {
+              "role": "摘要名词回指",
+              "roleType": "cohesion",
+              "en": "Such cognitive offloading gradually breeds homogenized outputs, as models merely recombine existing patterns rather than challenge established assumptions.",
+              "zh": "这种认知卸载会逐渐催生同质化产出，因为模型仅仅是在重组既有模式，而非挑战固有假设。",
+              "mentorNote": "【连贯绝招】Such cognitive offloading 一词凝练概括前句整个外包行为，同时揭示大模型的底层局限（recombine existing patterns），深度直接吊打 11 分卷！"
+            },
+            {
+              "role": "辩证反转钩子",
+              "roleType": "concede",
+              "en": "Yet this erosion is by no means inevitable.",
+              "zh": "然而，这种侵蚀绝非不可避免。",
+              "mentorNote": "【高光位 ②】全篇最提神的 7 词短句！长句之后猛然来一句斩钉截铁的语义转折，既调节节奏，又用 this erosion 精准承接上句，丝滑切换至辩证反面。"
+            },
+            {
+              "role": "辩证立论落地",
+              "roleType": "evidence",
+              "en": "When freed from repetitive information retrieval and routine formatting, creators can devote far more mental energy to cross-disciplinary inquiry, aesthetic judgment, and bold conceptual leaps—realms where lived human experience remains irreplaceable.",
+              "zh": "当从重复的信息检索和繁琐的排版中解放出来后，创作者便能将更多心智投入跨学科探索、审美判断与大胆的概念飞跃——在这些领域，人类亲历的生命经验依然无可替代。",
+              "mentorNote": "省略主语的状语从句 When freed from... 简洁地道，三连平行名词短语 + 破折号同位语 realms where...，精准界定人类创造力的不可替代边界！"
+            }
+          ]
+        },
+        {
+          "label": "第三段 · 划清人机边界 + 倒装收束",
+          "sentences": [
+            {
+              "role": "因果承接对策",
+              "roleType": "action",
+              "en": "Safeguarding creativity in the AI era therefore demands deliberate boundaries.",
+              "zh": "因此，在人工智能时代守护创造力需要有意识地划清边界。",
+              "mentorNote": "用 therefore 把中段剖析自然引入尾段对策，动名词短语作主语干练利落。"
+            },
+            {
+              "role": "双主体精准对策",
+              "roleType": "action",
+              "en": "Individuals should use algorithms as a springboard for questioning rather than a shortcut for answers, while educators ought to reward original reasoning over polished final products.",
+              "zh": "个体应将算法当作激发提问的跳板而非索取答案的捷径，而教育者则应奖励原创推理过程，而非仅仅看重光鲜的最终成品。",
+              "mentorNote": "springboard vs. shortcut、original reasoning vs. polished final products 两组神仙对照，直击当下高校 AI 作业的现实痛点！"
+            },
+            {
+              "role": "倒装收束亮点",
+              "roleType": "close",
+              "en": "Only when human curiosity remains firmly in the driver's seat will technology amplify, rather than eclipse, our creative potential.",
+              "zh": "唯有当人类的好奇心牢牢掌握方向盘时，技术才会放大而非遮蔽我们的创造潜能。",
+              "mentorNote": "【高光位 ③】Only when ... will ... 零风险部分倒装 + amplify rather than eclipse 精准动词对照，收尾气场满分！"
+            }
+          ]
+        }
+      ],
+      "cohesionXray": [
+        "Given → New 接力：outsource brainstorming and drafting → Such cognitive offloading → breeds homogenized outputs → Yet this erosion is by no means inevitable。",
+        "主旨锁链：全文 3 段核心词全部紧扣 creativity / originality / imaginative thinking / conceptual leaps / creative potential，零跑题、零废话。",
+        "长短句节奏：中段 3 个信息高密度长句后紧接 7 词短句 Yet this erosion is by no means inevitable.，阅卷人读起来极度通畅舒适。"
+      ],
+      "wordCount": 198,
+      "sentenceCount": 11
+    },
+    {
+      "rank": 3,
+      "id": "case_03_social_media",
+      "fileSlug": "03_2025.6_社交媒体负责任使用_隐含任务对策型",
+      "exam": "2025年6月 · 卷二真题",
+      "shortTitle": "负责任使用社交媒体",
+      "title": "正确且负责任地使用社交媒体",
+      "freqBadge": "TOP 03 · 现象隐含任务高频模板",
+      "typeTag": "给定首句 · Why(危害) + How(规范)双任务",
+      "skeleton": "骨架 A/B 融合 · 危害机理 + 责任落地",
+      "corpusBridge": "调用《WritingStudio》TOP 02 科技AI与数字素养：engagement-driven algorithms / viral misinformation / echo chambers / digital citizenship",
+      "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"As social media is used more and more extensively, there is a growing awareness of the importance of using it properly and responsibly.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
+      "fourCuts": {
+        "scope": "social media × properly and responsibly（正确且负责任地使用）。核心落在“公共数字公民责任”，而不只是“少玩手机防近视”！",
+        "relation": "growing awareness of the importance → 典型的“现象背后藏着 Why（为何迫切）+ How（怎么算负责任）”双轨结构。",
+        "hiddenTask": "① Why：为何社交媒体上的不负责行为破坏力远大于线下（算法放大 + 匿名失范）？② How：个体与平台各自该承担什么责任？",
+        "corpusMapping": "调用【TOP 02 科技AI与数字素养】的 viral misinformation、echo chambers、verify sources、digital boundaries，联动【TOP 05 社会治理】的 civic accountability。",
+        "fatalTrap": "❌ 把整篇文章写成“大学生刷抖音熬夜挂科、损害视力”，只答了个人作息而完全漏掉 responsibly（对他者与公共空间的责任）！",
+        "goldenThesis": "✅ 社交媒体已演变为高放大率的公共广场；唯有兼具理性核查、尊重隐私的个体自律与透明的平台治理，方能守住健康数字生态。"
+      },
+      "threeMinOutline": [
+        "P1（~54词）：原样抄首句 → 指出社交媒体已超越私密聊天，成为塑造舆论的公共广场 → 亮明立场：正因其影响力巨大，负责任使用关乎个人福祉与社会信任。",
+        "P2（~94词）：Why 层面拆解双机理——① 算法追逐流量放大谣言与情绪（engagement-driven algorithms → viral misinformation）→ ② Such reckless conduct 摘要名词过渡到网络暴力与信息茧房 → 轻度让步：表达自由固然珍贵，但不等同于免责伤害他人。",
+        "P3（~50词）：How 层面精准界定“负责任使用”三动作（核实信源 + 克制友善评论 + 尊重隐私）+ 平台优化算法推荐 → Only through ... can ... 倒装收尾。"
+      ],
+      "paragraphs": [
+        {
+          "label": "第一段 · 升维语境（私人娱乐 → 公共广场）",
+          "sentences": [
+            {
+              "role": "照抄给定首句",
+              "roleType": "prompt",
+              "en": "As social media is used more and more extensively, there is a growing awareness of the importance of using it properly and responsibly.",
+              "zh": "随着社交媒体使用得越来越广泛，人们日益意识到正确且负责任地使用它的重要性。",
+              "mentorNote": "原样照抄给定首句，注意 extensively 和 properly and responsibly 拼写零失误。"
+            },
+            {
+              "role": "语境升维定调",
+              "roleType": "explain",
+              "en": "No longer merely a channel for casual updates, online platforms now function as a digital public square that shapes public opinion and interpersonal norms.",
+              "zh": "网络平台已不再仅仅是分享日常的渠道，而演变为塑造公众舆论与人际规范的数字公共广场。",
+              "mentorNote": "高明的一步升维！用 digital public square（数字公共广场）立刻把话题从“玩手机耽误学习”拔高到“公共责任”的 14 分格局。"
+            },
+            {
+              "role": "破题定调·Thesis",
+              "roleType": "thesis",
+              "en": "Precisely because every click and comment carries amplified social weight, responsible engagement has become indispensable to both individual well-being and civic trust.",
+              "zh": "正因每一次点击与评论都承载着被放大的社会分量，负责任的参与已成为守护个人福祉与社会信任的必备前提。",
+              "mentorNote": "【高光位 ①】Precisely because... 因果紧锁前句，indispensable to both A and B 一句稳稳确立全文主轴。"
+            }
+          ]
+        },
+        {
+          "label": "第二段 · Why 拆解算法放大机理 + 表达自由让步反驳",
+          "sentences": [
+            {
+              "role": "PEEL·主题句",
+              "roleType": "point",
+              "en": "The urgency of digital accountability stems chiefly from the unprecedented amplification power of engagement-driven algorithms.",
+              "zh": "数字问责的紧迫性，主要源于流量导向算法前所未有的放大效应。",
+              "mentorNote": "用 digital accountability 同义替换 using it responsibly，直击当代社交媒体运转的核心机制（engagement-driven algorithms）。"
+            },
+            {
+              "role": "PEEL·机理解释",
+              "roleType": "explain",
+              "en": "When platforms reward outrage and sensationalism, a single unverified rumor or impulsive attack can reach millions before facts ever catch up.",
+              "zh": "当平台偏爱煽动愤怒与耸人听闻的内容时，一条未经证实的谣言或冲动的人身攻击往往在真相追上之前就已传遍数百万人。",
+              "mentorNote": "精准拆解“为什么随手转发一句会酿成大祸”的底层逻辑，画面感极强。"
+            },
+            {
+              "role": "摘要名词回指",
+              "roleType": "cohesion",
+              "en": "Such reckless conduct not only erodes social trust and inflicts lasting psychological harm on targeted individuals, but also traps users inside polarized echo chambers.",
+              "zh": "这种草率失范的行为不仅侵蚀社会信任、给受害者带来持久心理创伤，还把用户困在极端对立的回音室中。",
+              "mentorNote": "【连贯绝招】Such reckless conduct 回指前句的造谣与攻击，not only ... but also ... 一次带出三大高分短语：erodes social trust / psychological harm / polarized echo chambers。"
+            },
+            {
+              "role": "让步反驳亮点",
+              "roleType": "concede",
+              "en": "Admittedly, social media thrives on open expression; yet genuine freedom of speech has never meant a license to deceive, harass, or violate others' privacy.",
+              "zh": "诚然，社交媒体的活力源于开放表达；然而真正的言论自由从来不意味着欺骗、骚扰或侵犯他人隐私的通行证。",
+              "mentorNote": "【高光位 ②】极具思想锐度的让步反驳！用 license（放任的通行证）呼应六级高频熟词生义，把“自由 vs 责任”的边界讲得无可挑剔。"
+            }
+          ]
+        },
+        {
+          "label": "第三段 · How 精准落地“负责任三动作” + 倒装收束",
+          "sentences": [
+            {
+              "role": "个人具体行动",
+              "roleType": "action",
+              "en": "Practicing responsible usage therefore begins with concrete everyday habits: verifying sources before sharing, disagreeing with civility, and setting healthy screen boundaries.",
+              "zh": "因此，践行负责任的使用应从具体的日常习惯起步：转发前核查信源、理性文明地表达分歧，并设定健康的屏幕边界。",
+              "mentorNote": "冒号后用三个干净利落的动名词短语直接回答“什么叫 properly and responsibly”，干货满满、毫无空话！"
+            },
+            {
+              "role": "平台协同职责",
+              "roleType": "action",
+              "en": "Meanwhile, platforms must strengthen fact-checking mechanisms and curb algorithmic bias rather than profiting passively from online hostility.",
+              "zh": "与此同时，平台必须强化事实核查机制并遏制算法偏见，而非坐享网络戾气带来的流量红利。",
+              "mentorNote": "Meanwhile 自然拓展到第二个责任主体（平台），让对策格局瞬间完整。"
+            },
+            {
+              "role": "倒装收束亮点",
+              "roleType": "close",
+              "en": "Only through such shared stewardship can social media fulfill its promise of connecting, rather than dividing, our world.",
+              "zh": "唯有通过这种共同守护，社交媒体才能兑现连接世界而非撕裂世界的初衷。",
+              "mentorNote": "【高光位 ③】such shared stewardship（这种共同守护）摘要回指个人+平台，Only through ... can ... 倒装 + connecting rather than dividing 对照收尾，完美！"
+            }
+          ]
+        }
+      ],
+      "cohesionXray": [
+        "语境牵引：digital public square → amplified social weight → engagement-driven algorithms，层层递进毫无跳跃。",
+        "摘要名词两次发力：中段 Such reckless conduct 承接谣言/攻击；尾段 such shared stewardship 承接个体习惯+平台治理。",
+        "任务零遗漏：前半回应 Why（算法放大+信任侵蚀），后半精准交付 How（核源+文明+边界+平台核查），完全命中阅卷官的隐含得分表。"
+      ],
+      "wordCount": 209,
+      "sentenceCount": 10
+    },
+    {
+      "rank": 4,
+      "id": "case_04_career_readiness",
+      "fileSlug": "04_2025.6_就业要求提高与职业准备_青年成长实践型",
+      "exam": "2025年6月 · 卷一真题",
+      "shortTitle": "求职要求与职业准备",
+      "title": "求职要求提高与大学生职业准备",
+      "freqBadge": "TOP 04 · 考生切身高频赛道",
+      "typeTag": "给定首句 · 现实动因 + 落地路径",
+      "skeleton": "骨架 A · 动因剖析 + 双支柱对策",
+      "corpusBridge": "调用《WritingStudio》TOP 03 大学教育与职业发展：credential inflation / bridge theory and practice / verifiable portfolios / transferable soft skills",
+      "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"As requirements for job applications are getting increasingly higher, college students ought to be better prepared for their future careers.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
+      "fourCuts": {
+        "scope": "higher job application requirements × college students' career preparation（大学生如何主动做更充分的职业准备）。",
+        "relation": "因果推进（As 就业门槛抬升 → 大学生 ought to 主动提质准备），重在建设性路径，而非抱怨社会内卷。",
+        "hiddenTask": "① 为什么如今招聘门槛越来越高（仅靠一纸文凭不够了）？② 大学生具体应从哪两大核心支柱做准备（硬实力实践转化 + 软技能跨界适应）？③ 学校与个人如何配合？",
+        "corpusMapping": "调用【TOP 03 大学教育与职业发展】的 bridge classroom theory and workplace demands、hands-on exposure、interdisciplinary agility，联动【TOP 01 独立学习】的 continuous upskilling。",
+        "fatalTrap": "❌ ① 写满两段抱怨找工作难、批评企业学历歧视；② 写成杂乱无章的 8 条碎片清单（买西装、早起、写简历、考驾照），毫无深度。",
+        "goldenThesis": "✅ 招聘标准抬升本质上是产业升级对复合型人才的筛选；大学生须将专业深度转化为可验证的实践成果，同时锻造可迁移的软实力与终身学习力。"
+      },
+      "threeMinOutline": [
+        "P1（~50词）：原样抄首句 → 指出技术革新与学历普及使单一文凭不再保底 → Thesis：主动将校园四年转化为能力锻造期是唯一正道。",
+        "P2（~100词）：聚焦两大高含金量支柱（少即是多！）——① 支柱一：通过早期实习与项目实战把理论转化为可验证作品（verifiable portfolios）→ ② Beyond technical mastery 过渡至支柱二：沟通协作与跨学科适应力（transferable soft skills），并加一句轻度让步：扎实专业底盘仍是前提。",
+        "P3（~48词）：大学端提供职业指导与产教合作 + 学生端尽早复盘规划 → With proactive preparation... 分词/介词结构昂扬收束。"
+      ],
+      "paragraphs": [
+        {
+          "label": "第一段 · 客观定因（告别抱怨）+ 主动立意",
+          "sentences": [
+            {
+              "role": "照抄给定首句",
+              "roleType": "prompt",
+              "en": "As requirements for job applications are getting increasingly higher, college students ought to be better prepared for their future careers.",
+              "zh": "随着求职要求变得越来越高，大学生应当为未来的职业生涯做好更充分的准备。",
+              "mentorNote": "准确完整照抄给定首句。"
+            },
+            {
+              "role": "深层动因点破",
+              "roleType": "explain",
+              "en": "Driven by rapid technological shifts and a surging pool of graduates, a university diploma alone no longer guarantees a smooth transition into the workforce.",
+              "zh": "受技术快速迭代与毕业生规模攀升的双重驱动，单凭一纸大学文凭已不再保证顺利踏入职场。",
+              "mentorNote": "过去分词 Driven by... 开篇简洁有力！冷静分析市场变化原因，比“抱怨内卷太严重”成熟十倍。"
+            },
+            {
+              "role": "破题定调·Thesis",
+              "roleType": "thesis",
+              "en": "To thrive in this competitive landscape, undergraduates must move beyond passive exam-taking and build demonstrable competence early on.",
+              "zh": "要在这一竞争格局中脱颖而出，本科生必须跳出被动应试，尽早锻造可验证的实战胜任力。",
+              "mentorNote": "【高光位 ①】this competitive landscape 摘要回指前句，move beyond passive exam-taking 精准直击中国大学生痛点，引出后文“如何建构胜任力”。"
+            }
+          ]
+        },
+        {
+          "label": "第二段 · 硬实力实践转化 + 软技能跨界双支柱",
+          "sentences": [
+            {
+              "role": "PEEL·支柱一主题句",
+              "roleType": "point",
+              "en": "Foremost among effective preparations is bridging classroom theory with workplace reality through early internships and project work.",
+              "zh": "在诸多有效准备中，首要之举是通过早期实习与项目实战架起课堂理论与职场现实之间的桥梁。",
+              "mentorNote": "直接锁定高含金量支柱一：知行转化（bridging theory with reality）。"
+            },
+            {
+              "role": "PEEL·机理解释",
+              "roleType": "explain",
+              "en": "Employers increasingly favor applicants who can translate abstract concepts into tangible solutions under real constraints, rather than those who merely boast impressive transcripts.",
+              "zh": "用人单位越来越青睐能在真实约束条件下将抽象概念转化为务实方案的应聘者，而非仅仅拥有漂亮成绩单的人。",
+              "mentorNote": "对比 translate ... into tangible solutions 与 merely boast impressive transcripts，清晰解释了“为什么实习项目比单纯卷绩点更打动 HR”。"
+            },
+            {
+              "role": "摘要名词回指",
+              "roleType": "cohesion",
+              "en": "Such hands-on exposure helps students identify skill gaps early and assemble verifiable portfolios before graduation arrives.",
+              "zh": "这种实践历练能帮助学生尽早发现能力短板，并在毕业前积累起可验证的作品履历。",
+              "mentorNote": "【连贯绝招】Such hands-on exposure 精准承接前句，verifiable portfolios（可验证作品集）是非常地道的外刊职场词伙。"
+            },
+            {
+              "role": "语义递进·支柱二",
+              "roleType": "point",
+              "en": "Beyond technical proficiency, cultivating transferable soft skills—such as cross-functional communication, adaptability, and continuous learning—proves equally decisive as automation reshapes traditional roles.",
+              "zh": "在专业技能之外，随着自动化重塑传统岗位，培养跨部门沟通、适应力与持续学习等可迁移软技能同样起着决定性作用。",
+              "mentorNote": "Beyond technical proficiency 丝滑切换至支柱二，并顺带点出 automation（自动化时代）的时代洞察，格局极大！"
+            },
+            {
+              "role": "轻度让步平衡",
+              "roleType": "concede",
+              "en": "Admittedly, solid academic grounding remains the bedrock of long-term growth; yet without practical agility, even strong fundamentals struggle to shine in modern recruitment.",
+              "zh": "诚然，扎实的学术根基仍是长期成长的基石；然而缺乏实践敏锐度，再深厚的理论基础也很难在现代招聘中发光。",
+              "mentorNote": "【高光位 ②】防止阅卷人误以为你在贬低大学学业，一句 Admittedly..., yet... 既稳妥又显辩证老练！"
+            }
+          ]
+        },
+        {
+          "label": "第三段 · 校生协同 + 倒装收束",
+          "sentences": [
+            {
+              "role": "双主体协同建议",
+              "roleType": "action",
+              "en": "Realizing this readiness requires proactive effort on both sides: universities should expand industry partnerships and tailored career guidance, while students ought to explore interests early and reflect regularly on their strengths.",
+              "zh": "实现这种职业就绪需要双向奔赴：高校应拓展校企合作与针对性职业指导，而学生则应尽早探索兴趣并定期复盘自身优势。",
+              "mentorNote": "冒号后用 while 平衡高校与学生两方责任，具体务实。"
+            },
+            {
+              "role": "倒装收束亮点",
+              "roleType": "close",
+              "en": "Only by aligning academic depth with real-world adaptability can today's graduates turn heightened standards into stepping stones for lasting career success.",
+              "zh": "唯有将学术深度与现实适应力有机结合，当代毕业生方能将抬高的求职门槛转化为通往长远职业成功的垫脚石。",
+              "mentorNote": "【高光位 ③】Only by ... can ... 部分倒装收尾，turn heightened standards into stepping stones 精准回扣首句 higher requirements，首尾严丝合缝！"
+            }
+          ]
+        }
+      ],
+      "cohesionXray": [
+        "因果贯通：surging pool of graduates → this competitive landscape → demonstrable competence → early internships → Such hands-on exposure。",
+        "双支柱平衡：technical proficiency（硬实力）→ Beyond technical proficiency → transferable soft skills（软技能）→ 尾句 aligning academic depth with real-world adaptability 精准收合！",
+        "杜绝清单感：把零碎建议整合进“硬实力转化 + 软技能升级”两大支柱，每层说透机理，绝不罗列流水账。"
+      ],
+      "wordCount": 216,
+      "sentenceCount": 10
+    },
+    {
+      "rank": 5,
+      "id": "case_05_practice_and_learning",
+      "fileSlug": "05_2024.6_社会实践与学术学习并重_二元共生思辨型",
+      "exam": "2024年6月 · 卷二真题",
+      "shortTitle": "社会实践与学术学习",
+      "title": "社会实践与学术学习同等重要",
+      "freqBadge": "TOP 05 · 二元并重必会范式",
+      "typeTag": "观点阐述 · 二元共生防单边倒",
+      "skeleton": "骨架 C · 二元共生 + 让步融合",
+      "corpusBridge": "调用《WritingStudio》TOP 03 大学教育与职业发展 + TOP 01 独立学习：complementary rather than competing / conceptual rigor / empirical testing / holistic development",
+      "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay commenting on the statement \"Social practice and academic learning are equally important for college students.\" You can cite examples to illustrate your point. You should write at least 150 words but no more than 200 words.",
+      "fourCuts": {
+        "scope": "social practice（社会实践）≡ academic learning（学术学习）× college students（大学生）。核心是“二者并重、彼此成就”。",
+        "relation": "equally important（等重互补）→ 必须用骨架 C！既不能踩低课堂理论，也不能把社会实践当成可有可无的课外消遣。",
+        "hiddenTask": "① 学术学习赋予什么不可替代的能力？② 社会实践弥补了课堂的什么盲区？③ 偏废任何一方会有什么后果？④ 大学生如何平衡整合二者？",
+        "corpusMapping": "联动【TOP 03 大学教育】与【TOP 01 独立学习】，提取 conceptual rigor、real-world ambiguity、civic empathy、holistic growth。",
+        "fatalTrap": "❌ 写成“死读书没用，社会实践比课堂学习重要得多”（直接违背 equally important！）；或两段各夸各的、完全不写二者如何相互赋能。",
+        "goldenThesis": "✅ 学术学习构筑思维深度与理论底盘，社会实践提供现实检验与协作历练；二者不是争夺时间的对手，而是托举全面成长的双翼。"
+      },
+      "threeMinOutline": [
+        "P1（~50词）：指出校园常见误区（常把专业学习与社会实践看作零和竞争）→ 明确立场：二者相辅相成（complementary rather than competing），缺一不可。",
+        "P2（~102词）：前半段论证学术学习的独特价值（系统框架+批判分析）→ Yet theory divorced from reality... 自然桥接至社会实践的价值（在复杂真实情境中检验认知、锻造沟通与共情）→ 点破单边偏废的双向风险（只读不练变空谈，只练不读缺后劲）。",
+        "P3（~46词）：高校优化学分/实践嵌入机制 + 学生带着专业问题进实践、带着实践反思回课堂 → 凝练收束。"
+      ],
+      "paragraphs": [
+        {
+          "label": "第一段 · 破除零和误区 + 二元共生定调",
+          "sentences": [
+            {
+              "role": "破除常见误区",
+              "roleType": "explain",
+              "en": "On many university campuses, academic study and social practice are mistakenly treated as rivals competing for students' limited time.",
+              "zh": "在许多大学校园里，学术学习与社会实践常常被误当成争夺学生有限时间的对手。",
+              "mentorNote": "没有给强制首句时，直接用“破除校园真实误区”切入，比“As we all know, both are important”高出两个档次！"
+            },
+            {
+              "role": "破题定调·Thesis",
+              "roleType": "thesis",
+              "en": "In reality, the two are deeply complementary: classroom scholarship equips undergraduates with intellectual rigor, while hands-on engagement transforms abstract knowledge into lived wisdom.",
+              "zh": "事实上，二者高度互补：课堂治学赋予本科生思维严谨性，而社会实践则将抽象知识转化为鲜活智慧。",
+              "mentorNote": "【高光位 ①】冒号后用对称结构同时精准界定双方不可替代的定位，一眼锁定 equally important！"
+            }
+          ]
+        },
+        {
+          "label": "第二段 · 双方不可替代性 + 偏废风险反证",
+          "sentences": [
+            {
+              "role": "PEEL·学术学习价值",
+              "roleType": "point",
+              "en": "Academic learning forms the indispensable cognitive foundation of higher education.",
+              "zh": "学术学习构成了高等教育不可或缺的认知基石。",
+              "mentorNote": "先稳稳托住 academic learning，绝不贬低理论价值。"
+            },
+            {
+              "role": "PEEL·机理展开",
+              "roleType": "explain",
+              "en": "Through systematic reading, analytical reasoning, and disciplined inquiry, students acquire the conceptual lenses needed to diagnose complex issues rather than react merely to surface appearances.",
+              "zh": "通过系统阅读、分析推理与严谨探究，学生获得了剖析复杂问题所需的理论视角，而不至于只停留在表面现象上。",
+              "mentorNote": "conceptual lenses（理论透镜）形象又学术，把“读书到底有什么用”讲得入木三分。"
+            },
+            {
+              "role": "语义桥接·转向实践",
+              "roleType": "cohesion",
+              "en": "Yet theory sealed inside lecture halls inevitably meets its limits when confronted with real-world ambiguity.",
+              "zh": "然而，被封闭在教室里的理论一旦面对现实世界的复杂与不确定性，便不可避免地显露局限。",
+              "mentorNote": "【连贯绝招】用 Yet theory sealed inside lecture halls 自然承上启下，完美引出社会实践为何同样不可替代！"
+            },
+            {
+              "role": "PEEL·实践独特价值",
+              "roleType": "evidence",
+              "en": "Whether through community volunteering, field surveys, or corporate internships, social practice exposes students to diverse perspectives, tests textbook assumptions, and cultivates empathy and teamwork that exams can scarcely measure.",
+              "zh": "无论是社区志愿服务、田野调研还是企业实习，社会实践都能让学生接触多元视角、检验书本假设，并锤炼出考试难以衡量的共情力与团队协作力。",
+              "mentorNote": "三连当代大学生实践微场景 + 三连并列动词（exposes / tests / cultivates），画面充实且节奏极佳。"
+            },
+            {
+              "role": "双向反证亮点",
+              "roleType": "concede",
+              "en": "Neglecting either side carries clear costs: study without practice risks drifting into sterile abstraction, whereas practice without reflection easily stalls at repetitive trial and error.",
+              "zh": "忽视任何一方都要付出清晰代价：只学不练容易滑向空洞玄谈，而只练不思则易停留在低水平重复试错。",
+              "mentorNote": "【高光位 ②】堪称 14 分神句！对称呈现偏废 A 与偏废 B 的双向后果，把 equally important 证得铁板一块！"
+            }
+          ]
+        },
+        {
+          "label": "第三段 · 知行互嵌落地 + 升华收束",
+          "sentences": [
+            {
+              "role": "机制与个人融合",
+              "roleType": "action",
+              "en": "Achieving this balance calls for purposeful integration rather than mechanical scheduling.",
+              "zh": "实现这种平衡需要的不是机械地均分时间，而是有意识地让二者彼此融合。",
+              "mentorNote": "this balance 回指全文主轴，提出“融合优于机械分割”的深刻洞见。"
+            },
+            {
+              "role": "具体落地方式",
+              "roleType": "action",
+              "en": "Universities should embed credit-bearing service learning and research fieldwork into curricula, while students ought to bring real-world questions back into classrooms to deepen their study.",
+              "zh": "高校应将计入学分的实践课程与实地调研融入培养方案，而学生则应带着现实中的真问题回到课堂，反哺专业钻研。",
+              "mentorNote": "“带着真问题回课堂”把理论与实践的闭环彻底打通！"
+            },
+            {
+              "role": "收束升华",
+              "roleType": "close",
+              "en": "Only when intellectual depth and social engagement reinforce each other can higher education nurture truly well-rounded citizens.",
+              "zh": "唯有当思想深度与社会历练相互滋养时，高等教育方能培育出真正全面发展的公民。",
+              "mentorNote": "【高光位 ③】Only when ... can ... 倒装收束，reinforce each other 精准收合“二元共生”主题！"
+            }
+          ]
+        }
+      ],
+      "cohesionXray": [
+        "对称双线贯通：rivals → deeply complementary → intellectual rigor vs. lived wisdom → study without practice vs. practice without reflection → intellectual depth and social engagement reinforce each other。",
+        "丝滑转折：从学术学习过渡到社会实践，不用 On the other hand，而用语义桥接句 Yet theory sealed inside lecture halls inevitably meets its limits...，高级感爆棚。"
+      ],
+      "wordCount": 199,
+      "sentenceCount": 10
+    },
+    {
+      "rank": 6,
+      "id": "case_06_friendly_discussion",
+      "fileSlug": "06_2023.6_分歧与友好理性讨论_观点思辨让步型",
+      "exam": "2023年6月 · 卷二真题",
+      "shortTitle": "分歧与友好理性讨论",
+      "title": "面对不同意见通过友好讨论与理性论证达成共识",
+      "freqBadge": "TOP 06 · 思辨与让步反驳核心样本",
+      "typeTag": "给定首句 · 思辨沟通 + 价值厘清",
+      "skeleton": "骨架 C · 破除对抗 + 建设性共识",
+      "corpusBridge": "调用《WritingStudio》TOP 04 人际沟通与团队亲情：constructive dialogue / psychological safety / echo chambers / mutual respect / common ground",
+      "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"When faced with differing opinions, we should try to reach agreement through friendly discussion and reasonable argument.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
+      "fourCuts": {
+        "scope": "differing opinions（意见分歧）× friendly discussion（友好讨论）+ reasonable argument（理性论证）→ reach agreement（达成共识）。",
+        "relation": "态度（friendly）与方法（reasonable）双轮驱动，缺一不可！",
+        "hiddenTask": "① 为什么情绪对抗解决不了分歧？② “友好”与“理性”各自在化解分歧中起什么作用？③ 澄清误区：友好讨论不是和稀泥、放弃原则！",
+        "corpusMapping": "调用【TOP 04 人际沟通】的 constructive dialogue、psychological safety、bridge divides、seek common ground，联动【TOP 02 科技AI】的 online polarization。",
+        "fatalTrap": "❌ 写成低幼道德说教“好朋友不应该吵架，要互相谦让”，完全忽略 reasonable argument（基于证据与逻辑的理性论证）。",
+        "goldenThesis": "✅ 观点分歧本身并非进步的障碍，情绪化的彼此攻讦才是；以友好守护心理安全、以理性依托证据交锋，才能把分歧锻造成更周全的共识。"
+      },
+      "threeMinOutline": [
+        "P1（~52词）：原样抄首句 → 锚定当今舆论极化背景 → Thesis：分歧本身并不可怕，以尊重和理性驾驭分歧反而能催生更佳决策。",
+        "P2（~98词）：拆解双要素——① 情绪化争吵让人陷入防御姿态（defensive posture），而友好讨论营造心理安全；② Coupled with reasonable argument 自然接入理性论证（摆事实、照见盲区）→ ③ Admittedly 让步澄清“友好讨论绝非无原则附和，而是对事不对人”。",
+        "P3（~46词）：日常践行（先倾听再回应、区分观点与人格）→ 凝练收束。"
+      ],
+      "paragraphs": [
+        {
+          "label": "第一段 · 舆论极化背景 + 思辨定调",
+          "sentences": [
+            {
+              "role": "照抄给定首句",
+              "roleType": "prompt",
+              "en": "When faced with differing opinions, we should try to reach agreement through friendly discussion and reasonable argument.",
+              "zh": "当面对不同意见时，我们应当努力通过友好讨论与理性论证达成共识。",
+              "mentorNote": "一字不差照抄给定首句。"
+            },
+            {
+              "role": "当代语境切入",
+              "roleType": "explain",
+              "en": "In an era when online exchanges frequently degenerate into hostile name-calling, this principle carries renewed urgency.",
+              "zh": "在网络交流动辄沦为充满敌意的互相贴标签与辱骂的时代，这一原则具有全新的紧迫意义。",
+              "mentorNote": "用 this principle 精准回指首句理念，借“网络戾气”瞬间把人际沟通题拉出时代感！"
+            },
+            {
+              "role": "破题定调·Thesis",
+              "roleType": "thesis",
+              "en": "Disagreement itself rarely harms cooperation; rather, it is defensive hostility that blocks mutual understanding and sound judgment.",
+              "zh": "分歧本身很少损害合作；真正阻碍相互理解与明智判断的，是充满防备的敌意。",
+              "mentorNote": "【高光位 ①】点破本质矛盾（Disagreement vs. defensive hostility），思想成熟度瞬间飙升！"
+            }
+          ]
+        },
+        {
+          "label": "第二段 · 拆清“友好”与“理性”双引擎 + 澄清“和稀泥”误区",
+          "sentences": [
+            {
+              "role": "PEEL·“友好”的机理",
+              "roleType": "point",
+              "en": "Friendly discussion matters first because it creates the psychological safety required for honest exchange.",
+              "zh": "友好讨论之所以居首，是因为它能营造坦诚交流所需的心理安全感。",
+              "mentorNote": "绝不说“友好让人开心”，而是用 psychological safety（心理安全感）精准点出沟通心理学核心机制！"
+            },
+            {
+              "role": "反面机理对比",
+              "roleType": "explain",
+              "en": "When conversations turn aggressive, participants focus on protecting their ego rather than testing their ideas, turning solvable disputes into lasting deadlocks.",
+              "zh": "一旦对话变得咄咄逼人，参与者就会忙于维护自尊而非检验观点，把原本可解的分歧拖入持久僵局。",
+              "mentorNote": "protecting their ego rather than testing their ideas 一针见血，把“吵架为什么没用”说透了。"
+            },
+            {
+              "role": "语义桥接·“理性”的机理",
+              "roleType": "cohesion",
+              "en": "Coupled with reasonable argument, however, respectful dialogue transforms clashing views into sharper collective insight.",
+              "zh": "然而，当尊重的对话与理性论证相结合时，碰撞的观点便能转化为更敏锐的集体洞见。",
+              "mentorNote": "【连贯绝招】过去分词 Coupled with reasonable argument 一句把“友好”与“理性”拧成一股绳，精准回应题干双关键词！"
+            },
+            {
+              "role": "当代团队微案例",
+              "roleType": "evidence",
+              "en": "In academic seminars or workplace teams, weighing verifiable evidence and questioning hidden assumptions often uncovers blind spots that a single mind would overlook.",
+              "zh": "在学术研讨或职场团队中，权衡可核查的证据并审视隐含假设，往往能揭露单个人容易忽视的盲区。",
+              "mentorNote": "学术研讨+职场团队微场景，具体、现代、绝不幼稚。"
+            },
+            {
+              "role": "让步反驳亮点",
+              "roleType": "concede",
+              "en": "Admittedly, prioritizing civility does not mean sacrificing principles for superficial harmony; instead, it means challenging flawed claims rigorously while treating the speaker with dignity.",
+              "zh": "诚然，重视文明友善并不意味着为了表面一团和气而牺牲原则；相反，它意味着严厉审视有缺陷的论点，同时给予发言者应有的尊严。",
+              "mentorNote": "【高光位 ②】全篇最高光的思辨句！把“对事不对人”翻译成极具哲学质感的 challenging flawed claims rigorously while treating the speaker with dignity！"
+            }
+          ]
+        },
+        {
+          "label": "第三段 · 沟通习惯落地 + 凝练收束",
+          "sentences": [
+            {
+              "role": "具体沟通动作",
+              "roleType": "action",
+              "en": "Cultivating such constructive dialogue starts with disciplined listening—seeking to understand an opposing view accurately before rushing to refute it, and grounding counterarguments in facts rather than emotion.",
+              "zh": "培养这种建设性对话始于有节制的倾听——在急于反驳前先准确理解对方立场，并以事实而非情绪支撑反论。",
+              "mentorNote": "such constructive dialogue 摘要回指全文，两条动作（先理解再反驳 + 以事实立论）极具实操感。"
+            },
+            {
+              "role": "收束升华",
+              "roleType": "close",
+              "en": "By uniting warmth with reason, we turn inevitable differences into bridges toward wiser consensus.",
+              "zh": "将温和与理性融为一体，我们便能把不可避免的分歧化作通向更明智共识的桥梁。",
+              "mentorNote": "【高光位 ③】uniting warmth with reason 完美呼应 friendly discussion & reasonable argument，收尾如诗般干净！"
+            }
+          ]
+        }
+      ],
+      "cohesionXray": [
+        "核心双词闭环：首句 friendly + reasonable → 中段 psychological safety + verifiable evidence → 尾句 warmth + reason，全程无一字跑偏。",
+        "连贯胶水：this principle → Friendly discussion → Coupled with reasonable argument → such constructive dialogue，全篇零 Firstly/Secondly。"
+      ],
+      "wordCount": 188,
+      "sentenceCount": 10
+    },
+    {
+      "rank": 7,
+      "id": "case_07_urban_nature",
+      "fileSlug": "07_2026.6_城市化与热爱自然_跨主题语料联动型",
+      "exam": "2026年6月 · 卷二真题",
+      "shortTitle": "城市化与热爱自然",
+      "title": "城市化背景下城市居民培养对自然的热爱",
+      "freqBadge": "TOP 07 · 跨主题联动高分示范",
+      "typeTag": "给定首句 · 生态 + 心理跨库拼装",
+      "skeleton": "骨架 A · 身心价值 + 生态内驱 + 城市落地",
+      "corpusBridge": "跨库联动《WritingStudio》TOP 07 城市化环保 + TOP 06 心理健康：concrete jungle / restore mental tranquility / ecological stewardship / urban green corridors",
+      "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"With the trend of urbanization, it is vitally important for city residents to develop a stronger love for nature.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
+      "fourCuts": {
+        "scope": "urbanization（城市化语境）× city residents（城市居民）× love for nature（对自然的情感热爱）。",
+        "relation": "vitally important（强价值深化）+ 隐含因果：城市化越快、钢筋水泥越密，越容易割裂人与自然，因而越需主动培养热爱。",
+        "hiddenTask": "① 城市居民培养“对自然的热爱”对自己有什么好处（疗愈高压焦虑）？② 对地球与城市可持续发展有什么深层意义（从热爱生发出持久环保自觉）？③ 城市与居民如何重构自然连接？",
+        "corpusMapping": "演示“跨主题抽词伙”绝技：一半抽【TOP 06 心理健康】（alleviate chronic stress / digital fatigue），一半抽【TOP 07 环保生态】（ecological stewardship / green corridors）！",
+        "fatalTrap": "❌ 机械套用“环保污染模板”（工厂排废气、海洋塑料），通篇不提 city residents 的心理感受和 love for nature 的情感内驱力。",
+        "goldenThesis": "✅ 在高密度城市生活中重拾对自然的热爱，既是抚平现代焦虑的良药，更是把生态保护从被动合规转化为内在自觉的源头活水。"
+      },
+      "threeMinOutline": [
+        "P1（~52词）：原样抄首句 → 指出高密度建筑与屏幕隔绝了人与自然的日常接触 → Thesis：培养对自然的热爱兼具“身心疗愈”与“生态内驱”双重价值。",
+        "P2（~98词）：微观层面（心理健康联动：绿地与自然节律缓解焦虑与数字疲劳）→ Beyond personal restoration 过渡至宏观层面（生态联动：人只会真心守护自己热爱的东西，唯有热爱才能让低碳环保持久）→ 轻度让步：城市现代化与自然并非零和博弈。",
+        "P3（~48词）：市政规划（口袋公园/绿道）+ 居民微行动（周末徒步、社区园艺、减少一次性消耗）→ Only when ... can ... 倒装收尾。"
+      ],
+      "paragraphs": [
+        {
+          "label": "第一段 · 城市疏离痛点 + 双重价值立意",
+          "sentences": [
+            {
+              "role": "照抄给定首句",
+              "roleType": "prompt",
+              "en": "With the trend of urbanization, it is vitally important for city residents to develop a stronger love for nature.",
+              "zh": "随着城市化趋势的发展，城市居民培养对大自然更深厚的热爱至关重要。",
+              "mentorNote": "准确照抄给定首句，注意 urbanization 拼写。"
+            },
+            {
+              "role": "城市化语境锚定",
+              "roleType": "explain",
+              "en": "While sprawling skylines and dense transit networks bring undeniable convenience, life inside concrete jungles increasingly insulates urbanites from seasonal rhythms and living ecosystems.",
+              "zh": "尽管林立的高楼与密集的交通网带来了无可否认的便利，但钢筋水泥丛林中的生活正日益将城市居民与四季节律和鲜活生态隔离开来。",
+              "mentorNote": "先用 While 客观肯定城市化便利（绝不极端批判城市！），再用 insulates urbanites from... 精准引出“自然缺失”痛点。"
+            },
+            {
+              "role": "破题定调·Thesis",
+              "roleType": "thesis",
+              "en": "Rekindling an emotional bond with nature is therefore vital not only for healing urban stress, but also for sustaining environmental stewardship.",
+              "zh": "因此，重燃与自然的情感纽带，不仅对抚平城市压力至关重要，更是维系生态守护的关键所在。",
+              "mentorNote": "【高光位 ①】emotional bond with nature 精准承接 love for nature，not only ... but also ... 一句预告跨主题双翼（心理 + 生态）！"
+            }
+          ]
+        },
+        {
+          "label": "第二段 · 心理疗愈（微观）+ 生态内驱（宏观）+ 城市自然共生让步",
+          "sentences": [
+            {
+              "role": "PEEL·心理疗愈维度",
+              "roleType": "point",
+              "en": "At the individual level, regular contact with natural spaces acts as an irreplaceable antidote to modern burnout.",
+              "zh": "在个人层面，经常接触自然空间是缓解现代倦怠无可替代的解药。",
+              "mentorNote": "antidote to modern burnout（现代倦怠的解药）地道而凝练，跨主题借力心理健康语料！"
+            },
+            {
+              "role": "PEEL·机理印证",
+              "roleType": "explain",
+              "en": "Surrounded daily by traffic noise and glowing screens, city dwellers experience measurable drops in anxiety and mental fatigue even after brief walks through wooded parks or riverside trails.",
+              "zh": "每日置身于交通喧嚣与电子屏幕之中，城市居民哪怕只是在林荫公园或滨水步道短暂漫步，焦虑与精神疲惫也会显著下降。",
+              "mentorNote": "分词短语 Surrounded daily by... 简洁交代城市高压，wooded parks / riverside trails 画面极贴近现实生活。"
+            },
+            {
+              "role": "语义递进·生态内驱",
+              "roleType": "cohesion",
+              "en": "Beyond personal restoration, genuine affection for the natural world supplies the deepest motivation for ecological protection.",
+              "zh": "在个人身心修复之外，对自然界发自内心的热爱为生态保护提供了最深层的内生动力。",
+              "mentorNote": "【连贯绝招】Beyond personal restoration 摘要概括前两句的身心疗愈，丝滑升华到生态保护的深层哲学！"
+            },
+            {
+              "role": "核心因果深化",
+              "roleType": "evidence",
+              "en": "Regulations and fines can enforce basic compliance, yet people truly protect what they cherish—translating appreciation for urban trees and clean waterways into lasting low-carbon habits.",
+              "zh": "法规与罚款固然能维持基本合规，但人们唯有真心珍视才会由衷守护——从而把对城市林木与清澈水系的喜爱转化为持久的低碳习惯。",
+              "mentorNote": "绝妙的因果桥！精准回答了“为什么题目说的是 love for nature，而不仅仅是 obey environmental laws”！"
+            },
+            {
+              "role": "轻度让步平衡",
+              "roleType": "concede",
+              "en": "Admittedly, urban growth inevitably alters physical landscapes; yet thoughtful planning proves that bustling cities and thriving greenery need not be mutually exclusive.",
+              "zh": "诚然，城市扩张不可避免地改变原有地貌；然而精心的规划证明，繁华都市与盎然绿意绝非水火不容。",
+              "mentorNote": "【高光位 ②】破除“城市化与自然必然对立”的狭隘认知，自然引出尾段的城市规划对策！"
+            }
+          ]
+        },
+        {
+          "label": "第三段 · 市政规划 + 居民日常双落地",
+          "sentences": [
+            {
+              "role": "双主体对策",
+              "roleType": "action",
+              "en": "Nurturing this connection thus demands both civic vision and everyday participation: planners should weave accessible pocket parks and green corridors into neighborhoods, while residents can step away from screens to explore local trails or tend balcony gardens.",
+              "zh": "培育这种联系既需要城市规划者的远见，也离不开居民的日常参与：规划者应将触手可及的口袋公园与绿色廊道织入社区，而居民则可暂别屏幕，走近本地步道或照料阳台绿植。",
+              "mentorNote": "this connection 摘要回指，pocket parks（口袋公园）与 green corridors（绿道）是当代城市规划超高分地道热词！"
+            },
+            {
+              "role": "倒装收束亮点",
+              "roleType": "close",
+              "en": "Only when cities embrace nature as a living partner rather than a distant backdrop can urban life remain both prosperous and humane.",
+              "zh": "唯有当城市将自然拥抱为鲜活的伙伴而非遥远的背景板时，都市生活方能兼具繁荣与温度。",
+              "mentorNote": "【高光位 ③】Only when ... can ... 倒装 + living partner vs. distant backdrop 精彩对照，prosperous and humane 完美收尾！"
+            }
+          ]
+        }
+      ],
+      "cohesionXray": [
+        "跨主题无缝缝合：把 TOP 06（心理健康：burnout / mental fatigue）与 TOP 07（生态环保：ecological protection / low-carbon habits）用 Beyond personal restoration 一句无痕缝合成一篇浑然天成的高分文！",
+        "关键词神扣题：全文紧扣“热爱（affection / cherish）”是环保的内驱力，绝不落入干巴巴的环保政策俗套。"
+      ],
+      "wordCount": 231,
+      "sentenceCount": 10
+    },
+    {
+      "rank": 8,
+      "id": "case_08_quote_and_survey",
+      "fileSlug": "08_2025.12_微笑是最短距离与感恩调查_哲理调查兜底型",
+      "exam": "2025年12月 · 卷二（名言）& 卷一（调查）双兜底",
+      "shortTitle": "名言哲理与调查类兜底",
+      "title": "名言“微笑是人与人之间最短的距离”（附调查类《感恩父母》破题范式）",
+      "freqBadge": "TOP 08 · 防突袭保命双兜底",
+      "typeTag": "名言破喻为实 + 调查归因建议",
+      "skeleton": "骨架 C（破喻双层展开）+ 调查三步保底法",
+      "corpusBridge": "调用《WritingStudio》TOP 10 名言哲理 + TOP 04 人际沟通与团队亲情：unspoken goodwill / dissolve defensiveness / social trust / sincere empathy",
+      "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay commenting on the saying \"A smile is the shortest distance between two people.\" You can cite examples to illustrate your point. You should write at least 150 words but no more than 200 words.",
+      "fourCuts": {
+        "scope": "名言比喻解码：a smile ≠ 嘴角上扬肌肉运动，而是“无声的善意与共情（unspoken goodwill & approachability）”；shortest distance = 跨越戒备与隔阂的快捷桥梁。",
+        "relation": "由表象（微小善意姿态）→ 深层效应（建立信任、润滑协作、温暖社会），并加一句辩证限定（微笑源于真诚尊重，而非虚伪敷衍）。",
+        "hiddenTask": "名言题三大必答步：① 首段必须“破喻为实”（绝不围着原话空转）；② 中段从个人日常与职场/公共社会双层展开；③ 尾段落脚到具体微习惯。",
+        "corpusMapping": "调用【TOP 10 名言哲理】破喻句型 + 【TOP 04 人际沟通】dissolve awkwardness、foster instant trust、mutual respect。",
+        "fatalTrap": "❌ ① 首段把名言换词抄三遍空喊“非常有道理”；② 跑偏去写“微笑有益身体健康、减少皱纹”，丢掉 between two people（人际距离）核心！",
+        "goldenThesis": "✅ 这句隽永格言道破了人际联结的真谛：一个真诚的微笑是跨越戒备、传递善意与迅速建立信任的最低成本桥梁。"
+      },
+      "threeMinOutline": [
+        "P1（~50词）：精准引述名言 → 立刻“破喻为实”（微笑 = 善意与平易近人的无声信号，最短距离 = 迅速消融情感壁垒）→ 点明在疏离的现代社会中弥足珍贵。",
+        "P2（~98词）：微观层面（校园/日常：化解陌生拘谨、传递接纳信号）→ Beyond private encounters 过渡至宏观职场与公共空间（润滑跨文化与团队协作）→ Admittedly 让步界定（微笑不是迎合或伪装，真诚尊重才是底色）。",
+        "P3（~48词）：落脚日常微行（抬头离开屏幕、主动给予温和目光与真诚微笑）→ 隽永凝练收束。"
+      ],
+      "paragraphs": [
+        {
+          "label": "第一段 · 引述原句 + 一步“破喻为实”",
+          "sentences": [
+            {
+              "role": "精准引述+破喻",
+              "roleType": "prompt",
+              "en": "The timeless saying that \"a smile is the shortest distance between two people\" captures a profound truth about human connection.",
+              "zh": "“微笑是人与人之间最短的距离”这句历久弥新的格言，道破了人际联结的一条深刻真理。",
+              "mentorNote": "名言题优雅开篇：用同位语从句自然嵌入原话，立刻定位到核心主题域 human connection。"
+            },
+            {
+              "role": "解码比喻·立意",
+              "roleType": "thesis",
+              "en": "Far more than a fleeting facial expression, a genuine smile acts as an unspoken signal of goodwill and empathy that dissolves emotional barriers faster than elaborate words ever could.",
+              "zh": "真诚的微笑远不止是转瞬即逝的面部表情，而是一种无声的善意与共情信号，它消融情感壁垒的速度远非华丽辞藻可比。",
+              "mentorNote": "【高光位 ①】教科书级“破喻为实”！把 smile 精准解码成 unspoken signal of goodwill and empathy，把 shortest distance 落地成 dissolves emotional barriers！"
+            }
+          ]
+        },
+        {
+          "label": "第二段 · 微观破冰 → 宏观协作 → 真诚边界让步",
+          "sentences": [
+            {
+              "role": "PEEL·微观人际机理",
+              "roleType": "point",
+              "en": "In everyday life, this simple gesture lowers social defensiveness and lays the groundwork for instant trust.",
+              "zh": "在日常生活中，这一简单姿态能够卸下社交防备，为即刻建立信任奠定基础。",
+              "mentorNote": "this simple gesture 摘要回指，精准解释微笑发挥作用的心理学机理（lowers social defensiveness）。"
+            },
+            {
+              "role": "现代微场景落地",
+              "roleType": "evidence",
+              "en": "For a freshman entering an unfamiliar dormitory or a newcomer joining a busy office, a warm, welcoming smile immediately replaces quiet anxiety with a sense of belonging.",
+              "zh": "对于初入陌生宿舍的新生或刚加入忙碌办公室的新人而言，一个温暖友善的微笑立刻就能把隐秘的不安化作归属感。",
+              "mentorNote": "大学生宿舍新生 + 职场新人两个极其鲜活的微场景，比编造虚假名人故事高级一万倍！"
+            },
+            {
+              "role": "语义递进·公共与跨文化",
+              "roleType": "cohesion",
+              "en": "Beyond private encounters, such approachable warmth also lubricates teamwork and bridges cultural divides.",
+              "zh": "在私人交往之外，这种平易近人的温情同样能润滑团队协作并跨越文化鸿沟。",
+              "mentorNote": "【连贯绝招】Beyond private encounters + such approachable warmth 摘要回指，把视野顺滑拉升到公共协作与跨文化沟通！"
+            },
+            {
+              "role": "宏观展开解释",
+              "roleType": "explain",
+              "en": "Even when language or background differs, a friendly demeanor communicates respect and invites open cooperation rather than guarded competition.",
+              "zh": "即便语言或背景各异，友善的举止也能传递尊重，激发开放合作而非戒备竞争。",
+              "mentorNote": "紧扣“距离”的隐喻——连语言和文化距离都能缩短，论证张力拉满。"
+            },
+            {
+              "role": "让步反驳亮点",
+              "roleType": "concede",
+              "en": "Admittedly, a forced smile cannot mask insincerity or resolve deep conflicts on its own; yet when paired with genuine respect, it opens the very door through which honest dialogue begins.",
+              "zh": "诚然，勉强挤出的笑容无法掩盖虚伪，也不能独自化解深层矛盾；然而当它与真诚尊重相伴时，便推开了通往坦诚对话的第一扇门。",
+              "mentorNote": "【高光位 ②】拒绝鸡汤化！用一句极其清醒的让步界定（不神话微笑，把它定位于“推开坦诚对话之门”）直接封神！"
+            }
+          ]
+        },
+        {
+          "label": "第三段 · 当代生活微行动 + 隽永收尾",
+          "sentences": [
+            {
+              "role": "生活微行落地",
+              "roleType": "action",
+              "en": "In a fast-paced digital age where people routinely retreat behind phone screens, choosing to look up and offer a sincere smile to classmates, colleagues, or service workers costs nothing yet enriches daily life immensely.",
+              "zh": "在人们习惯性躲在手机屏幕后的快节奏数字时代，选择抬起头向同学、同事或服务人员报以真诚微笑，分文不费却极大丰盈日常生活。",
+              "mentorNote": "精准扣回当代手机低头族痛点，把哲理拉回触手可及的日常微行。"
+            },
+            {
+              "role": "收束升华",
+              "roleType": "close",
+              "en": "Ultimately, it is through these small acts of everyday kindness that strangers become allies and distant hearts grow close.",
+              "zh": "归根结底，正是通过这些细微的日常善意，陌生人化作同行者，疏离的心灵得以彼此贴近。",
+              "mentorNote": "【高光位 ③】It is through ... that ... 强调句收束，distant hearts grow close 优雅回扣标题 shortest distance！"
+            }
+          ]
+        }
+      ],
+      "cohesionXray": [
+        "名言破喻三步完美示范：解码隐喻（unspoken signal of goodwill）→ 微观校园/职场 + 宏观跨文化双层展开 → 真诚边界让步 → 抬眼离屏微行动收尾。",
+        "首尾金环：shortest distance → dissolves emotional barriers → bridges cultural divides → distant hearts grow close。"
+      ],
+      "extraBonus": {
+        "title": "【附赠保底】若撞上“调查现象 / 书信建议类”（如 2025.12 卷一《很多大学生从未向父母说谢谢》）怎么办？",
+        "steps": [
+          "① 第 1 段（概要+破题，~45词）：1 句客观概括调查核心发现（如 A recent survey reveals a striking paradox: while most college students deeply cherish their parents, remarkably few have ever voiced a simple 'thank you'.），切忌照抄一堆杂乱百分比！紧接 1 句指出其背后折射出的情感表达习惯问题。",
+          "② 第 2 段（深挖原因，~95词）：用 PEEL 拆清 2 个真实原因——文化含蓄（Chinese cultural reserve favors quiet action over verbal affection）+ 习惯性习以为常（taking parental sacrifice for granted under daily academic rush），用 Such unspoken assumptions 摘要名词衔接。",
+          "③ 第 3 段（温和落地建议，~50词）：呼吁把感恩化作具体日常微行动（一句真诚致谢、一通主动报平安的电话、一次分担家务）；若题目要求写**建议信**，只需首行顶格加 Dear Sir or Madam,、首句写 I am writing to share my reflections on ... and propose practical suggestions.、末尾规范落款 Yours sincerely, / Li Ming 即可零失误通关！"
+        ]
+      },
+      "wordCount": 207,
+      "sentenceCount": 9
+    }
+  ]
+}

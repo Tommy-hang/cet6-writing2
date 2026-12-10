@@ -1,0 +1,220 @@
+{
+  "title": "阅卷老师 30 秒视域与「同题三档解剖」",
+  "subtitle": "不要背抽象评分标准——直接钻进阅卷老师的眼睛里，看同一道真题凭什么一份 8 分、一份 11 分、一份稳拿 14 分。",
+  "fScanSteps": [
+    {
+      "window": "0–5 秒",
+      "zone": "宏观视觉与生死底线",
+      "whatExaminerSees": "段落比例（标准 3–4 段）、总字数是否落在 180–215 词安全区、给定首句是否一字不差完整抄写、卷面有无大块涂改。",
+      "verdict": "这一步决定你有没有“入场券”。字数低于 140 词、一整坨不分段、或漏抄给定首句，立刻被心理降档。"
+    },
+    {
+      "window": "6–15 秒",
+      "zone": "F 型眼动扫描 4 大黄金锚点",
+      "whatExaminerSees": "① 首段尾句（Thesis 立场是否精准咬住题干限定词）；② 主体段首句（Topic Sentence 有无实质内容）；③ 中段的转折/让步句（有无思辨深度）；④ 尾段收束句。",
+      "verdict": "阅卷人 70% 的档次直觉在这 10 秒内就已形成：13–15 档（眼前一亮）、10–12 档（稳妥平淡）还是 7–9 档（一眼套作）。"
+    },
+    {
+      "window": "16–30 秒",
+      "zone": "抽检语言质感与语法硬伤",
+      "whatExaminerSees": "随机细读主体段 2–3 个中长句：动词搭配是否地道？句间衔接靠逻辑还是靠背诵序号？是否存在逗号拼接（Comma Splice）、缺谓语、单复数裸奔等低级硬伤？",
+      "verdict": "最终微调 ±1 分并敲定成绩。只要 4 个锚点精准且抽检无硬伤，即使全文只放了 3 处亮点，也能稳稳锁定 13–14 分！"
+    }
+  ],
+  "sixKillers": [
+    {
+      "name": "开篇万能废话套作",
+      "symptom": "不管什么题目，第一句必写 With the rapid development of society and economy, ... is becoming more and more important.",
+      "cost": "第 5 秒直接暴露“背模板拼凑”，阅卷人心理上限立刻被锁死在 9–10 分。"
+    },
+    {
+      "name": "写宽跑题（忽略限定词）",
+      "symptom": "题目问“AI 对人类创造力的负面担忧”，却花 120 词大谈 AI 取代工厂工人、泄露隐私、自动驾驶。",
+      "cost": "属于典型“擦边偏题”，语言再流畅也极难越过 9 分线。"
+    },
+    {
+      "name": "同义反复车轱辘话",
+      "symptom": "主体段只反复喊口号：“自律很重要。如果自律就会成功。不自律就会失败。所以我们一定要自律。”",
+      "cost": "缺少“机理解释（Why/How）”，思想空洞，典型 10–11 分天花板。"
+    },
+    {
+      "name": "机械序号拼盘感",
+      "symptom": "通篇只有 Firstly, ... Secondly, ... Thirdly, ... Besides, ... In a word, ...，句与句毫无语义回指。",
+      "cost": "读起来像生硬翻译的中文提纲，缺乏英文语篇应有的连贯流（Flow）。"
+    },
+    {
+      "name": "硬塞生僻词导致搭配灾难",
+      "symptom": "为了炫耀词汇，写出诸如 foster a huge damage / solve the pressure / obtain a good habit 等中式硬拼。",
+      "cost": "阅卷老师宁可看到精准的 address the challenge，也极反感词不达意的“伪高级词”。"
+    },
+    {
+      "name": "四类零容忍语法硬伤",
+      "symptom": "① 逗号拼接两个完整句（I think it is good, it helps us.）；② 动词原形连用；③ 可数名词单数裸奔（student should learn skill）；④ 主谓不一致。",
+      "cost": "只要在抽检中连续出现 2–3 处，直接从良好档滑入 8 分及格档。"
+    }
+  ],
+  "examinerLoves": [
+    {
+      "trait": "精准咬题的“缩口立意”",
+      "why": "能一眼看出考生读懂了题干最精细的限定关系，而不是拿一篇背好的万能文章生套。"
+    },
+    {
+      "trait": "先解释机理、再轻度让步的“成年人思辨”",
+      "why": "不喊绝对口号（must/always），能用一句 Admittedly..., yet... 展示理性平衡感，瞬间和 90% 考生拉开代差。"
+    },
+    {
+      "trait": "用摘要名词（Shell Nouns）织出的隐性连贯网",
+      "why": "诸如 Such overreliance / This structural shift / This imbalance 既丝滑承接上文，又自然体现学术名词化功底。"
+    },
+    {
+      "trait": "克制、精准的“三处高光”",
+      "why": "通篇干净地道无硬伤，在首段定调、中段让步、尾段倒装三处利落亮剑，阅卷体验极度舒适。"
+    }
+  ],
+  "threeBandCases": [
+    {
+      "id": "band_ai_creativity",
+      "exam": "2025年6月 · 卷三真题",
+      "topic": "AI 技术对人类创造力的负面担忧",
+      "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"With the increasing application of AI technology, there is a growing concern that it may negatively impact human creativity.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
+      "takeaway": "同一道真题，8 分输在“套模板+写跑偏（跑去写失业）+语法硬伤”；11 分赢在切题无大错，但输在“泛泛而谈、缺机理与辩证”；14 分只靠“死锁创造力机理 + 摘要名词回指 + 辩证平衡”直接封神。",
+      "bands": [
+        {
+          "score": "8 分档（勉强及格 / 套作偏题）",
+          "shortScore": "8 分",
+          "bandKey": "band8",
+          "wordCount": 168,
+          "verdict": "【阅卷官判词 · 8 分】首段刚抄完给定句就立刻拐回烂大街的“科技利弊”套话；主体段跑去谈失业、懒惰和隐私，与题干核心限定词“human creativity（人类创造力）”严重脱节；全篇充斥逗号拼接、中式搭配（do our thinking / make our brain lazy）与机械序号，20 秒内锁定 7–9 分低档。",
+          "paragraphs": [
+            {
+              "text": "With the increasing application of AI technology, there is a growing concern that it may negatively impact human creativity. With the rapid development of science and technology, AI is becoming more and more popular in our daily life. Every coin has two sides, different people have different opinions about this phenomenon.",
+              "diagnosis": "❌ 致命伤 1：刚抄完首句，第 2–3 句立刻塞入全中国最烂大街的三连废话（rapid development / Every coin has two sides / different people have different opinions），且第 3 句出现典型逗号拼接语法错误（Comma Splice）。"
+            },
+            {
+              "text": "Firstly, AI can help us do many things, so many student become very lazy and don't want to think by themselves, it will make our brain not smart. Secondly, AI technology will take away a lot of jobs in factories and companies, which causes serious unemployment problem in society. Thirdly, using AI too much will also cause privacy leak because our personal data is collected by big companies.",
+              "diagnosis": "❌ 致命伤 2（严重跑题 + 硬伤密集）：Secondly 写失业、Thirdly 写隐私，完全抛弃了题干限定的“创造力”！同时出现 many student（单复数错）、逗号拼接（...themselves, it will...）、make our brain not smart（小学口语）等连环失分点。"
+            },
+            {
+              "text": "In a word, although AI has some bad effects, we should use it in a right way. If we try our best to study hard and keep creative, I believe our future will be more and more bright.",
+              "diagnosis": "❌ 致命伤 3：空洞口号收尾（use it in a right way / try our best），既没提出任何针对“守护创造力”的具体做法，也用了错误比较级 more and more bright（应为 brighter）。"
+            }
+          ]
+        },
+        {
+          "score": "11 分档（良好稳妥 / 平淡达标）",
+          "shortScore": "11 分",
+          "bandKey": "band11",
+          "wordCount": 184,
+          "verdict": "【阅卷官判词 · 11 分】紧紧扣住了 AI 与创造力的关系，结构清楚，语言基本正确无理解障碍，是一篇典型的“稳过线但冲不了高分”的良卷。失分天花板在于：① 论证停留在表层重复（“直接给答案所以变懒”），未拆解算法重组为何侵蚀原创力的深层机理；② 衔接偏机械（First of all / What is more / In conclusion）；③ 词汇句式偏高中/四级，缺少让人眼前一亮的辩证层次。",
+          "paragraphs": [
+            {
+              "text": "With the increasing application of AI technology, there is a growing concern that it may negatively impact human creativity. Indeed, tools like ChatGPT can write articles and draw pictures in seconds, which makes many people worry that humans will lose their ability to create original ideas. In my opinion, this concern is reasonable, so we should be careful about how we use AI.",
+              "diagnosis": "⚠️ 中规中矩：切题准确、语法安全，但 write articles / draw pictures / In my opinion / be careful 表达偏平白口语，Thesis 立场较泛（只说要小心，没说清辩证关系）。"
+            },
+            {
+              "text": "First of all, when students use AI to finish their homework or essays directly, they skip the process of thinking independently. Over time, they may rely too much on machines and find it hard to come up with new ideas on their own. What is more, AI generates answers based on existing data on the Internet. Therefore, if people always accept AI's suggestions, their works will look very similar and lack true imagination.",
+              "diagnosis": "⚠️ 良好但缺张力：抓住了“跳过独立思考”和“基于已有数据导致雷同”两个正确方向！但句间仍靠 First of all / What is more 机械拼接，且全段单边倒批判 AI，缺乏“AI 用对了也能激发灵感”的成年人思辨。"
+            },
+            {
+              "text": "In conclusion, AI is a powerful tool, but it should not replace human thinking. Individuals should treat AI as an assistant rather than a substitute, and schools should encourage students to think deeply so that human creativity can be protected.",
+              "diagnosis": "⚠️ 稳妥收尾：给出了个人和学校两个主体方向，语言零硬伤，但在阅卷人 30 秒扫视中缺少高级学术词伙与收束气势，最终稳落 11 分档。"
+            }
+          ]
+        },
+        {
+          "score": "14 分档（优秀高分 / 逻辑连贯+精准亮点）",
+          "shortScore": "14 分",
+          "bandKey": "band14",
+          "wordCount": 196,
+          "verdict": "【阅卷官判词 · 14 分】堪称六级范本！① 开篇一句话把“担忧”精准定调为“问题不在工具本身，而在人机边界”；② 主体段先用 PEEL 拆清“认知卸载 → 跳过试错摩擦 → 同质化产出”的完整机理，再用 Such cognitive offloading 摘要名词丝滑回指，随即一句 Yet this erosion is by no means inevitable 漂亮反转让步，展现外刊级辩证深度；③ 尾段精准落地个人+教育评价改革，并用 Only when 部分倒装收束，全文零硬伤、高光恰到好处！",
+          "paragraphs": [
+            {
+              "text": "With the increasing application of AI technology, there is a growing concern that it may negatively impact human creativity. Yet a closer look suggests that what threatens originality is not artificial intelligence itself, but our uncritical reliance on it. While passive dependence risks dulling imaginative thinking, thoughtful collaboration can actually expand our creative horizons.",
+              "diagnosis": "✅ 14 分破题定调：照抄首句后，用 not ... but ... 精准切割争议焦点，尾句 While..., ... 一锤定音亮出“倾斜式辩证立场”，阅卷人第 8 秒直接划入优秀档！"
+            },
+            {
+              "text": "The danger stems primarily from how generative tools reshape the creative process. When learners routinely outsource brainstorming and drafting to algorithms, they bypass the productive struggle from which breakthroughs genuinely emerge. Such cognitive offloading gradually breeds homogenized outputs, as models merely recombine existing patterns rather than challenge established assumptions. Yet this erosion is by no means inevitable. When freed from repetitive information retrieval and routine formatting, creators can devote far more mental energy to cross-disciplinary inquiry, aesthetic judgment, and bold conceptual leaps—realms where lived human experience remains irreplaceable.",
+              "diagnosis": "✅ 14 分逻辑引擎：前 3 句完美走完 PEEL（主题句 → 跳过 productive struggle 机理 → Such cognitive offloading 摘要名词回指 + 算法重组解释）；第 4 句 Yet this erosion is by no means inevitable 语义级转折引出辩证反面，丝滑连贯无任何 Firstly/Secondly 机械味！"
+            },
+            {
+              "text": "Safeguarding creativity in the AI era therefore demands deliberate boundaries. Individuals should use algorithms as a springboard for questioning rather than a shortcut for answers, while educators ought to reward original reasoning over polished final products. Only when human curiosity remains firmly in the driver's seat will technology amplify, rather than eclipse, our creative potential.",
+              "diagnosis": "✅ 14 分收束钩子：therefore 自然因果衔接 → 个人与教育双主体对策具体可感 → 尾句 Only when ... will ... 部分倒装 + amplify rather than eclipse 精准动词对照，高级感拉满且语法 100% 稳妥！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "band_self_discipline",
+      "exam": "2024年12月 · 卷一真题",
+      "topic": "自律在学生个人成长中的重要性",
+      "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"Nowadays, more and more students have realized the importance of self-discipline in their personal growth.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
+      "takeaway": "老生常谈的“自律/好习惯”话题最容易写成空洞鸡汤（8–10 分）。看 14 分如何把“自律”放进当代“碎片化数字干扰（digital distractions）”的真实场景，并用“自由与自律并非对立”的思辨瞬间杀出重围！",
+      "bands": [
+        {
+          "score": "8 分档（空洞鸡汤 / 逻辑循环）",
+          "shortScore": "8 分",
+          "bandKey": "band8",
+          "wordCount": 162,
+          "verdict": "【阅卷官判词 · 8 分】典型“假大空鸡汤文”：全文来回翻炒“自律很重要 → 让我们成功 → 我们要自律”的同义反复，没有任何具体时代语境与因果机理；出现无主句、词性误用（success 作动词/形容词混用、important 作名词）和逗号拼接。",
+          "paragraphs": [
+            {
+              "text": "Nowadays, more and more students have realized the importance of self-discipline in their personal growth. As we all know, self-discipline is very important for everyone, it is the key to success. Without self-discipline, nobody can achieve anything great in the life.",
+              "diagnosis": "❌ 致命伤：As we all know 套话 + 逗号拼接（...everyone, it is...）+ 全段毫无信息增量，只是把首句换个小学说法重复两遍。"
+            },
+            {
+              "text": "First, self-discipline helps students study well. If a student has good self-discipline, he will finish homework on time and get high scores in exams. Second, self-discipline is good for our health. We should go to bed early and do exercise every day, this can make us strong. Third, many famous people like Edison and Kobe Bryant are very self-disciplined, so they become very success.",
+              "diagnosis": "❌ 致命伤：初高中水平泛泛举例（按时交作业、早睡早起、爱迪生和科比老掉牙模板例证），且连续出现逗号拼接和词性硬伤（become very success）。"
+            },
+            {
+              "text": "All in all, self-discipline plays a very important role in our growth. As college students, we must develop self-discipline from now on and try our best to overcome all difficulties so that we can have a wonderful and bright future in society.",
+              "diagnosis": "❌ 致命伤：口号式喊话收尾（try our best / overcome all difficulties / wonderful and bright future），既未给出任何“如何培养自律”的可操作建议，又堆砌了最典型的模板尾句。"
+            }
+          ]
+        },
+        {
+          "score": "11 分档（清楚切题 / 深度不足）",
+          "shortScore": "11 分",
+          "bandKey": "band11",
+          "wordCount": 182,
+          "verdict": "【阅卷官判词 · 11 分】能结合大学生脱离家长监督、手机干扰等真实场景来谈自律，语言流畅基本无错，轻松稳拿 11 分。但仍停留在“管住自己少玩手机、按计划学习”的表层论述，缺少对“自律为何带来长远自由与抗挫韧性”的深层挖掘，表达也偏平实。",
+          "paragraphs": [
+            {
+              "text": "Nowadays, more and more students have realized the importance of self-discipline in their personal growth. Unlike high school, university life gives students a great deal of free time without strict supervision from teachers or parents. Under such circumstances, self-discipline becomes essential for making meaningful progress.",
+              "diagnosis": "✅ 切入不错：比 8 分强在放进了“大学脱离监管”的具体背景；但末句仍略平淡，尚未点出全文将展开的深层逻辑框架。"
+            },
+            {
+              "text": "On the one hand, self-discipline enables students to resist daily temptations such as short videos and online games. By sticking to a reasonable schedule, they can focus on their studies and improve their academic performance steadily. On the other hand, practicing self-discipline builds strong willpower. When students push themselves to complete difficult tasks instead of giving up halfway, they gradually gain confidence and learn to manage pressure effectively.",
+              "diagnosis": "⚠️ 稳妥达标：双面展开清晰（抵制诱惑 + 锻炼意志），无明显语法错误；但 On the one hand / On the other hand 属于四六级高频套路衔接，且未探讨“过度紧绷并非自律”或“自律反哺自由”的思辨层次。"
+            },
+            {
+              "text": "To cultivate this valuable quality, students should start by setting clear and achievable daily goals rather than making unrealistic plans. With consistent effort, self-discipline will turn into a lifelong habit that supports both academic success and personal happiness.",
+              "diagnosis": "⚠️ 良好收尾：提出“设定可实现的小目标”很务实，语法干净，但整体语言密度和思想锐度刚好停在 11 分档。"
+            }
+          ]
+        },
+        {
+          "score": "14 分档（外刊质感 / 思辨深刻）",
+          "shortScore": "14 分",
+          "bandKey": "band14",
+          "wordCount": 198,
+          "verdict": "【阅卷官判词 · 14 分】把一个最容易写俗的老题目写出了令人拍案叫绝的现代感与哲学深度！① 首段精准锚定“算法注意力争夺战”这一当代语境，并给出极亮眼的立意——“自律不是苦行束缚，而是通往真正自由的架构”；② 中段用 PEEL 链条将“延迟满足 → 复利积累”讲透，并用 This inner steadiness 摘要名词衔接至“情绪韧性”，中间嵌入一句 Admittedly 破除“自律等于压抑天性”的误解；③ 尾段以微习惯+环境设计落地，极具实操说服力！",
+          "paragraphs": [
+            {
+              "text": "Nowadays, more and more students have realized the importance of self-discipline in their personal growth. In an age engineered to hijack attention through endless notifications and algorithmic feeds, autonomy without restraint easily dissolves into aimless distraction. Far from being a rigid cage, genuine self-discipline serves as the quiet architecture that turns abstract ambition into lasting capability.",
+              "diagnosis": "✅ 14 分开篇降维打击：立刻将“自律”置于 algorithmic feeds 争夺注意力的当代痛点，并用 Far from being a rigid cage, ... serves as the quiet architecture... 一句惊艳隐喻直接定调，毫无模板味！"
+            },
+            {
+              "text": "Foremost among its rewards is the power of delayed gratification. Complex mastery—whether acquiring a foreign language or conducting independent research—demands sustained focus long before visible rewards arrive. By choosing deep effort over instant comfort, students unlock compounding progress that fleeting bursts of motivation can never replicate. This inner steadiness also fortifies emotional resilience: when setbacks occur, disciplined learners rely on dependable routines rather than fragile moods to regain momentum. Admittedly, discipline is often mistaken for joyless self-denial; yet in practice, honoring clear boundaries liberates students from chronic procrastination and guilt.",
+              "diagnosis": "✅ 14 分连贯范本：Foremost among... 替代 Firstly → 拆解 delayed gratification 与 compounding progress 的因果机理 → This inner steadiness 摘要名词回指自然过渡到情绪韧性 → Admittedly..., yet... 一句让步反驳“自律不是苦行，而是免于拖延内疚的自由”，直接把思想拉高一个维度！"
+            },
+            {
+              "text": "Cultivating such self-command requires smart systems rather than heroic willpower. Starting with modest, trackable daily habits and intentionally curating distraction-free study spaces makes consistency sustainable. Ultimately, it is through these quiet daily choices that young people author their own growth.",
+              "diagnosis": "✅ 14 分高级收束：提出“靠环境与微习惯系统，而非空喊毅力”的现代认知观点，尾句 it is through ... that ... 强调句收得干净利落、余韵悠长！"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
