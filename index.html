@@ -235,9 +235,15 @@
     body.focus-mode .bottom-nav,
     body.focus-mode .hero-strip,
     body.focus-mode .case-selector-wrap,
-    body.focus-mode #btn-case-focus {
+    body.focus-mode #btn-case-focus,
+    body.focus-mode .site-license-footer {
       display: none !important;
     }
+    .site-license-footer {
+      margin-top: 32px; padding-top: 14px; border-top: 1px solid var(--border);
+      text-align: center; font-size: 11.5px; color: var(--muted); opacity: 0.72; line-height: 1.6;
+    }
+    .site-license-footer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
     body.focus-mode .focus-dock { display: flex; }
     body.focus-mode #view-cases.active .focus-case-bar { display: flex; }
     body.focus-mode main {
@@ -821,6 +827,10 @@
       </div>
       <div id="practice-stage"></div>
     </section>
+
+    <footer class="site-license-footer">
+      © 2026 Tommy-hang · 教程解析采用 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>（署名·非商用·禁演绎）· 网页代码保留所有权利 · <a href="https://github.com/Tommy-hang/cet6-writing2/blob/main/LICENSE" target="_blank" rel="noopener">许可详情</a>
+    </footer>
   </main>
 
   <!-- Mobile & Tablet Portrait Bottom Dock -->
