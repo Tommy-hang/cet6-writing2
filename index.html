@@ -562,42 +562,123 @@
     }
     .case-chip.studied { border-left: 4px solid var(--emerald); }
 
+    /* Role Semantic Color System (adapts across light / sepia / dark) */
+    .rt-prompt   { --rc: var(--muted); }
+    .rt-thesis   { --rc: var(--accent); }
+    .rt-point    { --rc: var(--indigo); }
+    .rt-explain  { --rc: #0284c7; }
+    .rt-evidence { --rc: var(--emerald); }
+    .rt-cohesion { --rc: var(--violet); }
+    .rt-concede  { --rc: var(--gold); }
+    .rt-action   { --rc: var(--accent); }
+    .rt-close    { --rc: var(--rose); }
+    [data-theme="dark"] .rt-explain { --rc: #38bdf8; }
+
     /* Logic Role X-Ray Sentence Stream */
     .xray-para {
       background: var(--surface-2); border-radius: 16px; padding: 16px 18px; margin-bottom: 14px;
     }
     .xray-para-head { font-size: 13.5px; font-weight: 850; color: var(--accent); margin-bottom: 10px; }
     .xray-sent {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 13px;
+      background: color-mix(in srgb, var(--rc, var(--accent)) 4%, var(--surface));
+      border: 1px solid var(--border);
+      border-left: 4.5px solid var(--rc, var(--accent));
+      border-radius: 13px;
       padding: 13px 15px; margin-bottom: 10px; transition: border-color 0.15s;
     }
     .xray-sent:last-child { margin-bottom: 0; }
     .xray-sent-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 7px; }
+    .s-idx-badge {
+      display: inline-flex; align-items: center; justify-content: center;
+      font-family: var(--mono); font-size: 11px; font-weight: 900;
+      padding: 2px 7px; border-radius: 6px;
+      background: var(--rc, var(--accent)); color: #fff;
+    }
     .role-badge {
       font-size: 11.5px; font-weight: 850; padding: 2px 9px; border-radius: 999px;
     }
     .role-prompt { background: var(--surface-3); color: var(--text-2); }
     .role-thesis { background: var(--accent-soft); color: var(--accent); }
     .role-point { background: var(--indigo-soft); color: var(--indigo); }
-    .role-explain { background: var(--surface-2); color: var(--text); }
+    .role-explain { background: color-mix(in srgb, #0284c7 14%, var(--surface)); color: #0284c7; }
+    [data-theme="dark"] .role-explain { background: rgba(56, 189, 248, 0.16); color: #38bdf8; }
     .role-cohesion { background: var(--violet-soft); color: var(--violet); }
     .role-evidence { background: var(--emerald-soft); color: var(--emerald); }
     .role-concede { background: var(--gold-soft); color: var(--gold); }
     .role-action { background: var(--accent-soft); color: var(--accent); }
     .role-close { background: var(--rose-soft); color: var(--rose); }
 
-    .xray-en { font-family: var(--serif); font-size: calc(17.5px * var(--fs)); line-height: 1.7; color: var(--text); }
+    .xray-en { font-family: var(--serif); font-size: calc(17.5px * var(--fs)); line-height: 1.72; color: var(--text); }
     .xray-zh { font-size: calc(13.8px * var(--fs)); color: var(--muted); margin-top: 5px; }
     .xray-mentor {
       margin-top: 8px; padding: 8px 12px; border-radius: 9px;
-      background: color-mix(in srgb, var(--accent) 8%, var(--surface-2));
-      border-left: 3px solid var(--accent);
+      background: color-mix(in srgb, var(--rc, var(--accent)) 8%, var(--surface-2));
+      border-left: 3px solid var(--rc, var(--accent));
       font-size: calc(13.2px * var(--fs)); color: var(--text-2); line-height: 1.6;
     }
 
-    .essay-sent { cursor: pointer; border-radius: 5px; padding: 1px 2px; transition: background 0.15s; }
+    /* Color-Coded Sentence Differentiation in Continuous / Line-by-Line Essay Reading */
+    .role-legend {
+      display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center;
+      background: var(--surface-2); border: 1px solid var(--border);
+      border-radius: 12px; padding: 8px 12px; margin-bottom: 12px;
+      font-size: 11.8px; font-weight: 750; color: var(--text-2);
+    }
+    .legend-dot {
+      display: inline-flex; align-items: center; gap: 4px; white-space: nowrap;
+    }
+    .legend-dot::before {
+      content: ""; width: 9px; height: 9px; border-radius: 3px;
+      background: var(--rc); display: inline-block; flex-shrink: 0;
+    }
+
+    .essay-sent {
+      cursor: pointer; border-radius: 6px; padding: 1px 3px;
+      transition: background 0.15s, border-color 0.15s;
+      -webkit-box-decoration-break: clone; box-decoration-break: clone;
+    }
+    .essay-sent.colored {
+      background: color-mix(in srgb, var(--rc, var(--accent)) 9%, transparent);
+      border-bottom: 2px solid color-mix(in srgb, var(--rc, var(--accent)) 46%, transparent);
+      padding: 2px 5px; margin-right: 4px;
+    }
     .essay-sent.speaking { background: var(--accent-soft); }
-    @media (hover: hover) { .essay-sent:hover { background: var(--accent-soft); } }
+    .essay-sent.colored.speaking {
+      background: color-mix(in srgb, var(--rc, var(--accent)) 22%, transparent);
+      border-bottom-color: var(--rc, var(--accent));
+    }
+    @media (hover: hover) {
+      .essay-sent:hover { background: var(--accent-soft); }
+      .essay-sent.colored:hover { background: color-mix(in srgb, var(--rc, var(--accent)) 18%, transparent); }
+    }
+    .s-inline-tag {
+      display: inline-block; font-family: var(--mono); font-size: 10.5px; font-weight: 850;
+      line-height: 1.25; padding: 1px 5px; margin-right: 4px; border-radius: 5px;
+      background: var(--rc, var(--accent)); color: #fff; vertical-align: 1px;
+      user-select: none;
+    }
+    .essay-para-serif-colored {
+      font-family: var(--serif); font-size: calc(17.8px * var(--fs)); line-height: 2.15;
+      color: var(--text); text-indent: 0;
+    }
+    .essay-line-row {
+      background: color-mix(in srgb, var(--rc, var(--accent)) 5%, var(--surface));
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--rc, var(--accent));
+      border-radius: 12px; padding: 10px 13px; margin-bottom: 8px;
+      cursor: pointer; transition: all 0.15s;
+    }
+    .essay-line-row:last-child { margin-bottom: 0; }
+    .essay-line-row.speaking {
+      background: color-mix(in srgb, var(--rc, var(--accent)) 14%, var(--surface));
+      border-color: var(--rc, var(--accent));
+    }
+    .sent-inspector {
+      margin-top: 14px; padding: 13px 15px; border-radius: 13px;
+      background: var(--surface); border: 1.5px solid var(--rc, var(--accent));
+      border-left: 5px solid var(--rc, var(--accent));
+      animation: fadeIn 0.16s ease;
+    }
 
     .practice-area {
       width: 100%; min-height: 140px; padding: 13px 15px; border-radius: 12px;
@@ -775,7 +856,7 @@
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
           <button class="btn btn-primary" id="btn-go-blueprint">📐 10 句施工图与零分号句型 →</button>
-          <button class="btn btn-gold" id="btn-go-cases">🩺 8 大高频真题手术台</button>
+          <button class="btn btn-gold" id="btn-go-cases">🩺 11 大高频真题手术台</button>
           <button class="btn btn-outline" id="btn-go-fourcuts">🔪 四刀审题法</button>
         </div>
       </div>
@@ -792,7 +873,7 @@
       <div id="structure-stage"></div>
     </section>
 
-    <!-- 4. 8 REAL PAST-EXAM SURGICAL CASES -->
+    <!-- 4. 11 REAL PAST-EXAM SURGICAL CASES -->
     <section id="view-cases" class="view">
       <div class="focus-case-bar">
         <div style="display:flex;align-items:center;gap:6px;">
@@ -804,7 +885,7 @@
 
       <div class="case-selector-wrap">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
-          <span style="font-size:12.5px;font-weight:800;color:var(--muted);">八大历年真题全流程手术台（按近 6 年考频从高到低排序 · <b id="studied-cnt">0</b>/8 已吃透）</span>
+          <span style="font-size:12.5px;font-weight:800;color:var(--muted);">十一大历年真题全流程手术台（含 2026.6 新三套零分号 10 句示范 · <b id="studied-cnt">0</b>/<b id="total-cases-cnt">11</b> 已吃透）</span>
           <button class="act-btn" id="btn-toggle-case-grid" style="min-height:30px;padding:3px 10px;">⊞ 展开全览</button>
         </div>
         <div class="case-strip" id="case-strip"></div>
@@ -875,7 +956,11 @@
 
     let curCaseIdx = Math.min(state.lastCase || 0, Math.max(0, (DATA.cases || []).length - 1));
     let caseGridExpanded = false;
-    let xrayMode = true; // default ON: teaching-first sentence-by-sentence Logic Role X-Ray!
+    let xrayMode = true;       // default ON: teaching-first sentence-by-sentence Logic Role X-Ray!
+    let essayColorMode = true; // color-code different sentences in essay view
+    let essayLineMode = false; // line-by-line reading in essay view
+    let essayShowZh = false;   // show Chinese translation in line-by-line mode
+    let activeSentIdx = -1;    // clicked sentence inspector in essay view
     let curBandCaseIdx = 0;
     let curBandKey = "band14";
     let bandCompareMode = false;
@@ -1311,6 +1396,10 @@
         const sampleFullText = curSample
           ? curSample.paragraphs.map(p => p.sentences.map(s => s.en).join(" ")).join("\n\n")
           : "";
+        const slotRoleCls = (slotStr) => {
+          const k = String(slotStr || "").replace(/[^A-Z0-9]/g, "");
+          return ({ S1: "rt-prompt", S2: "rt-thesis", S3: "rt-point", S4: "rt-explain", S5: "rt-evidence", S6: "rt-cohesion", S7: "rt-concede", S8: "rt-action", S9: "rt-action", S10: "rt-close" }[k]) || "rt-explain";
+        };
 
         bodyHtml = `
           <!-- A. Word Math & Zero-Semicolon Rules -->
@@ -1486,6 +1575,7 @@
                   <button class="act-btn" data-say="${esc(sampleFullText)}">🔊 通篇朗读</button>
                   <button class="act-btn" id="btn-bp-stop">⏹</button>
                   <button class="act-btn" data-copy="${esc(sampleFullText)}">📋 复制全文</button>
+                  <button class="btn btn-gold btn-sm" id="btn-bp-open-case">🩺 去真题手术台看完整四刀精讲 →</button>
                 </div>
               </div>
 
@@ -1494,11 +1584,12 @@
                   <div class="xray-para">
                     <div class="xray-para-head">${esc(p.label)}</div>
                     ${p.sentences.map(s => `
-                      <div class="xray-sent">
+                      <div class="xray-sent ${slotRoleCls(s.slot)}">
                         <div class="xray-sent-top">
                           <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
-                            <span class="pill ${s.slot.includes("⭐") ? "pill-gold" : "pill-accent"}">${esc(s.slot)} · ${esc(s.role)}</span>
-                            <span class="pill pill-indigo">${esc(s.patternUsed)}</span>
+                            <span class="s-idx-badge">${esc(s.slot)}</span>
+                            <span class="pill ${s.slot.includes("⭐") ? "pill-gold" : "pill-accent"}">${esc(s.role)}</span>
+                            <span class="pill pill-indigo">📐 ${esc(s.patternUsed)}</span>
                           </div>
                           <button class="act-btn" data-say="${esc(s.en)}" style="min-height:30px;padding:3px 9px;">🔊 朗读</button>
                         </div>
@@ -1512,8 +1603,8 @@
                 <div class="essay-paper">
                   ${curSample.paragraphs.map(p => `
                     <div class="essay-para-block">
-                      <p class="essay-serif">
-                        ${p.sentences.map(s => `<span class="essay-sent" data-say="${esc(s.en)}" title="轻触朗读此句">${esc(s.en)} </span>`).join("")}
+                      <p class="essay-para-serif-colored">
+                        ${p.sentences.map(s => `<span class="essay-sent colored ${slotRoleCls(s.slot)}" data-say="${esc(s.en)}" title="${esc(s.slot)} · ${esc(s.role)}（轻触朗读此句）"><span class="s-inline-tag">${esc(s.slot.replace(" ⭐", ""))}</span>${esc(s.en)}</span> `).join("")}
                       </p>
                     </div>
                   `).join("")}
@@ -1674,9 +1765,16 @@
       const bpXrayBtn = document.getElementById("btn-bp-xray");
       const bpPureBtn = document.getElementById("btn-bp-pure");
       const bpStopBtn = document.getElementById("btn-bp-stop");
+      const bpOpenCaseBtn = document.getElementById("btn-bp-open-case");
       if (bpXrayBtn) bpXrayBtn.onclick = () => { bpSampleXray = true; renderStructure(); };
       if (bpPureBtn) bpPureBtn.onclick = () => { bpSampleXray = false; renderStructure(); };
       if (bpStopBtn) bpStopBtn.onclick = () => { if ("speechSynthesis" in window) window.speechSynthesis.cancel(); };
+      if (bpOpenCaseBtn) bpOpenCaseBtn.onclick = () => {
+        const targetRank = 9 + bpSampleIdx;
+        const foundIdx = (DATA.cases || []).findIndex(x => x.rank === targetRank);
+        if (foundIdx >= 0) { curCaseIdx = foundIdx; state.lastCase = foundIdx; save(); }
+        switchView("cases");
+      };
 
       stage.querySelectorAll("[data-say]").forEach(el => {
         el.onclick = () => {
@@ -1690,7 +1788,7 @@
       stage.querySelectorAll("[data-copy]").forEach(b => b.onclick = () => copyText(b.dataset.copy));
     }
 
-    // ================= 4. 8 REAL EXAM SURGICAL CASES =================
+    // ================= 4. 11 REAL EXAM SURGICAL CASES =================
     document.getElementById("btn-toggle-case-grid").onclick = () => {
       caseGridExpanded = !caseGridExpanded;
       document.getElementById("case-strip").classList.toggle("expanded", caseGridExpanded);
@@ -1700,6 +1798,7 @@
     function selectCase(idx) {
       const n = DATA.cases.length;
       curCaseIdx = (idx + n) % n;
+      activeSentIdx = -1;
       state.lastCase = curCaseIdx;
       save();
       renderCaseStrip();
@@ -1714,14 +1813,17 @@
       let activeEl = null;
       const studiedCount = DATA.cases.filter(c => state.studiedCases[c.id]).length;
       document.getElementById("studied-cnt").textContent = studiedCount;
+      const totalEl = document.getElementById("total-cases-cnt");
+      if (totalEl) totalEl.textContent = DATA.cases.length;
 
       DATA.cases.forEach((c, idx) => {
         const done = !!state.studiedCases[c.id];
+        const isNew2026 = c.rank >= 9;
         const el = document.createElement("button");
         el.className = `case-chip ${idx === curCaseIdx ? "active" : ""} ${done ? "studied" : ""}`;
         el.innerHTML = `
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:11px;font-weight:850;color:var(--accent);">
-            <span>TOP ${String(c.rank).padStart(2, "0")} · ${esc(c.exam.split("·")[0].trim())}</span>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:11px;font-weight:850;color:${isNew2026 ? "var(--gold)" : "var(--accent)"};">
+            <span>${isNew2026 ? "🆕 " : ""}TOP ${String(c.rank).padStart(2, "0")} · ${esc(c.exam.split("·")[0].trim())}</span>
             <span>${done ? "✓ 已吃透" : `${c.wordCount}词`}</span>
           </div>
           <div style="font-size:14px;font-weight:800;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(c.shortTitle)}</div>
@@ -1745,6 +1847,34 @@
       const fullEssay = c.paragraphs.map(p => p.sentences.map(s => s.en).join(" ")).join("\n\n");
       const savedDraft = (state.drafts && state.drafts[c.id]) || "";
       const draftWc = (savedDraft.trim().match(/\S+/g) || []).length;
+
+      // Flatten indexed sentences so every sentence gets a crisp global S1..Sn badge
+      const flatSents = [];
+      const indexedParas = c.paragraphs.map(p => ({
+        label: p.label,
+        sentences: p.sentences.map(s => {
+          const gIdx = flatSents.length;
+          const item = Object.assign({ gIdx, sNum: `S${gIdx + 1}` }, s);
+          flatSents.push(item);
+          return item;
+        }),
+      }));
+      const inspectedSent = activeSentIdx >= 0 && activeSentIdx < flatSents.length ? flatSents[activeSentIdx] : null;
+
+      const legendHtml = `
+        <div class="role-legend" aria-label="句子角色色标图例">
+          <span style="color:var(--muted);font-weight:800;">🎨 句色图例：</span>
+          <span class="legend-dot rt-prompt">首句</span>
+          <span class="legend-dot rt-thesis">破题立论</span>
+          <span class="legend-dot rt-point">主题句</span>
+          <span class="legend-dot rt-explain">深层机理</span>
+          <span class="legend-dot rt-evidence">微例印证</span>
+          <span class="legend-dot rt-cohesion">摘要连贯</span>
+          <span class="legend-dot rt-concede">隐忧让步</span>
+          <span class="legend-dot rt-action">落地对策</span>
+          <span class="legend-dot rt-close">压轴收尾</span>
+        </div>
+      `;
 
       const stage = document.getElementById("case-stage");
       stage.innerHTML = `
@@ -1790,27 +1920,42 @@
             ${c.threeMinOutline.map(item => `<div style="font-size:calc(13.8px * var(--fs));color:var(--text-2);margin-bottom:6px;line-height:1.62;">• ${esc(item)}</div>`).join("")}
           </div>
 
-          <!-- 4. 14-Point Essay Lab with Logic-Role X-Ray Toggle -->
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
+          <!-- 4. 14-Point Essay Lab with Sentence Color Differentiation -->
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
             <h3 class="sec-h" style="font-size:16px;margin-bottom:0;"><span class="pill pill-emerald">步骤 3</span> 14 分完整成品范文（${c.wordCount} 词 · ${c.sentenceCount} 句）</h3>
             <div style="display:flex;gap:6px;flex-wrap:wrap;">
-              <button class="btn btn-sm ${xrayMode ? "btn-primary" : "btn-outline"}" id="btn-mode-xray">🔍 逻辑角色 X 光透视</button>
-              <button class="btn btn-sm ${!xrayMode ? "btn-primary" : "btn-outline"}" id="btn-mode-pure">📖 纯净纸书精读</button>
+              <button class="btn btn-sm ${xrayMode ? "btn-primary" : "btn-outline"}" id="btn-mode-xray">🔍 逐句 X 光精讲</button>
+              <button class="btn btn-sm ${!xrayMode ? "btn-primary" : "btn-outline"}" id="btn-mode-pure">📖 范文彩标精读</button>
               <button class="act-btn" id="btn-case-speak">🔊 通篇朗读</button>
               <button class="act-btn" id="btn-case-stop">⏹</button>
               <button class="act-btn" id="btn-case-copy">📋 复制</button>
             </div>
           </div>
 
+          ${!xrayMode ? `
+            <div style="display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-bottom:10px;">
+              <button class="act-btn ${essayColorMode ? "on" : ""}" id="btn-essay-color">🎨 句色区分：${essayColorMode ? "开" : "关"}</button>
+              <button class="act-btn ${essayLineMode ? "on" : ""}" id="btn-essay-lines">📏 ${essayLineMode ? "已逐句分行" : "切为逐句分行"}</button>
+              ${essayLineMode ? `<button class="act-btn ${essayShowZh ? "on" : ""}" id="btn-essay-zh">🈳 ${essayShowZh ? "隐藏句译" : "显示句译"}</button>` : ""}
+              <span style="font-size:12.2px;color:var(--muted);">💡 轻触任意一句：即时朗读 + 展开译文与导师旁白</span>
+            </div>
+          ` : ""}
+
+          ${(xrayMode || essayColorMode) ? legendHtml : ""}
+
           ${xrayMode ? `
             <div>
-              ${c.paragraphs.map(p => `
+              ${indexedParas.map(p => `
                 <div class="xray-para">
                   <div class="xray-para-head">${esc(p.label)}</div>
                   ${p.sentences.map(s => `
-                    <div class="xray-sent">
+                    <div class="xray-sent rt-${esc(s.roleType || "explain")}">
                       <div class="xray-sent-top">
-                        <span class="role-badge role-${esc(s.roleType || "explain")}">${esc(s.role)}</span>
+                        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                          <span class="s-idx-badge">${esc(s.sNum)}</span>
+                          <span class="role-badge role-${esc(s.roleType || "explain")}">${esc(s.role)}</span>
+                          ${s.patternUsed ? `<span class="pill pill-indigo">📐 ${esc(s.patternUsed)}</span>` : ""}
+                        </div>
                         <button class="act-btn" data-say="${esc(s.en)}" style="min-height:30px;padding:3px 9px;">🔊 朗读此句</button>
                       </div>
                       <div class="xray-en">${esc(s.en)}</div>
@@ -1823,14 +1968,53 @@
             </div>
           ` : `
             <div class="essay-paper" style="margin-bottom:18px;">
-              ${c.paragraphs.map(p => `
-                <div class="essay-para-block">
-                  <p class="essay-serif">
-                    ${p.sentences.map(s => `<span class="essay-sent" data-say="${esc(s.en)}" title="轻触朗读此句">${esc(s.en)} </span>`).join("")}
-                  </p>
+              ${essayLineMode ? `
+                ${indexedParas.map((p, pi) => `
+                  <div style="margin-bottom:16px;">
+                    <div style="font-size:12.2px;font-weight:850;color:var(--accent);margin-bottom:8px;">第 ${pi + 1} 段 · ${esc(p.label.split("·").slice(1).join("·").trim() || p.label)}</div>
+                    ${p.sentences.map(s => `
+                      <div class="essay-line-row rt-${esc(s.roleType || "explain")} ${activeSentIdx === s.gIdx ? "speaking" : ""}" data-sidx="${s.gIdx}" data-say="${esc(s.en)}">
+                        <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-bottom:5px;">
+                          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                            <span class="s-idx-badge">${esc(s.sNum)}</span>
+                            <span class="role-badge role-${esc(s.roleType || "explain")}">${esc(s.role)}</span>
+                            ${s.patternUsed ? `<span class="pill pill-indigo" style="font-size:11px;">📐 ${esc(s.patternUsed)}</span>` : ""}
+                          </div>
+                          <span style="font-size:11.5px;color:var(--muted);">🔊 点此朗读</span>
+                        </div>
+                        <div style="font-family:var(--serif);font-size:calc(17.2px * var(--fs));line-height:1.7;color:var(--text);">${esc(s.en)}</div>
+                        ${essayShowZh ? `<div style="font-size:calc(13.4px * var(--fs));color:var(--muted);margin-top:4px;">${esc(s.zh)}</div>` : ""}
+                      </div>
+                    `).join("")}
+                  </div>
+                `).join("")}
+              ` : `
+                ${indexedParas.map(p => `
+                  <div class="essay-para-block">
+                    <p class="${essayColorMode ? "essay-para-serif-colored" : "essay-serif"}">
+                      ${p.sentences.map(s => `
+                        <span class="essay-sent rt-${esc(s.roleType || "explain")} ${essayColorMode ? "colored" : ""} ${activeSentIdx === s.gIdx ? "speaking" : ""}" data-sidx="${s.gIdx}" data-say="${esc(s.en)}" title="${esc(s.sNum)} · ${esc(s.role)}（轻触朗读与看解析）">${essayColorMode ? `<span class="s-inline-tag">${esc(s.sNum)}</span>` : ""}${esc(s.en)}</span> `).join("")}
+                    </p>
+                  </div>
+                `).join("")}
+              `}
+
+              ${inspectedSent ? `
+                <div class="sent-inspector rt-${esc(inspectedSent.roleType || "explain")}">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+                    <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                      <span class="s-idx-badge">${esc(inspectedSent.sNum)}</span>
+                      <span class="role-badge role-${esc(inspectedSent.roleType || "explain")}">${esc(inspectedSent.role)}</span>
+                      ${inspectedSent.patternUsed ? `<span class="pill pill-indigo">📐 ${esc(inspectedSent.patternUsed)}</span>` : ""}
+                    </div>
+                    <button class="act-btn" id="btn-close-inspector" style="min-height:28px;padding:2px 8px;">✕ 收起</button>
+                  </div>
+                  <div style="font-size:calc(14px * var(--fs));color:var(--text);font-weight:650;margin-bottom:5px;">🈳 ${esc(inspectedSent.zh)}</div>
+                  <div style="font-size:calc(13.3px * var(--fs));color:var(--text-2);line-height:1.6;"><b>💡 导师旁白：</b>${esc(inspectedSent.mentorNote)}</div>
                 </div>
-              `).join("")}
-              <div style="font-size:12.5px;color:var(--muted);text-align:right;margin-top:10px;">提示：轻触任意一句即可跟读；切换「🔍 逻辑角色 X 光透视」查看每句功能与导师旁白。</div>
+              ` : `
+                <div style="font-size:12.5px;color:var(--muted);text-align:right;margin-top:10px;">提示：轻触上方任意一句即可跟读，并在此处即时弹出该句译文与导师解析。</div>
+              `}
             </div>
           `}
 
@@ -1873,6 +2057,15 @@
       document.getElementById("btn-case-focus").onclick = () => setFocusMode(!focusActive);
       document.getElementById("btn-mode-xray").onclick = () => { xrayMode = true; renderCaseStage(); };
       document.getElementById("btn-mode-pure").onclick = () => { xrayMode = false; renderCaseStage(); };
+      const colorBtn = document.getElementById("btn-essay-color");
+      const linesBtn = document.getElementById("btn-essay-lines");
+      const zhBtn = document.getElementById("btn-essay-zh");
+      const closeInsp = document.getElementById("btn-close-inspector");
+      if (colorBtn) colorBtn.onclick = () => { essayColorMode = !essayColorMode; renderCaseStage(); };
+      if (linesBtn) linesBtn.onclick = () => { essayLineMode = !essayLineMode; renderCaseStage(); };
+      if (zhBtn) zhBtn.onclick = () => { essayShowZh = !essayShowZh; renderCaseStage(); };
+      if (closeInsp) closeInsp.onclick = () => { activeSentIdx = -1; renderCaseStage(); };
+
       document.getElementById("btn-case-speak").onclick = () => speak(fullEssay);
       document.getElementById("btn-case-stop").onclick = () => { if ("speechSynthesis" in window) window.speechSynthesis.cancel(); };
       document.getElementById("btn-case-copy").onclick = () => copyText(fullEssay);
@@ -1889,14 +2082,15 @@
         wcEl.textContent = "已写 0 词（目标 180–215 词）";
         toast("仿写草稿已清空");
       };
-      stage.querySelectorAll("[data-say]").forEach(el => {
+      stage.querySelectorAll("[data-sidx]").forEach(el => {
         el.onclick = () => {
-          if (el.classList.contains("essay-sent")) {
-            stage.querySelectorAll(".essay-sent.speaking").forEach(x => x.classList.remove("speaking"));
-            el.classList.add("speaking");
-          }
+          activeSentIdx = Number(el.dataset.sidx);
           speak(el.dataset.say);
+          renderCaseStage();
         };
+      });
+      stage.querySelectorAll("[data-say]:not([data-sidx])").forEach(el => {
+        el.onclick = () => speak(el.dataset.say);
       });
     }
 

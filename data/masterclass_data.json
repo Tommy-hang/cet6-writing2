@@ -1,12 +1,12 @@
 {
   "generatedAt": "2026-12-11",
   "stats": {
-    "cases": 8,
+    "cases": 11,
     "threeBandEssays": 6,
     "trapAtlas": 10,
     "quizzes": 8,
     "skeletons": 3,
-    "annotatedSentences": 81,
+    "annotatedSentences": 112,
     "blueprintSlots": 10,
     "blueprintPatterns": 38,
     "patternMatrix": 12,
@@ -2492,7 +2492,7 @@
       "rank": 7,
       "id": "case_07_urban_nature",
       "fileSlug": "07_2026.6_城市化与热爱自然_跨主题语料联动型",
-      "exam": "2026年6月 · 卷二真题",
+      "exam": "2026年6月 · 生态卷真题",
       "shortTitle": "城市化与热爱自然",
       "title": "城市化背景下城市居民培养对自然的热爱",
       "freqBadge": "TOP 07 · 跨主题联动高分示范",
@@ -2726,6 +2726,404 @@
       },
       "wordCount": 207,
       "sentenceCount": 9
+    },
+    {
+      "rank": 9,
+      "id": "case_09_competitive_world",
+      "fileSlug": "09_2026.6_卷一_竞争世界与大学生准备_10句零分号全流程",
+      "exam": "2026年6月 · 第一套真题",
+      "shortTitle": "竞争世界与大学生准备",
+      "title": "2026.6 卷一 · 竞争世界中的大学生多维准备（零分号 10 句全流程）",
+      "freqBadge": "TOP 09 · 2026.6 新卷一 · 10 句零分号示范",
+      "typeTag": "给定首句 · 竞争挑战多维准备（零分号）",
+      "skeleton": "骨架 A · 双支柱准备 + 隐忧思辨 + 双主体落地",
+      "corpusBridge": "联动《WritingStudio》TOP 03 大学教育与职业发展 + TOP 01 独立学习与个人成长：credential inflation / knowledge obsolescence / transferable soft skills / resume padding",
+      "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"Living in an increasingly competitive world, college students should better prepare themselves to confront various challenges.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words. You should copy the sentence given in quotes at the beginning of your essay.",
+      "fourCuts": {
+        "scope": "主语锁定 college students（大学生自身的主动准备）；范围锁定 various challenges（不仅是找工作，还包括技术快速迭代、跨学科复杂问题与挫折心理韧性）。",
+        "relation": "should better prepare（单边价值深化 + 践行路径）→ 精准匹配【骨架 A】，用「硬核专业+终身学习」和「实践历练+抗挫韧性」两大支柱撑起全文。",
+        "hiddenTask": "① Why：为何过去“靠一纸文凭+死记硬背”不再保底？② What/How：真正有效的准备包含哪两层？③ 隐忧反思：激烈竞争下最易掉进什么“伪努力陷阱”（盲目刷简历考水证）？",
+        "corpusMapping": "主调【TOP 03 大学教育与职业发展】（credential inflation / bridge theory and practice / transferable soft skills / resume padding / industry-academia collaboration）+ 辅调【TOP 01 独立学习】（knowledge obsolescence / lifelong learning mindset / resilience in the face of setbacks）。",
+        "fatalTrap": "❌ ① 变成吐槽内卷、抱怨就业环境苛刻的发牢骚文；② 写成“早起、考驾照、买西装、多交朋友”的 8 条散乱清单；③ 只写考高分，漏掉 various challenges 的多维性。",
+        "goldenThesis": "✅ 在技术剧烈变革与学历贬值的背景下，真正的准备绝非焦虑盲从或刷表面简历，而是将专业深度、终身学习力与实践抗挫韧性融为一体。"
+      },
+      "threeMinOutline": [
+        "第一段（S1–S2，~47词）：S1 一字不差照抄首句 → S2 用 Amid ... 锚定技术变革+学历贬值痛点，句号断开零分号，再以 not anxious conformity, but proactive growth 亮明中心立论。",
+        "第二段（S3–S7，~94词）：S3 Foremost 表语倒装引出「专业功底+终身学习」→ S4 Because + , which 拆解“知识过时使死记硬背失效”的深层机理 → S5 Equally vital + such as 微场景切入「实习与跨学科实践」→ S6 Shell Noun（Such hands-on exposure）+ not only... but also... 深化软技能与抗挫力 → S7 两句式 Admittedly, .... Yet ... 直击“盲目刷简历考水证”的竞争隐忧。",
+        "第三段（S8–S10，~45词）：S8 Shell Noun 短句承接 → S9 , while 双主体落地（高校产教融合 + 学生走出舒适区复盘失败）→ S10 Only by ... can ... 部分倒装压轴收束。"
+      ],
+      "paragraphs": [
+        {
+          "label": "第一段 · 破题定调（S1 照抄首句 + S2 两句式零分号定调）",
+          "sentences": [
+            {
+              "role": "S1 · 照抄给定首句",
+              "roleType": "prompt",
+              "patternUsed": "给定首句原样抄写",
+              "en": "Living in an increasingly competitive world, college students should better prepare themselves to confront various challenges.",
+              "zh": "生活在竞争日益激烈的世界里，大学生应当为应对各种挑战做好更充分的准备。",
+              "mentorNote": "给定首句一字不差放在第一句（16 词），稳拿形式入场券。注意 confront various challenges 暗示挑战是多元的，不只是单一的考试或面试。"
+            },
+            {
+              "role": "S2a · 时代痛点锚定",
+              "roleType": "explain",
+              "patternUsed": "Amid 时代背景介词短语开篇（零分号断句）",
+              "en": "Amid rapid technological disruption and credential inflation, a university diploma alone no longer guarantees stability.",
+              "zh": "在技术剧烈变革与学历贬值的背景下，仅凭一纸大学文凭已不再保证稳定。",
+              "mentorNote": "直接调取语料馆 TOP 03 王牌词伙 credential inflation（学历贬值），用 15 词干脆利落点破“为什么必须更好准备”的现实背景，绝不写烂大街的 With the rapid development of society。"
+            },
+            {
+              "role": "S2b · 破题立论【高光①】",
+              "roleType": "thesis",
+              "patternUsed": "therefore + not A, but B 平行定调",
+              "en": "Genuine readiness therefore demands not anxious conformity, but proactive intellectual and practical growth.",
+              "zh": "因此，真正的准备需要的不是焦虑盲从，而是主动的智识与实践成长。",
+              "mentorNote": "【高光位 ①】用句号把背景与立论自然分开（零分号、零语法风险！），再以 not anxious conformity, but proactive intellectual and practical growth 一句预告主体段「智识学习 + 实践历练」双支柱！"
+            }
+          ]
+        },
+        {
+          "label": "第二段 · 五句核心论证（PEEL 双支柱 + 摘要回指 + 竞争隐忧思辨）",
+          "sentences": [
+            {
+              "role": "S3 · 维度一主题句（P1）",
+              "roleType": "point",
+              "patternUsed": "Foremost among ... is ... 表语倒装",
+              "en": "Foremost among effective preparations is pairing solid professional grounding with a lifelong learning mindset.",
+              "zh": "在各项有效准备中，最首要的是将扎实的专业功底与终身学习思维相结合。",
+              "mentorNote": "用 Foremost among ... is ... 彻底取代低幼的 Firstly！动名词短语 pairing A with B 作主语，系动词用单数 is，同时串联“专业深度”与“终身学习”两大核心词伙。"
+            },
+            {
+              "role": "S4 · 深层机理剖析（E1）",
+              "roleType": "explain",
+              "patternUsed": "Because 因果从句 + , which 非限制性定语从句",
+              "en": "Because accelerating knowledge obsolescence constantly reshapes industries, relying solely on rote memorization leaves graduates vulnerable, which makes continuous self-renewal indispensable.",
+              "zh": "由于加速的知识更新不断重塑行业，仅靠死记硬背会让毕业生陷入脆弱境地，这使得持续自我更新变得不可或缺。",
+              "mentorNote": "【11 分 → 14 分分水岭】绝不同义反复“学习很重要”！用 Because 解释底层原因（知识半衰期缩短），再用非限制性定语从句 , which makes ... 丝滑推出“持续自我更新不可或缺”的逻辑闭环。"
+            },
+            {
+              "role": "S5 · 维度二递进+微例（P2）",
+              "roleType": "evidence",
+              "patternUsed": "Equally vital is ... + such as 微场景",
+              "en": "Equally vital is bridging theory and practice through real-world engagement, such as internships and interdisciplinary projects.",
+              "zh": "同样关键的是通过实习和跨学科项目等现实参与，弥合理论与实践之间的鸿沟。",
+              "mentorNote": "用 Equally vital is ... 优雅切换至实践维度（戒掉 Secondly/Besides），顺手用 such as internships and interdisciplinary projects 嵌入 5 词微场景，真实接地气又不占字数。"
+            },
+            {
+              "role": "S6 · 摘要名词回指深化（E2）",
+              "roleType": "cohesion",
+              "patternUsed": "Shell Noun（Such hands-on exposure）+ not only ..., but also ...",
+              "en": "Such hands-on exposure not only sharpens transferable soft skills, but also nurtures resilience in the face of setbacks.",
+              "zh": "这种实践历练不仅能打磨可迁移软技能，还能培育面对挫折时的心理韧性。",
+              "mentorNote": "【隐性连贯绝招】用学术摘要名词 Such hands-on exposure 一把接住上一句的实习与项目，再用普通语序 not only ..., but also ...（零倒装风险）同时打出软技能与抗挫力两张高分牌！"
+            },
+            {
+              "role": "S7 · 竞争隐忧与思辨【高光②】",
+              "roleType": "concede",
+              "patternUsed": "两句式零分号让步反驳：Admittedly, .... Yet ...",
+              "en": "Admittedly, fierce competition often tempts undergraduates into anxious resume padding. Yet chasing superficial certificates at the expense of real competence proves counterproductive in the long run.",
+              "zh": "诚然，激烈竞争常常诱使大学生陷入焦虑的刷简历内耗。然而，以牺牲真正能力为代价追逐表面证书，长远来看只会适得其反。",
+              "mentorNote": "【高光位 ②】直击当代大学生最真实的隐忧——盲目刷简历、考水证的焦虑内耗！用句号拆成 Admittedly, .... Yet ... 两句式零分号让步反转，既有成年人深度思考又绝不犯标点错！"
+            }
+          ]
+        },
+        {
+          "label": "第三段 · 双主体落地 + 倒装收束（S8–S10）",
+          "sentences": [
+            {
+              "role": "S8 · 短句承接过渡",
+              "roleType": "action",
+              "patternUsed": "Shell Noun 超短过渡句（制造节奏差）",
+              "en": "Turning this awareness into lasting strength demands concerted effort.",
+              "zh": "将这一认知转化为持久力量，需要多方协同发力。",
+              "mentorNote": "紧跟 26 词的 S7 后故意放一句 9 词的极简短句！以 this awareness 回指全文认知，瞬间形成外刊级的长短句呼吸节奏。"
+            },
+            {
+              "role": "S9 · 双主体具体落地",
+              "roleType": "action",
+              "patternUsed": ", while 双主体一句打包（零分号）",
+              "en": "Universities should expand industry-academia collaboration, while students ought to step outside their comfort zones and reflect critically on failures.",
+              "zh": "高校应当拓展产教融合，而学生应当主动走出舒适区并对失败进行批判性反思。",
+              "mentorNote": "用 , while 优雅把「高校产教融合」与「学生主动破圈复盘」打包成一句，既立体扎实又完全不用分号。"
+            },
+            {
+              "role": "S10 · 倒装压轴收尾【高光③】",
+              "roleType": "close",
+              "patternUsed": "Only by ... can ... 部分倒装收尾",
+              "en": "Ultimately, only by uniting academic depth with practical adaptability can college graduates navigate future uncertainties with confidence.",
+              "zh": "归根结底，唯有将学术深度与实践适应力融为一体，大学毕业生才能从容应对未来的不确定性。",
+              "mentorNote": "【高光位 ③】零失误压轴神句！uniting academic depth with practical adaptability 精准回扣首段与主体段两大支柱，can 提前完成规范部分倒装，全篇 183 词干净收官！"
+            }
+          ]
+        }
+      ],
+      "cohesionXray": [
+        "零分号全贯通：全篇 0 分号，S2 用句号拆成“痛点+立论”两短句，S7 用 Admittedly, .... Yet ... 两句式强反转，S9 用 , while 打包双主体，彻底消除标点失误。",
+        "Shell Nouns 隐性胶水：real-world engagement → Such hands-on exposure → this awareness，全篇无一处机械的 Firstly / Secondly / In conclusion。",
+        "首尾双柱精准闭环：S2b 预告 intellectual and practical growth → S3–S6 分别落地终身学习与实践历练 → S10 用 academic depth + practical adaptability 完美收合！"
+      ],
+      "wordCount": 183,
+      "sentenceCount": 11
+    },
+    {
+      "rank": 10,
+      "id": "case_10_chinese_dream_selfworth",
+      "fileSlug": "10_2026.6_卷二_中国梦与青年自我价值_10句零分号全流程",
+      "exam": "2026年6月 · 第二套真题",
+      "shortTitle": "中国梦与青年自我价值",
+      "title": "2026.6 卷二 · 追逐中国梦与青年实现自我价值（宏大题落地示范）",
+      "freqBadge": "TOP 10 · 2026.6 新卷二 · 宏大题破空示范",
+      "typeTag": "给定首句 · 家国愿景与个体价值共生（零分号）",
+      "skeleton": "骨架 A + C 融合 · 现实赛道 + 精神升维 + 隐忧警示",
+      "corpusBridge": "联动《WritingStudio》TOP 05 社会治理与青年责任 + 48h 翻译热词 + TOP 03 职业发展：high-quality development / rural revitalization / narrow self-interest / translate idealism into tangible action",
+      "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"While striving for the Chinese Dream, young people enjoy more opportunities to realize their self-worth.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words. You should copy the sentence given in quotes at the beginning of your essay.",
+      "fourCuts": {
+        "scope": "死锁两大锚点：striving for the Chinese Dream（民族复兴/国家高质量发展进程）× enjoy more opportunities to realize their self-worth（青年实现自我价值的更多机遇）。",
+        "relation": "While A, B（国家愿景与个体价值的双向共生与相互成就）→ 既要写清时代如何赋能青年，也要写清青年融入大时代后精神价值的跃升。",
+        "hiddenTask": "① 现实层机理（破空关键！）：国家发展到底创造了哪些具体新赛道？② 精神层升维：融入公共事业如何治愈狭隘功利焦虑？③ 隐忧警示：机会不会自动兑现成功，空喊理想缺实干只会落空。",
+        "corpusMapping": "直接把《WritingStudio》48h 翻译热词（high-quality development / independent innovation / green transition / rural revitalization）搬进作文，再融合【TOP 05 青年责任】王牌句（shields young adults from the emptiness of purely utilitarian ambition / translate idealism into tangible action）！",
+        "fatalTrap": "❌ ① 写成空洞政治口号堆砌（“中国很强大、我们要爱国努力”），全程没讲清“具体多了哪些机遇”；② 完全丢掉 Chinese Dream，写成纯个人职场升职发财记。",
+        "goldenThesis": "✅ 民族复兴绝非遥远口号，它借由科技自主创新、绿色转型与乡村振兴等多元前沿赛道为青年铺设宽广舞台，并让个人奋斗超越狭隘功利焦虑。"
+      },
+      "threeMinOutline": [
+        "第一段（S1–S2，~42词）：S1 照抄首句 → S2 用 Far from being a distant slogan... 破除宏大口号刻板印象，点出国家复兴将个人抱负与社会进步同频共振。",
+        "第二段（S3–S7，~95词）：S3 Foremost 引出高质量发展催生的新兴行业扩张 → S4 From A to B and C 具体铺开“自主创新、绿色转型、乡村振兴”三大前沿赛道 → S5 Beyond material platforms 升维至精神价值（超越狭隘利己）→ S6 Shell Noun（This alignment）+ 现在分词化用 TOP 05 黄金句（抵御纯粹功利空虚）→ S7 单句式 While ..., ... unless ... 点破“坐享红利不练本领只会沦为空谈”的隐忧。",
+        "第三段（S8–S10，~49词）：S8 Shell Noun 短句承接 → S9 , while 双主体落地（社会维护公平开放通道 + 青年把追求对接社会真实需求）→ S10 Only by translating idealism into tangible action can ... 压轴收束。"
+      ],
+      "paragraphs": [
+        {
+          "label": "第一段 · 破除空洞误区 + 宏大主题定调（S1–S2）",
+          "sentences": [
+            {
+              "role": "S1 · 照抄给定首句",
+              "roleType": "prompt",
+              "patternUsed": "给定首句原样抄写",
+              "en": "While striving for the Chinese Dream, young people enjoy more opportunities to realize their self-worth.",
+              "zh": "在追逐中国梦的进程中，年轻人享有更多实现自我价值的机遇。",
+              "mentorNote": "一字不差照抄 15 词给定首句，注意 Chinese Dream 专有名词首字母大写。"
+            },
+            {
+              "role": "S2 · 破喻定调【高光①】",
+              "roleType": "thesis",
+              "patternUsed": "Far from being ..., ... + 分词与 in which 定语从句",
+              "en": "Far from being a distant slogan, national rejuvenation aligns personal ambition with societal progress, opening up unprecedented arenas in which youth can turn talent into lasting impact.",
+              "zh": "民族复兴绝非遥远的口号，它将个人抱负与社会进步紧密相连，为青年开辟了把才华转化为持久影响力的空前舞台。",
+              "mentorNote": "【高光位 ①】专治宏大题最怕的“假大空”！先用 Far from being a distant slogan 主动破除空洞感，再用 national rejuvenation（民族复兴）地道呼应 Chinese Dream，opening up ... in which ... 流畅预告后文。"
+            }
+          ]
+        },
+        {
+          "label": "第二段 · 现实赛道落地 + 精神价值升维 + 隐忧警示（S3–S7）",
+          "sentences": [
+            {
+              "role": "S3 · 维度一主题句（P1）",
+              "roleType": "point",
+              "patternUsed": "Foremost among ... is ... + 过去分词后置定语",
+              "en": "Foremost among these opportunities is the rapid expansion of emerging sectors driven by high-quality development.",
+              "zh": "在这些机遇中，最突出的是高质量发展所驱动的新兴行业蓬勃扩张。",
+              "mentorNote": "立刻把“机遇”具象为 emerging sectors driven by high-quality development（高质量发展驱动的新兴行业），把翻译背过的热词直接变成写作高分词！"
+            },
+            {
+              "role": "S4 · 具象赛道机理（E1）",
+              "roleType": "evidence",
+              "patternUsed": "From A to B and C 具象化铺开",
+              "en": "From independent technological innovation to green transition and rural revitalization, diverse frontiers now allow graduates with varied strengths to find their own stage.",
+              "zh": "从科技自主创新到绿色转型与乡村振兴，多元前沿领域如今让各有所长的毕业生都能找到属于自己的舞台。",
+              "mentorNote": "【宏大题破空杀招！】用一句 From A to B and C 精准甩出三大当代中国真实舞台（自主创新、绿色转型、乡村振兴），立刻解释清楚了“为什么不同特长的青年都有更多机会”，比空喊 100 句口号管用十倍！"
+            },
+            {
+              "role": "S5 · 维度二精神升维（P2）",
+              "roleType": "point",
+              "patternUsed": "Beyond ..., ... 由物质平台跨入精神价值",
+              "en": "Beyond material platforms, serving a larger public cause elevates self-worth far above narrow self-interest.",
+              "zh": "在物质平台之外，投身更宏大的公共事业能将自我价值提升至远超狭隘利己的境界。",
+              "mentorNote": "Beyond material platforms 一举概括前两句的现实赛道，丝滑把文章从“工作机会多”拔高到“人生格局与精神意义”层面！"
+            },
+            {
+              "role": "S6 · 摘要名词回指深化（E2）",
+              "roleType": "cohesion",
+              "patternUsed": "Shell Noun（This alignment）+ 现在分词结果状语",
+              "en": "This alignment shields young adults from the emptiness of purely utilitarian ambition, transforming everyday work into a meaningful source of fulfillment.",
+              "zh": "这种同频共振让年轻人免受纯粹功利野心的空虚侵蚀，将日常工作转化为充满意义的成就感源泉。",
+              "mentorNote": "【连贯+语料馆直接变现！】Shell Noun This alignment 回指“个人志向与公共事业同频”，直接化用《WritingStudio》TOP 05 的 14 分论证原句 shields ... from the emptiness of purely utilitarian ambition，思想质感爆棚！"
+            },
+            {
+              "role": "S7 · 隐忧与冷静警示【高光②】",
+              "roleType": "concede",
+              "patternUsed": "单句式零分号让步警告：While ..., ... unless ...",
+              "en": "While expanding national opportunities offer favorable tailwinds, grand ideals easily fade into empty talk unless young people back them with solid competence and perseverance.",
+              "zh": "尽管不断拓展的国家机遇提供了有利顺风，但若年轻人不以扎实本领与持久毅力作支撑，宏大理想也很容易沦为空谈。",
+              "mentorNote": "【高光位 ②】这里刻意示范单句式零分号让步 While ..., ... unless ...！精准提醒“时代顺风≠躺赢，缺乏实干本领一切理想终成空谈”，瞬间让歌颂型主题具备顶级成年人思辨！"
+            }
+          ]
+        },
+        {
+          "label": "第三段 · 社会与青年双主体落地 + 倒装收束（S8–S10）",
+          "sentences": [
+            {
+              "role": "S8 · 短句承接过渡",
+              "roleType": "action",
+              "patternUsed": "Shell Noun 超短过渡句",
+              "en": "Seizing this historic promise therefore calls for grounded, sustained action.",
+              "zh": "因此，把握这一历史契机需要脚踏实地的持久行动。",
+              "mentorNote": "10 词短句干脆利落，this historic promise 优雅回指前文的历史机遇，grounded（脚踏实地的）直承 S7 的务实警示。"
+            },
+            {
+              "role": "S9 · 双主体具体落地",
+              "roleType": "action",
+              "patternUsed": ", while 双主体一句打包（零分号）",
+              "en": "Society should maintain fair, open channels for young innovators, while young adults themselves must align their pursuits with real societal needs.",
+              "zh": "社会应为青年创新者维护公平开放的通道，而年轻人自身也必须将个人追求与真实社会需求相对接。",
+              "mentorNote": "社会（制度公平与开放通道）+ 青年（对接真实社会需求）双向奔赴，既大气又务实。"
+            },
+            {
+              "role": "S10 · 倒装压轴收尾【高光③】",
+              "roleType": "close",
+              "patternUsed": "Only by ... can ... 部分倒装收尾",
+              "en": "Ultimately, only by translating idealism into tangible action can young people fulfill both their personal aspirations and national hopes.",
+              "zh": "归根结底，唯有将理想化为切实行动，年轻人才能同时成就个人抱负与国家期许。",
+              "mentorNote": "【高光位 ③】调取 TOP 05 高分词伙 translating idealism into tangible action，最后以 both their personal aspirations and national hopes 完美收合「自我价值 + 中国梦」双主题！"
+            }
+          ]
+        }
+      ],
+      "cohesionXray": [
+        "宏大主题“三级落地链”：Chinese Dream → national rejuvenation → emerging sectors（自主创新 / 绿色转型 / 乡村振兴）→ tangible action，全程扎实不空洞。",
+        "翻译写作文库打通：把翻译 40 热词无缝融入作文 S3–S4，写译两手互相赋能！",
+        "零分号隐性连贯：these opportunities → Beyond material platforms → This alignment → this historic promise，丝滑无断点。"
+      ],
+      "wordCount": 189,
+      "sentenceCount": 10
+    },
+    {
+      "rank": 11,
+      "id": "case_11_teachers_influence",
+      "fileSlug": "11_2026.6_卷三_教师对学术与个人发展的影响_10句零分号全流程",
+      "exam": "2026年6月 · 第三套真题",
+      "shortTitle": "教师的深远影响",
+      "title": "2026.6 卷三 · 教师对学生学术追求与个人发展的深远影响（双轨平衡示范）",
+      "freqBadge": "TOP 11 · 2026.6 新卷三 · 双轨零分号示范",
+      "typeTag": "给定首句 · 学术与人格双轨深化（零分号）",
+      "skeleton": "骨架 A 变体 · AI 时代反差破题 + 双轨推进 + 教育边界思辨",
+      "corpusBridge": "联动《WritingStudio》TOP 03 大学教育 + TOP 01 独立学习 + TOP 02 AI 时代反差：mentorship / spark intellectual passion / rote memorization / critical thinking / take ownership of their own growth",
+      "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"It is believed that teachers can exert a profound influence on their students' academic pursuit and personal development.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words. You should copy the sentence given in quotes at the beginning of your essay.",
+      "fourCuts": {
+        "scope": "严防偏废的并列双轨：academic pursuit（学术追求与思维启发）AND personal development（个人品格、共情与自我成长），两条轨道必须在主体段均衡落地！",
+        "relation": "profound influence on A and B（双轨并重深化）→ 首段用 AI 时代反差拉升格局，第二段 S3–S4 专攻轨道一（学术），S5–S6 专攻轨道二（人格），S7 点破教育边界隐忧。",
+        "hiddenTask": "① 时代之问：AI 与网课都能随时给答案了，好老师为何依然不可替代？② 学术机理：好老师如何点燃学术而非灌输死知识？③ 人格机理：好老师如何言传身教？④ 教育隐忧：过度包办反而养出被动依赖！",
+        "corpusMapping": "主调【TOP 03 大学教育】（mentorship / spark intellectual passion / model integrity / guide young adults through moments of self-doubt）+ 辅调【TOP 01 独立学习】（rote memorization / critical thinking / take ownership of their own growth）+ 跨界借用【TOP 02 科技 AI】做首段时代反差！",
+        "fatalTrap": "❌ ① 只写老师帮自己提分考上好大学，彻底丢掉 personal development；② 写成“下雨老师借伞/生病背去医务室”的小学感人记叙文流水账；③ 写成干巴巴的无思辨赞美颂词。",
+        "goldenThesis": "✅ 即便在数字工具与 AI 秒出答案的时代，敬业良师依然不可替代——他们既借由启发批判性思维点燃学术热忱，又以言传身教塑造品格，并在赋能中引导学子独立成长。"
+      },
+      "threeMinOutline": [
+        "第一段（S1–S2，~45词）：S1 照抄首句 → S2 用 Even in an era when digital tools and AI deliver instant answers... 制造时代反差，用 both how students think and who they become 一句双轨预告全文！",
+        "第二段（S3–S7，~91词）：S3 On the academic front 切入轨道一（超越死记硬背、点燃求知热忱）→ S4 By doing ... + , which 拆解机理（质疑假设+严谨探究→独立探索能力）→ S5 Equally vital is ... 切换轨道二（品格与情感印记）→ S6 Shell Noun（Such mentorship）+ 三动词平行（models..., nurtures..., and guides...）→ S7 两句式 Admittedly, .... Yet ... 直击“过度指令包办会助长被动依赖”的深层隐忧，点出良师重在赋能而非支配。",
+        "第三段（S8–S10，~48词）：S8 Shell Noun 短句承接 → S9 , while 双主体落地（学校尊师减负 + 学生主动参与珍惜指引）→ S10 换用 It is through ... that ... 强调句压轴收尾！"
+      ],
+      "paragraphs": [
+        {
+          "label": "第一段 · 照抄首句 + AI 时代反差双轨定调（S1–S2）",
+          "sentences": [
+            {
+              "role": "S1 · 照抄给定首句",
+              "roleType": "prompt",
+              "patternUsed": "给定首句原样抄写",
+              "en": "It is believed that teachers can exert a profound influence on their students' academic pursuit and personal development.",
+              "zh": "人们相信，教师能够对学生的学术追求和个人发展产生深远影响。",
+              "mentorNote": "一字不差照抄 18 词给定首句。注：部分印刷卷曾把本套字数上限误印为 2026 words，考场标准仍是 150–200 词。"
+            },
+            {
+              "role": "S2 · AI 反差双轨立论【高光①】",
+              "roleType": "thesis",
+              "patternUsed": "Even in an era when ... + both A and B 双轨预告",
+              "en": "Even in an era when digital tools and AI deliver instant answers, dedicated educators remain irreplaceable mentors who shape both how students think and who they become.",
+              "zh": "即便在数字工具与人工智能能够秒出答案的时代，敬业的教育者依然是不可替代的导师，塑造着学生的思维方式与人格底色。",
+              "mentorNote": "【高光位 ①】全篇最抓眼球的破题！跨主题借用 AI 时代做强烈反衬（算法能给答案，却无法育人），再用 both how students think（学术追求）and who they become（个人发展）极致优雅地完成双轨预告！"
+            }
+          ]
+        },
+        {
+          "label": "第二段 · 学术与人格双轨深化 + 教育边界思辨（S3–S7）",
+          "sentences": [
+            {
+              "role": "S3 · 轨道一主题句（学术）",
+              "roleType": "point",
+              "patternUsed": "On the academic front, ... 双轨清晰切分",
+              "en": "On the academic front, inspiring teachers move beyond rote memorization to spark genuine intellectual passion.",
+              "zh": "在学术层面，富有启发性的教师超越死记硬背，点燃学生真正的求知热情。",
+              "mentorNote": "On the academic front 直接精准呼应题干 academic pursuit！用语料馆地道表达 move beyond rote memorization 与 spark genuine intellectual passion，彻底跳出“帮学生考高分”的低幼格局。"
+            },
+            {
+              "role": "S4 · 学术影响机理（E1）",
+              "roleType": "explain",
+              "patternUsed": "By doing ... + , which 非限制性定语从句",
+              "en": "By challenging superficial assumptions and demonstrating rigorous inquiry, they cultivate critical thinking, which equips learners to explore unfamiliar fields independently.",
+              "zh": "通过质疑肤浅预设并示范严谨探究，他们培养学生的批判性思维，从而使学习者能够独立探索陌生领域。",
+              "mentorNote": "精准拆解“好老师如何影响学术追求”的底层机理：质疑肤浅预设 + 示范严谨探究 → 培养批判性思维 → 赋予独立探索陌生领域的底气，逻辑丝滑推进！"
+            },
+            {
+              "role": "S5 · 轨道二主题句（人格）",
+              "roleType": "point",
+              "patternUsed": "Equally vital is ... 表语倒装切换轨道",
+              "en": "Equally vital is the lasting imprint educators leave on students' character and emotional growth.",
+              "zh": "同样重要的是教育者在学生品格与情感成长上留下的持久印记。",
+              "mentorNote": "Equally vital is ... 优雅切入第二条轨道 personal development！imprint（印记）一词极具英文书面语质感。"
+            },
+            {
+              "role": "S6 · 摘要回指 + 三连平行（E2）",
+              "roleType": "cohesion",
+              "patternUsed": "Shell Noun（Such mentorship）+ 三动词平行结构",
+              "en": "Such mentorship models integrity, nurtures empathy, and guides young adults through moments of self-doubt with quiet encouragement.",
+              "zh": "这种导师般的指引以身作则传递诚信，滋养同理心，并以沉静的鼓励陪伴年轻人走过自我怀疑的时刻。",
+              "mentorNote": "【连贯+修辞双重加分！】Shell Noun Such mentorship 承接上文，紧接三连动宾平行 models integrity, nurtures empathy, and guides ...，节奏感极强且全部来自 TOP 03 原库词伙！"
+            },
+            {
+              "role": "S7 · 教育边界隐忧【高光②】",
+              "roleType": "concede",
+              "patternUsed": "两句式零分号让步反驳：Admittedly, .... Yet ... + 分词",
+              "en": "Admittedly, overly prescriptive instruction can inadvertently foster passive dependence. Yet true educators empower rather than dictate, encouraging students to take ownership of their own growth.",
+              "zh": "诚然，过度指令化的教导可能会在无意中助长被动依赖。然而，真正的教育者是赋能而非支配，他们鼓励学生主动为自己的成长负责。",
+              "mentorNote": "【高光位 ②】大多数考生只会一边倒歌颂老师，而这句直接点破“过度包办灌输会扼杀学生独立性”的深层隐忧，并用 empower rather than dictate（赋能而非支配）与 take ownership of their own growth（自主担责）漂亮反转，思辨高度直冲 14–15 分！"
+            }
+          ]
+        },
+        {
+          "label": "第三段 · 师生与学校双主体 + 强调句收束（S8–S10）",
+          "sentences": [
+            {
+              "role": "S8 · 短句承接过渡",
+              "roleType": "action",
+              "patternUsed": "Shell Noun 超短过渡句",
+              "en": "Maximizing this positive impact calls for mutual commitment from both sides.",
+              "zh": "将这一积极影响最大化，需要双方的共同投入。",
+              "mentorNote": "11 词短句收束中段，用 mutual commitment from both sides 自然预告学校/教师与学生的双向奔赴。"
+            },
+            {
+              "role": "S9 · 双主体具体落地",
+              "roleType": "action",
+              "patternUsed": ", while 双主体一句打包（零分号）",
+              "en": "Schools should uphold teachers' status and reduce bureaucratic burdens, while students ought to engage actively and cherish mentorship with respect.",
+              "zh": "学校应当维护教师地位并减轻繁琐行政负担，而学生应当积极参与并以敬意珍视师长指引。",
+              "mentorNote": "非常切中中国高校与中小学现实的务实对策（reduce bureaucratic burdens 给教师减负回归育人本位 + 学生主动参与尊师重教），告别空洞套话！"
+            },
+            {
+              "role": "S10 · 强调句压轴收尾【高光③】",
+              "roleType": "close",
+              "patternUsed": "It is through ... that ... 强调句收尾（零倒装风险）",
+              "en": "Ultimately, it is through this enduring bond of wisdom and trust that education fulfills its noblest mission.",
+              "zh": "归根结底，正是借由这份持久的智慧与信任纽带，教育才得以完成其最崇高的使命。",
+              "mentorNote": "【高光位 ③】示范另一种零失误压轴句式 It is through ... that ...！wisdom（呼应学术追求）and trust（呼应品格与情感陪伴）双词收束，余韵悠长，全篇 184 词零分号完美落幕！"
+            }
+          ]
+        }
+      ],
+      "cohesionXray": [
+        "双轨对称艺术：首句 academic pursuit + personal development → S2 how students think + who they become → S3–S4 学术轨道 / S5–S6 人格轨道 → S10 wisdom + trust，全篇像精密钟表一样对称扣题！",
+        "零分号丝滑衔接：Even in an era when... → On the academic front → Equally vital is → Such mentorship → Admittedly, .... Yet ... → this positive impact → this enduring bond。",
+        "思辨防落俗：S2 借 AI 反衬，S7 借“过度指令导致依赖 vs 赋能自主成长”拉开与 90% 纯赞美文的分差。"
+      ],
+      "wordCount": 184,
+      "sentenceCount": 10
     }
   ]
 }

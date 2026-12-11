@@ -37,6 +37,7 @@ def load_and_validate():
         "04_cases_1_to_4.json",
         "05_cases_5_to_8.json",
         "06_sentence_blueprint.json",
+        "07_cases_9_to_11.json",
     ]
     loaded = {}
     for fn in req_files:
@@ -55,7 +56,11 @@ def load_and_validate():
     grading = loaded["01_grading_and_bands.json"]
     four_cuts = loaded["02_four_cuts_and_traps.json"]
     structure = loaded["03_structure_and_cohesion.json"]
-    cases = loaded["04_cases_1_to_4.json"] + loaded["05_cases_5_to_8.json"]
+    cases = (
+        loaded["04_cases_1_to_4.json"]
+        + loaded["05_cases_5_to_8.json"]
+        + loaded["07_cases_9_to_11.json"]
+    )
     blueprint = loaded["06_sentence_blueprint.json"]
 
     # Validate grading & 3-band cases
@@ -132,12 +137,12 @@ def load_and_validate():
         if sm["wordCount"] < 160 or sm["wordCount"] > 220:
             errors.append(f"blueprint sample {sm.get('id')}: wordCount={sm['wordCount']} out of range (160-220)")
 
-    # Validate 8 real exam surgical cases
-    if len(cases) != 8:
-        errors.append(f"Expected 8 surgical cases, got {len(cases)}")
+    # Validate 11 real exam surgical cases
+    if len(cases) != 11:
+        errors.append(f"Expected 11 surgical cases, got {len(cases)}")
     ranks = [c.get("rank") for c in cases]
-    if ranks != list(range(1, 9)):
-        errors.append(f"Cases ranks must be 1..8 in frequency order, got {ranks}")
+    if ranks != list(range(1, 12)):
+        errors.append(f"Cases ranks must be 1..11 in order, got {ranks}")
 
     for c in cases:
         paras = c.get("paragraphs", [])
@@ -153,6 +158,8 @@ def load_and_validate():
                 sent_count += 1
                 if not s.get("en") or not s.get("zh") or not s.get("mentorNote") or not s.get("role"):
                     errors.append(f"{c['id']} para {pi+1}: incomplete sentence fields")
+                if c.get("rank", 0) >= 9 and ";" in s.get("en", ""):
+                    errors.append(f"{c['id']} para {pi+1}: SEMICOLON FORBIDDEN in 2026.6 zero-semicolon case")
                 all_en.append(s["en"])
         wc = count_words(" ".join(all_en))
         c["wordCount"] = wc
@@ -199,7 +206,7 @@ def render_overview_md(payload: dict) -> str:
         "2. **[02_四刀审题法与10大跑题雷区排雷.md](02_四刀审题法与10大跑题雷区排雷.md)** — 掌握 2 分钟机械可执行的「四刀审题法」，扫清近 6 年 10 大真题高频偏题陷阱。",
         "3. **[03_谋篇布局与流水级逻辑连贯心法.md](03_谋篇布局与流水级逻辑连贯心法.md)** — 吃透 3 套反模板逻辑骨架、主体段 PEEL 四步多米诺引擎、4 招隐性连贯术（摘要名词回指 + 三处精准放亮点法则）。",
         f"4. **[03b_黄金10句逐句施工图与零分号句型大全.md](03b_黄金10句逐句施工图与零分号句型大全.md)** — 全程零分号！将 180–200 词精准拆解为 S1–S10 十个槽位，涵盖 {payload['stats']['blueprintPatterns']} 套零分号常用句型例句、{payload['stats']['patternMatrix']} 大句式位置速查矩阵及 {payload['stats']['liveSamples']} 篇 2026.6 完整样板组装示范。",
-        "5. **八大高频真题全流程手术台（按近 6 年考频与题型覆盖严格排序）**：",
+        "5. **十一大高频真题全流程手术台（涵盖近 6 年核心高频题型 + 2026.6 最新三套零分号 10 句全流程示范）**：",
         "",
         "| 考频顺位 | 真题场次 | 手术台篇章 | 题型与逻辑骨架 | 14 分范文字数 |",
         "| :---: | :---: | :--- | :--- | :---: |",
@@ -498,7 +505,8 @@ def render_case_md(c: dict) -> str:
         lines.append(f"### {p['label']}")
         lines.append("")
         for si, s in enumerate(p["sentences"], 1):
-            lines.append(f"{si}. **`[{s['role']}]`** *{s['en']}*")
+            pat_str = f" · 📐 `{s['patternUsed']}`" if s.get("patternUsed") else ""
+            lines.append(f"{si}. **`[{s['role']}]`**{pat_str} *{s['en']}*")
             lines.append(f"   - **译文**：{s['zh']}")
             lines.append(f"   - **导师旁白**：{s['mentorNote']}")
         lines.append("")
