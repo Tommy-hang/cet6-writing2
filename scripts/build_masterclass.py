@@ -36,6 +36,7 @@ def load_and_validate():
         "03_structure_and_cohesion.json",
         "04_cases_1_to_4.json",
         "05_cases_5_to_8.json",
+        "06_sentence_blueprint.json",
     ]
     loaded = {}
     for fn in req_files:
@@ -55,6 +56,7 @@ def load_and_validate():
     four_cuts = loaded["02_four_cuts_and_traps.json"]
     structure = loaded["03_structure_and_cohesion.json"]
     cases = loaded["04_cases_1_to_4.json"] + loaded["05_cases_5_to_8.json"]
+    blueprint = loaded["06_sentence_blueprint.json"]
 
     # Validate grading & 3-band cases
     if len(grading.get("fScanSteps", [])) < 3:
@@ -92,6 +94,44 @@ def load_and_validate():
     if len(structure.get("cohesionMastery", [])) < 4:
         errors.append("structure.cohesionMastery must have >= 4 techniques")
 
+    # Validate zero-semicolon 10-sentence blueprint
+    bp_slots = blueprint.get("slots", [])
+    bp_matrix = blueprint.get("patternMatrix", [])
+    bp_samples = blueprint.get("liveSamples", [])
+    if len(bp_slots) != 10:
+        errors.append(f"blueprint.slots must have exactly 10 slots (S1-S10), got {len(bp_slots)}")
+    if len(bp_matrix) < 12:
+        errors.append(f"blueprint.patternMatrix must have >= 12 patterns, got {len(bp_matrix)}")
+    if len(bp_samples) < 3:
+        errors.append(f"blueprint.liveSamples must have >= 3 samples, got {len(bp_samples)}")
+
+    def check_no_semicolon(label: str, text: str):
+        if ";" in (text or ""):
+            errors.append(f"SEMICOLON FORBIDDEN in blueprint {label}: {text}")
+
+    for r in blueprint.get("zeroSemicolonRules", []):
+        check_no_semicolon(f"rule({r.get('name')}).exampleEn", r.get("exampleEn", ""))
+    for sl in bp_slots:
+        if len(sl.get("patterns", [])) < 3:
+            errors.append(f"blueprint slot {sl.get('slot')} must have >= 3 patterns")
+        for c_txt in sl.get("connectors", []):
+            check_no_semicolon(f"{sl.get('slot')}.connector", c_txt)
+        for pt in sl.get("patterns", []):
+            check_no_semicolon(f"{sl.get('slot')}.{pt.get('name')}.formula", pt.get("formula", ""))
+            check_no_semicolon(f"{sl.get('slot')}.{pt.get('name')}.exampleEn", pt.get("exampleEn", ""))
+    for pm in bp_matrix:
+        check_no_semicolon(f"matrix.{pm.get('id')}.formula", pm.get("formula", ""))
+        check_no_semicolon(f"matrix.{pm.get('id')}.exampleEn", pm.get("exampleEn", ""))
+    for sm in bp_samples:
+        all_en = []
+        for p in sm.get("paragraphs", []):
+            for s in p.get("sentences", []):
+                check_no_semicolon(f"sample.{sm.get('id')}.{s.get('slot')}", s.get("en", ""))
+                all_en.append(s.get("en", ""))
+        sm["wordCount"] = count_words(" ".join(all_en))
+        if sm["wordCount"] < 160 or sm["wordCount"] > 220:
+            errors.append(f"blueprint sample {sm.get('id')}: wordCount={sm['wordCount']} out of range (160-220)")
+
     # Validate 8 real exam surgical cases
     if len(cases) != 8:
         errors.append(f"Expected 8 surgical cases, got {len(cases)}")
@@ -121,7 +161,7 @@ def load_and_validate():
             errors.append(f"{c['id']}: essay wordCount={wc} out of CET-6 sweet-spot range (165-245)")
 
     payload = {
-        "generatedAt": "2026-12-10",
+        "generatedAt": "2026-12-11",
         "stats": {
             "cases": len(cases),
             "threeBandEssays": sum(len(x["bands"]) for x in grading["threeBandCases"]),
@@ -129,10 +169,15 @@ def load_and_validate():
             "quizzes": len(four_cuts["diagnosticQuizzes"]),
             "skeletons": len(structure["skeletons"]),
             "annotatedSentences": sum(c["sentenceCount"] for c in cases),
+            "blueprintSlots": len(bp_slots),
+            "blueprintPatterns": sum(len(sl["patterns"]) for sl in bp_slots),
+            "patternMatrix": len(bp_matrix),
+            "liveSamples": len(bp_samples),
         },
         "grading": grading,
         "fourCuts": four_cuts,
         "structure": structure,
+        "blueprint": blueprint,
         "cases": cases,
     }
     return payload, errors
@@ -153,7 +198,8 @@ def render_overview_md(payload: dict) -> str:
         "1. **[01_阅卷老师30秒心理与同题三档解剖.md](01_阅卷老师30秒心理与同题三档解剖.md)** — 看透阅卷人 30 秒 F 型眼动路线与 6 大降档雷区，对比同一道真题的 **8 分 vs 11 分 vs 14 分** 逐句差距。",
         "2. **[02_四刀审题法与10大跑题雷区排雷.md](02_四刀审题法与10大跑题雷区排雷.md)** — 掌握 2 分钟机械可执行的「四刀审题法」，扫清近 6 年 10 大真题高频偏题陷阱。",
         "3. **[03_谋篇布局与流水级逻辑连贯心法.md](03_谋篇布局与流水级逻辑连贯心法.md)** — 吃透 3 套反模板逻辑骨架、主体段 PEEL 四步多米诺引擎、4 招隐性连贯术（摘要名词回指 + 三处精准放亮点法则）。",
-        "4. **八大高频真题全流程手术台（按近 6 年考频与题型覆盖严格排序）**：",
+        f"4. **[03b_黄金10句逐句施工图与零分号句型大全.md](03b_黄金10句逐句施工图与零分号句型大全.md)** — 全程零分号！将 180–200 词精准拆解为 S1–S10 十个槽位，涵盖 {payload['stats']['blueprintPatterns']} 套零分号常用句型例句、{payload['stats']['patternMatrix']} 大句式位置速查矩阵及 {payload['stats']['liveSamples']} 篇 2026.6 完整样板组装示范。",
+        "5. **八大高频真题全流程手术台（按近 6 年考频与题型覆盖严格排序）**：",
         "",
         "| 考频顺位 | 真题场次 | 手术台篇章 | 题型与逻辑骨架 | 14 分范文字数 |",
         "| :---: | :---: | :--- | :--- | :---: |",
@@ -339,6 +385,78 @@ def render_structure_md(st: dict) -> str:
     return "\n".join(lines)
 
 
+def render_blueprint_md(bp: dict) -> str:
+    wm = bp["wordMath"]
+    lines = [
+        f"# 03b · {bp['title']}",
+        "",
+        f"> {bp['subtitle']}",
+        "",
+        "---",
+        "",
+        "## 一、 为什么是 10 句话？字数与句数黄金配比",
+        "",
+        f"- **总字数目标**：{wm['targetWords']}",
+        f"- **单句均长**：{wm['avgPerSent']}",
+        f"- **段落句数配比**：{wm['allocation']}",
+        f"- **高光节奏原则**：{wm['coreRule']}",
+        "",
+        "### 零分号三大黄金替代法（彻底告别分号，零语法失误）",
+        "",
+    ]
+    for r in bp["zeroSemicolonRules"]:
+        lines += [
+            f"- **{r['name']}**：{r['desc']}",
+            f"  - 例句：*{r['exampleEn']}*",
+            f"  - 译文：{r['exampleZh']}",
+        ]
+    lines += ["", "---", "", "## 二、 S1–S10 逐句全息排兵布阵图（含 37 套零分号常用句型与例句）", ""]
+    for sl in bp["slots"]:
+        lines += [
+            f"### {sl['slot']}｜{sl['paraName']}（预算：{sl['budget']}｜{sl['badge']}）",
+            "",
+            f"- **核心任务**：{sl['job']}",
+            f"- **推荐逻辑粘合剂**：{' ／ '.join(f'`{c}`' for c in sl['connectors'])}",
+            f"- **⚠️ 考场避坑**：{sl['watchOut']}",
+            "",
+        ]
+        for pt in sl["patterns"]:
+            lines += [
+                f"#### {pt['name']}",
+                f"- **零分号公式**：`{pt['formula']}`",
+                f"- **适用题型**：{pt['fitFor']}",
+                f"- **示范例句**：*{pt['exampleEn']}*",
+                f"- **中文译文**：{pt['exampleZh']}",
+                "",
+            ]
+    lines += [
+        "---",
+        "",
+        "## 三、 12 大常用零分号高分句型「位置速查总表」",
+        "",
+        "| 句型名称 | 所属模块 | 最佳安排槽位 | 零分号公式 | 高频避坑 |",
+        "| :--- | :---: | :---: | :--- | :--- |",
+    ]
+    for pm in bp["patternMatrix"]:
+        lines.append(f"| **{pm['name']}** | {pm['category']} | **{pm['bestSlots']}** | `{pm['formula']}` | {pm['pitfall']} |")
+    lines += ["", "---", "", "## 四、 3 篇 2026.6 真题 · S1–S10 零分号完整组装样板", ""]
+    for sm in bp["liveSamples"]:
+        lines += [
+            f"### {sm['tag']}：{sm['title']}（{sm['wordCount']} 词）",
+            f"> **原题首句**：*{sm['prompt']}*",
+            f"- **语料库联动**：{sm['corpusLinks']}",
+            f"- **审题架构要点**：{sm['fourCutTip']}",
+            "",
+        ]
+        for p in sm["paragraphs"]:
+            lines.append(f"**{p['label']}**")
+            for s in p["sentences"]:
+                lines.append(f"- **`[{s['slot']} · {s['role']}]`**（*{s['patternUsed']}*）：*{s['en']}*")
+                lines.append(f"  - {s['zh']}")
+            lines.append("")
+    return "\n".join(lines)
+
+
 def render_case_md(c: dict) -> str:
     fc = c["fourCuts"]
     lines = [
@@ -412,7 +530,9 @@ def build(check_only: bool = False) -> bool:
     print(
         f"VALIDATION PASSED! {st['cases']} real-exam cases ({st['annotatedSentences']} annotated sentences) | "
         f"{st['threeBandEssays']} three-band essays | {st['trapAtlas']} prompt traps | "
-        f"{st['quizzes']} diagnostic quizzes | {st['skeletons']} skeletons"
+        f"{st['quizzes']} diagnostic quizzes | {st['skeletons']} skeletons | "
+        f"{st['blueprintSlots']} blueprint slots ({st['blueprintPatterns']} zero-semicolon patterns, "
+        f"{st['patternMatrix']} matrix formulas, {st['liveSamples']} live samples)"
     )
     for c in payload["cases"]:
         print(f"  TOP {c['rank']:02d} | {c['exam']} | {c['shortTitle']} | {c['wordCount']} words | {c['sentenceCount']} sents")
@@ -429,6 +549,7 @@ def build(check_only: bool = False) -> bool:
     (DOCS_DIR / "01_阅卷老师30秒心理与同题三档解剖.md").write_text(render_grading_md(payload["grading"]), encoding="utf-8")
     (DOCS_DIR / "02_四刀审题法与10大跑题雷区排雷.md").write_text(render_four_cuts_md(payload["fourCuts"]), encoding="utf-8")
     (DOCS_DIR / "03_谋篇布局与流水级逻辑连贯心法.md").write_text(render_structure_md(payload["structure"]), encoding="utf-8")
+    (DOCS_DIR / "03b_黄金10句逐句施工图与零分号句型大全.md").write_text(render_blueprint_md(payload["blueprint"]), encoding="utf-8")
 
     # Clean stale files in CASES_DIR if any
     for old in CASES_DIR.glob("*.md"):

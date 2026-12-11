@@ -136,7 +136,7 @@
           { "tag": "P · 主题句", "text": "The urgency of responsible digital conduct stems largely from the unprecedented amplification power of social platforms." },
           { "tag": "E · 机理解释", "text": "Because engagement-driven algorithms reward outrage and sensationalism, a single unverified rumor or impulsive remark can reach millions before facts ever catch up." },
           { "tag": "E · 反面印证", "text": "Once unleashed, such viral misinformation erodes public trust and inflicts lasting psychological harm on targeted individuals." },
-          { "tag": "L · 顺滑过渡", "text": "Pause-and-verify habits therefore cease to be minor personal virtues; they become essential civic safeguards." }
+          { "tag": "L · 顺滑过渡", "text": "Pause-and-verify habits therefore cease to be minor personal virtues, and they become essential civic safeguards." }
         ]
       }
     ]
@@ -174,7 +174,7 @@
       "matrix": [
         { "fn": "引出第一层核心原因/价值", "avoid": "Firstly, ... / First of all, ...", "use": "Foremost among these factors is ... / The primary driver lies in ..." },
         { "fn": "自然递进到第二层（由个人→长远/社会）", "avoid": "Secondly, ... / Besides, ...", "use": "Equally noteworthy is ... / Beyond individual gains, ... / Just as crucially, ..." },
-        { "fn": "优雅让步后转折（14 分王牌！）", "avoid": "However, every coin has two sides.", "use": "Admittedly, ...; yet ... / While this concern is well-founded, ... / Yet this erosion is by no means inevitable." },
+        { "fn": "优雅让步后转折（14 分王牌！）", "avoid": "However, every coin has two sides.", "use": "Admittedly, .... Yet ... / While this concern is well-founded, ... / Yet this erosion is by no means inevitable." },
         { "fn": "引入具体当代场景印证", "avoid": "For example, ...", "use": "A telling illustration can be seen in ... / Take, for instance, ... / Consider how ..." },
         { "fn": "收尾由论证自然滑向对策", "avoid": "In conclusion, we should...", "use": "Addressing this challenge therefore calls for ... / Safeguarding ... demands ..." }
       ]

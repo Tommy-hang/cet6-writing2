@@ -1,0 +1,898 @@
+{
+  "title": "黄金 10 句逐句排兵布阵施工图（全程零分号 · 句型大全）",
+  "subtitle": "把 180–200 词拆解为 S1–S10 十个精准槽位。每一句写多少词、承担什么逻辑任务、用什么零分号粘合剂、安排哪套高分句型与示范例句，全部一目了然。",
+  "wordMath": {
+    "targetWords": "180–200 词（官方 150–200 词安全黄金区）",
+    "avgPerSent": "英文学术句均长约 18–20 词",
+    "allocation": "第一段 2–3 句（~45 词） + 第二段 5 句（~95 词） + 第三段 3 句（~48 词） = 全篇 10–11 句",
+    "coreRule": "绝不句句炫技！守住 S2（破题定调）、S7（隐忧与辩证）、S10（压轴倒装/强调）三个高光位，其余 7 句追求主干清晰、动词精准、摘要名词连贯、零语法硬伤。"
+  },
+  "zeroSemicolonRules": [
+    {
+      "name": "替代法 1 · 干脆用句号断开（最稳妥，零风险！）",
+      "desc": "不要勉强用分号把两个完整句挤在一起，直接用句号断开，下一句开头用 Yet / However, / Therefore, / Instead, 强力衔接，阅卷老师扫一眼反而更醒目！",
+      "exampleEn": "Admittedly, fierce competition brings pressure. Yet chasing superficial certificates only proves counterproductive.",
+      "exampleZh": "诚然，激烈竞争会带来压力。然而，追逐表面证书只会适得其反。"
+    },
+    {
+      "name": "替代法 2 · 改用从属连词合并（最紧凑！）",
+      "desc": "用 While / Although / Because / Whereas 把两层意思放进同一个主从复合句里，逻辑关系比单纯并列更紧密。",
+      "exampleEn": "While early internships sharpen workplace familiarity, neglecting solid scholarship undermines long-term growth.",
+      "exampleZh": "虽然早期实习能增强职场熟悉度，但忽视扎实学术功底会削弱长远成长。"
+    },
+    {
+      "name": "替代法 3 · 逗号 + 并列连词 / which 定语从句（最流畅！）",
+      "desc": "想用逗号连接两个动作或主体时，逗号后面必须紧跟 while / yet / and / so 或非限制性定语从句 which，绝对不能只打逗号不加连词（防止逗号拼接 Comma Splice）！",
+      "exampleEn": "Universities should expand practical courses, while students ought to step outside their comfort zones.",
+      "exampleZh": "高校应拓展实践课程，而学生应当主动走出舒适区。"
+    }
+  ],
+  "slots": [
+    {
+      "slot": "S1",
+      "paraGroup": "P1",
+      "paraName": "第一段 · 破题定调",
+      "budget": "15–18 词",
+      "isHighlight": false,
+      "badge": "🧱 稳健起手",
+      "job": "一字不差照抄给定首句（若题目未给首句，则用 1 句干净的现象或名言切入）。",
+      "connectors": [
+        "【给定首句】原封不动完整抄写，绝不改词、绝不漏标点",
+        "【无首句】In recent years, few issues have drawn as much attention as ...",
+        "【名言题】The widely cited saying \"...\" captures a timeless truth about ..."
+      ],
+      "watchOut": "题干明确写着 You should copy the sentence given in quotes at the beginning of your essay 时，漏抄或改动首句会在前 5 秒直接丢掉印象分！",
+      "patterns": [
+        {
+          "name": "情况 A · 给定首句原样抄写（近年 ~75% 真题）",
+          "formula": "原样照抄题干引号中的完整句子。",
+          "fitFor": "2023–2026 绝大多数给定首句题（竞争挑战、AI 创造力、社交媒体、教师影响等）。",
+          "exampleEn": "Living in an increasingly competitive world, college students should better prepare themselves to confront various challenges.",
+          "exampleZh": "生活在竞争日益激烈的世界里，大学生应当为应对各种挑战做好更充分的准备。"
+        },
+        {
+          "name": "情况 B · 无首句现象/趋势直接切入",
+          "formula": "In recent years, few trends have sparked as much public reflection as [核心主题].",
+          "fitFor": "未给首句的社会现象、教育改革、生活方式讨论题。",
+          "exampleEn": "In recent years, few trends have sparked as much public reflection as the growing integration of artificial intelligence into higher education.",
+          "exampleZh": "近年来，很少有趋势像人工智能日益融入高等教育一样引发如此广泛的公众反思。"
+        },
+        {
+          "name": "情况 C · 名言哲理题直入破喻",
+          "formula": "The widely cited maxim \"[名言]\" captures a timeless truth about [破喻后的实质领域].",
+          "fitFor": "名言警句题（如微笑是最短距离、过程与结果、诚实守信）。",
+          "exampleEn": "The widely cited maxim \"A smile is the shortest distance between two people\" captures a timeless truth about human trust and empathy.",
+          "exampleZh": "广为流传的格言“微笑是人与人之间最短的距离”道出了关于人类信任与共情的永恒真理。"
+        }
+      ]
+    },
+    {
+      "slot": "S2",
+      "paraGroup": "P1",
+      "paraName": "第一段 · 破题定调",
+      "budget": "22–30 词（可拆为两句短句）",
+      "isHighlight": true,
+      "badge": "⭐ 高光位 ① · 首段定调",
+      "job": "解释为什么该话题在“当下时代背景”尤其迫切，并顺势亮出精准咬题的中心立场（Thesis）。",
+      "connectors": [
+        "Amid [时代背景], ... (两句式断句接 therefore)",
+        "While [表面现象/担忧], ... remains indispensable",
+        "Far from being [刻板印象], [主题] ...",
+        "Even in an era when [科技/时代特征], ..."
+      ],
+      "watchOut": "如果 26 词的单句写起来容易手抖，直接用句号拆成 S2a（背景痛点 14 词）+ S2b（核心立场 14 词），全段变成 3 句，同样稳拿 14 分且零语法风险！严禁写 With the rapid development of society 废话。",
+      "patterns": [
+        {
+          "name": "句型 1 · 背景 + 两句式 not A, but B 定调（最零失误！）",
+          "formula": "Amid [时代背景], [旧做法不再奏效]. [核心主题] therefore demands not [误区], but [正确路径].",
+          "fitFor": "就业准备、个人成长、自律、竞争挑战等单边价值深化题。",
+          "exampleEn": "Amid rapid technological disruption and credential inflation, a university diploma alone no longer guarantees stability. Genuine readiness therefore demands not anxious conformity, but proactive intellectual and practical growth.",
+          "exampleZh": "在技术剧烈变革与学历贬值的背景下，仅凭一纸大学文凭已不再保证稳定。因此，真正的准备需要的不是焦虑盲从，而是主动的智识与实践成长。"
+        },
+        {
+          "name": "句型 2 · While 倾斜式辩证立场（隐忧与争议题王牌）",
+          "formula": "While [表面便利或担忧] is undeniable, [核心立场] remains vital to [长远目标].",
+          "fitFor": "AI 隐忧、社交媒体规范、科技利弊、二元平衡题。",
+          "exampleEn": "While unchecked dependence on generative AI can indeed dull original thinking, thoughtful collaboration with technology can actually expand human creative boundaries.",
+          "exampleZh": "尽管对生成式人工智能的放任依赖确实会钝化原创思维，但与技术的理性协同实际上能够拓展人类的创造边界。"
+        },
+        {
+          "name": "句型 3 · Far from being ..., ... 破除误区 + 分词展开",
+          "formula": "Far from being [常见误解], [主题] [积极作用], opening up / equipping [具体结果].",
+          "fitFor": "自律（破除苦行误解）、中国梦（破除空洞口号误解）、老人贡献（破除社会负担偏见）。",
+          "exampleEn": "Far from being a distant slogan, national rejuvenation aligns personal ambition with societal progress, opening up unprecedented arenas in which youth can turn talent into lasting impact.",
+          "exampleZh": "民族复兴绝非遥远的口号，它将个人抱负与社会进步紧密相连，为青年开辟了把才华转化为持久影响力的空前舞台。"
+        },
+        {
+          "name": "句型 4 · Even in an era when ... 时代反差定调",
+          "formula": "Even in an era when [现代科技或潮流], [核心主体] remain(s) irreplaceable in [双轨/核心价值].",
+          "fitFor": "教师影响、阅读价值、面对面沟通、传统文化、热爱自然等适合“古今/科技反差”的题。",
+          "exampleEn": "Even in an era when digital tools and AI deliver instant answers, dedicated educators remain irreplaceable mentors who shape both how students think and who they become.",
+          "exampleZh": "即便在数字工具与人工智能能够秒出答案的时代，敬业的教育者依然是不可替代的导师，塑造着学生的思维方式与人格底色。"
+        }
+      ]
+    },
+    {
+      "slot": "S3",
+      "paraGroup": "P2",
+      "paraName": "第二段 · 核心论证（5 句引擎）",
+      "budget": "14–17 词",
+      "isHighlight": false,
+      "badge": "🧱 维度一主题句（Point 1）",
+      "job": "亮出第一层最核心的原因、价值或第一条并列轨道，让阅卷官 2 秒扫到实质内容。",
+      "connectors": [
+        "Foremost among [主题复数] is [动名词/名词短语].",
+        "The primary reason / driver lies in [核心根源].",
+        "On the [维度一] front, [主体] [核心作用].",
+        "At the root of this growing concern is [深层机理]."
+      ],
+      "watchOut": "坚决戒掉 Firstly, ... is very important. 这类空壳句！S3 必须直接说出“到底哪一方面重要/核心原因具体是什么”。",
+      "patterns": [
+        {
+          "name": "句型 1 · Foremost among ... is ... 表语倒装（最高频！）",
+          "formula": "Foremost among [these preparations / factors / benefits] is [动名词短语或名词短语].",
+          "fitFor": "几乎所有现象原因题、重要性题、对策准备题。",
+          "exampleEn": "Foremost among effective preparations is pairing solid professional grounding with a lifelong learning mindset.",
+          "exampleZh": "在各项有效准备中，最首要的是将扎实的专业功底与终身学习思维相结合。"
+        },
+        {
+          "name": "句型 2 · The primary driver / urgency stems from ... 动因溯源",
+          "formula": "The urgency of [主题] stems largely from [深层背景或特征].",
+          "fitFor": "社交媒体规范、自律、城市热爱自然、独立学习等需要解释“为何迫切”的题。",
+          "exampleEn": "The urgency of responsible digital conduct stems largely from the unprecedented amplification power of social platforms.",
+          "exampleZh": "负责任数字行为的紧迫性，很大程度上源于社交平台前所未有的信息放大效应。"
+        },
+        {
+          "name": "句型 3 · On the ... front, ... 双轨清晰切分",
+          "formula": "On the [academic / individual / practical] front, [主体] [强动词] [核心对象].",
+          "fitFor": "题干明确有两个并列维度时（如学术追求+个人发展、理论+实践、个人+社会）。",
+          "exampleEn": "On the academic front, inspiring teachers move beyond rote memorization to spark genuine intellectual passion.",
+          "exampleZh": "在学术层面，富有启发性的教师超越死记硬背，点燃学生真正的求知热情。"
+        },
+        {
+          "name": "句型 4 · At the root of ... is ... 直指隐忧根源",
+          "formula": "At the root of this concern is the temptation to [隐忧行为].",
+          "fitFor": "AI 隐忧、手机依赖、过度保护等需要先剖析问题根源的骨架 B 题目。",
+          "exampleEn": "At the root of this concern is the growing habit of outsourcing initial brainstorming to generative algorithms.",
+          "exampleZh": "这一担忧的根源在于人们越来越习惯将初步构思外包给生成式算法。"
+        }
+      ]
+    },
+    {
+      "slot": "S4",
+      "paraGroup": "P2",
+      "paraName": "第二段 · 核心论证（5 句引擎）",
+      "budget": "19–24 词",
+      "isHighlight": false,
+      "badge": "⚙️ 深层机理（Explain 1 · 拉分关键）",
+      "job": "专门解释“为什么 A 会一步步导致 B”（把跳过的因果链补全），彻底告别车轱辘话！",
+      "connectors": [
+        "Because [深层趋势], ... , which makes ...",
+        "By [具体行为], [主体] ..., which equips ...",
+        "Driven by / Confronted with [条件], ..., thereby ...",
+        "From [领域1] to [领域2], [具体舞台] now allow ..."
+      ],
+      "watchOut": "写完 S3 主题句后，千万别换个词把 S3 再说一遍！立刻问自己一句“背后的机制是什么？”，然后用因果从句、分词或具象领域把它讲透。",
+      "patterns": [
+        {
+          "name": "句型 1 · Because 因果从句 + , which 非限制性定语从句",
+          "formula": "Because [原因变化], [动名词或主语] [动词结果], which makes [核心能力] indispensable.",
+          "fitFor": "解释知识过时、算法推送、就业竞争、城市高压等任何因果机制。",
+          "exampleEn": "Because accelerating knowledge obsolescence constantly reshapes industries, relying solely on rote memorization leaves graduates vulnerable, which makes continuous self-renewal indispensable.",
+          "exampleZh": "由于加速的知识更新不断重塑行业，仅靠死记硬背会让毕业生陷入脆弱境地，这使得持续自我更新变得不可或缺。"
+        },
+        {
+          "name": "句型 2 · By doing ... 方式状语 + , which 顺滑延伸",
+          "formula": "By [具体做法1] and [具体做法2], [主体] cultivate [核心能力], which equips [对象] to [结果].",
+          "fitFor": "解释良师引导、自律习惯、社会实践、理性讨论如何发挥作用。",
+          "exampleEn": "By challenging superficial assumptions and demonstrating rigorous inquiry, they cultivate critical thinking, which equips learners to explore unfamiliar fields independently.",
+          "exampleZh": "通过质疑肤浅预设并示范严谨探究，他们培养学生的批判性思维，从而使学习者能够独立探索陌生领域。"
+        },
+        {
+          "name": "句型 3 · 过去分词开篇 + thereby 现在分词结果",
+          "formula": "Driven by / Surrounded by [外部诱因], [主体] often [现象动作], thereby [产生后果].",
+          "fitFor": "分析平台算法、快节奏压力、信息茧房等外部环境如何影响人。",
+          "exampleEn": "Driven by engagement metrics, social algorithms frequently amplify extreme emotions, thereby eroding constructive public dialogue.",
+          "exampleZh": "受流量互动指标驱动，社交算法常常放大极端情绪，从而侵蚀建设性的公共对话。"
+        },
+        {
+          "name": "句型 4 · From A to B and C 具象化铺开（专治宏大抽象题！）",
+          "formula": "From [具体领域1] to [具体领域2] and [具体领域3], [多元载体] now enable [主体] to [实现价值].",
+          "fitFor": "中国梦、社会进步、校园探索、乡村振兴、文化传承等容易写空的宏大题。",
+          "exampleEn": "From independent technological innovation to green transition and rural revitalization, diverse frontiers now allow graduates with varied strengths to find their own stage.",
+          "exampleZh": "从科技自主创新到绿色转型与乡村振兴，多元前沿领域如今让各有所长的毕业生都能找到属于自己的舞台。"
+        }
+      ]
+    },
+    {
+      "slot": "S5",
+      "paraGroup": "P2",
+      "paraName": "第二段 · 核心论证（5 句引擎）",
+      "budget": "14–18 词",
+      "isHighlight": false,
+      "badge": "🧱 维度二递进（Point 2 + 微场景）",
+      "job": "平滑切换到第二层更高或互补的维度（个人→长远/精神/社会，或理论→实践/品格），顺手塞入 1 个 4–6 词微场景。",
+      "connectors": [
+        "Equally vital / crucial is [第二维度], such as ...",
+        "Beyond [第一维度], [主题] also elevates / strengthens ...",
+        "Conversely, without [维度二], [维度一] risks ...",
+        "No less important is [维度二]—whether A or B."
+      ],
+      "watchOut": "坚决戒掉 Secondly, / Besides,！同时切记微场景只用 4–6 词（如 such as internships and interdisciplinary projects），绝不写 50 词流水账个人故事。",
+      "patterns": [
+        {
+          "name": "句型 1 · Equally vital is ... + such as 微场景（最百搭！）",
+          "formula": "Equally vital is [动名词/名词短语], such as [微例1] and [微例2].",
+          "fitFor": "递进到实践历练、软技能、社区公益、情绪韧性等第二支柱。",
+          "exampleEn": "Equally vital is bridging theory and practice through real-world engagement, such as internships and interdisciplinary projects.",
+          "exampleZh": "同样关键的是通过实习和跨学科项目等现实参与，弥合理论与实践之间的鸿沟。"
+        },
+        {
+          "name": "句型 2 · Beyond ..., ... also ... 由表及里升维",
+          "formula": "Beyond [物质/短期/个人层], [主题] also elevates / enriches [精神/长远/社会层].",
+          "fitFor": "中国梦自我价值、青年责任、热爱自然（由心理疗愈升维到生态担当）、自律成长。",
+          "exampleEn": "Beyond material platforms, serving a larger public cause elevates self-worth far above narrow self-interest.",
+          "exampleZh": "在物质平台之外，投身更宏大的公共事业能将自我价值提升至远超狭隘利己的境界。"
+        },
+        {
+          "name": "句型 3 · Conversely, without B, ... 二元互补桥接",
+          "formula": "Conversely, without [维度二], [维度一] risks remaining [片面局限].",
+          "fitFor": "骨架 C 二元并重题（社会实践 vs 学术学习、目标 vs 坚持、过程 vs 结果）。",
+          "exampleEn": "Conversely, without hands-on social practice, classroom theories risk remaining detached from real-world complexities.",
+          "exampleZh": "相反，若缺乏亲身社会实践，课堂理论就可能与错综复杂的现实脱节。"
+        },
+        {
+          "name": "句型 4 · 破折号微场景嵌入（外刊感拉满）",
+          "formula": "No less important is [第二维度]—whether [微场景A] or [微场景B]—in shaping [核心收获].",
+          "fitFor": "想要在不增加复杂从句的情况下自然融入校园或生活细节。",
+          "exampleEn": "No less important is everyday civic participation—whether tutoring rural children or assisting elderly neighbors—in nurturing genuine empathy.",
+          "exampleZh": "同样重要的是日常公共参与——无论是辅导乡村儿童还是帮助老年邻居——它能够滋养真诚的同理心。"
+        }
+      ]
+    },
+    {
+      "slot": "S6",
+      "paraGroup": "P2",
+      "paraName": "第二段 · 核心论证（5 句引擎）",
+      "budget": "17–22 词",
+      "isHighlight": false,
+      "badge": "🔗 摘要名词回指 + 深化（Explain 2）",
+      "job": "用「Such / This + 精准抽象名词」一把接住 S5 的核心概念，再深化它带来的深层改变，织出流水级隐性连贯！",
+      "connectors": [
+        "Such hands-on exposure not only ..., but also ...",
+        "This alignment / shift [强动词] ..., transforming ...",
+        "Such mentorship / discipline [动词1], [动词2], and [动词3].",
+        "Not only does this [摘要名词] ..., but it also ..."
+      ],
+      "watchOut": "绝不要写孤零零的 This is very good for us.！一定要把 This 升级成 Such hands-on exposure / This alignment / Such mentorship / Such inner steadiness 这类学术摘要名词。",
+      "patterns": [
+        {
+          "name": "句型 1 · Shell Noun + not only ..., but also ...（零失误双成果）",
+          "formula": "Such [摘要名词] not only [强动词1] [成果1], but also [强动词2] [成果2].",
+          "fitFor": "承接实践、学习、沟通、亲近自然等行为后，顺滑带出“一举两得”的价值。",
+          "exampleEn": "Such hands-on exposure not only sharpens transferable soft skills, but also nurtures resilience in the face of setbacks.",
+          "exampleZh": "这种实践历练不仅能打磨可迁移软技能，还能培育面对挫折时的心理韧性。"
+        },
+        {
+          "name": "句型 2 · Shell Noun + 现在分词结果状语（外刊紧凑句）",
+          "formula": "This [摘要名词] [强动词] [主体] from [负面状态], transforming [对象] into [高阶收获].",
+          "fitFor": "体现深层心理或价值转化（如摆脱空虚焦虑、化解分歧摩擦、建立自我信任）。",
+          "exampleEn": "This alignment shields young adults from the emptiness of purely utilitarian ambition, transforming everyday work into a meaningful source of fulfillment.",
+          "exampleZh": "这种同频共振让年轻人免受纯粹功利野心的空虚侵蚀，将日常工作转化为充满意义的成就感源泉。"
+        },
+        {
+          "name": "句型 3 · Shell Noun + 三动词平行结构（节奏铿锵！）",
+          "formula": "Such [摘要名词] [动词1] [宾语1], [动词2] [宾语2], and [动词3] [宾语3].",
+          "fitFor": "赞颂良师言传身教、良好家风、团队协作、阅读浸润等多重润物细无声的影响。",
+          "exampleEn": "Such mentorship models integrity, nurtures empathy, and guides young adults through moments of self-doubt with quiet encouragement.",
+          "exampleZh": "这种导师般的指引以身作则传递诚信，滋养同理心，并以沉静的鼓励陪伴年轻人走过自我怀疑的时刻。"
+        },
+        {
+          "name": "句型 4 · Not only + 助动词部分倒装（中段提亮备选）",
+          "formula": "Not only does this [摘要名词] deepen [层面1], but it also lays the groundwork for [层面2].",
+          "fitFor": "若尾段打算用普通句或强调句，可以把倒装提前放在 S6 惊艳阅卷官（注意主谓一致 does/do）。",
+          "exampleEn": "Not only does this self-regulation deepen academic mastery, but it also lays the groundwork for lasting emotional stability.",
+          "exampleZh": "这种自我调节不仅能深化专业掌握，还能为持久的情绪稳定筑牢根基。"
+        }
+      ]
+    },
+    {
+      "slot": "S7",
+      "paraGroup": "P2",
+      "paraName": "第二段 · 核心论证（5 句引擎）",
+      "budget": "22–27 词（强烈推荐两句式零分号！）",
+      "isHighlight": true,
+      "badge": "⭐ 高光位 ② · 隐忧与成年人思辨",
+      "job": "直面话题背后的潜在隐忧、反面诱惑或常见误区，先优雅让步再精准反转，瞬间把文章从 11 分拉入 14 分思辨池！",
+      "connectors": [
+        "【两句式首选】Admittedly, [隐忧/诱惑]. Yet [本质代价/理性反转].",
+        "【单句式】While [合理担忧/顺风] is undeniable, [深层警示/盲区].",
+        "【倒装式】Compelling as [短期捷径] may appear, it falls short when ...",
+        "【边界式】Granted, [益处]. Still, such efforts must remain [理性边界]."
+      ],
+      "watchOut": "彻底戒掉分号写法，绝不用分号把两句话硬挤在一起！直接用句号断开成 Admittedly, .... Yet ...，或者用单句 While ..., ...，既完全杜绝标点错误，反转视觉冲击力还更强！",
+      "patterns": [
+        {
+          "name": "句型 1 · 两句式 Admittedly, .... Yet ...（14 分零分号头号王牌！）",
+          "formula": "Admittedly, [现实诱惑或表面合理性]. Yet [盲目追逐或过度依赖的深层代价].",
+          "fitFor": "所有单边价值题、教育职场题、自律题、教师影响题——通杀 80% 真题！",
+          "exampleEn": "Admittedly, fierce competition often tempts undergraduates into anxious resume padding. Yet chasing superficial certificates at the expense of real competence proves counterproductive in the long run.",
+          "exampleZh": "诚然，激烈竞争常常诱使大学生陷入焦虑的刷简历内耗。然而，以牺牲真正能力为代价追逐表面证书，长远来看只会适得其反。"
+        },
+        {
+          "name": "句型 2 · 单句式 While ..., ... 让步警告（紧凑丝滑！）",
+          "formula": "While [顺风/反方观点] offers [表面好处], [核心主体] easily [陷入隐忧] unless [必要前提].",
+          "fitFor": "中国梦机遇、AI 便利、社会实践、友好讨论等需要点出“边界条件”的题。",
+          "exampleEn": "While expanding national opportunities offer favorable tailwinds, grand ideals easily fade into empty talk unless young people back them with solid competence and perseverance.",
+          "exampleZh": "尽管不断拓展的国家机遇提供了有利顺风，但若年轻人不以扎实本领与持久毅力作支撑，宏大理想也很容易沦为空谈。"
+        },
+        {
+          "name": "句型 3 · 形容词提前 as 倒装让步（高级外刊修辞！）",
+          "formula": "Compelling / Appealing as [短期捷径] may appear on the surface, it falls short when it comes to [长远考验].",
+          "fitFor": "批判刷短视频即时满足、盲目套用 AI 写稿、考前突击捷径心态。",
+          "exampleEn": "Compelling as instant AI-generated drafts may appear on the surface, they fall short when it comes to cultivating original insight.",
+          "exampleZh": "尽管人工智能即时生成的草稿表面上颇具诱惑力，但在培养原创洞见方面却力不从心。"
+        },
+        {
+          "name": "句型 4 · 辩证反转句（骨架 B 科技隐忧题专用反转！）",
+          "formula": "Yet this erosion / risk is by no means inevitable. When [理性边界/人主导工具], [对象] can actually [正向赋能].",
+          "fitFor": "先用 S3–S6 剖析 AI 侵蚀创造力或网络乱象，再用 S7 漂亮反转为“理性驾驭可化弊为利”。",
+          "exampleEn": "Yet this erosion is by no means inevitable. When human curiosity stays in the driver's seat, intelligent tools can handle routine tasks and liberate time for deeper originality.",
+          "exampleZh": "然而，这种侵蚀绝非不可避免。只要人类好奇心牢牢掌握主导权，智能工具就能分担重复事务，为更深层次的原创释放时间。"
+        }
+      ]
+    },
+    {
+      "slot": "S8",
+      "paraGroup": "P3",
+      "paraName": "第三段 · 落地收束（3 句闭环）",
+      "budget": "9–13 词",
+      "isHighlight": false,
+      "badge": "🧱 短句承接（呼吸节奏点）",
+      "job": "用 10 词左右的干脆短句，以摘要名词收束第二段，丝滑过渡到第三段的落地举措。",
+      "connectors": [
+        "Turning this awareness into lasting action demands concerted effort.",
+        "Seizing this historic promise therefore calls for grounded action.",
+        "Maximizing this positive impact calls for mutual commitment.",
+        "Addressing this challenge requires thoughtful balance rather than panic."
+      ],
+      "watchOut": "坚决告别 In conclusion, we should take measures to...！S8 故意写短（9–12 词），紧接在 25 词的 S7 之后，能瞬间制造外刊级的长短句韵律感。",
+      "patterns": [
+        {
+          "name": "句型 1 · Turning this awareness into ... demands ...（最百搭）",
+          "formula": "Turning this awareness into lasting [strength / practice / progress] demands concerted effort.",
+          "fitFor": "几乎所有现象认识类、能力培养类、社会责任类真题。",
+          "exampleEn": "Turning this awareness into lasting strength demands concerted effort.",
+          "exampleZh": "将这一认知转化为持久力量，需要多方协同发力。"
+        },
+        {
+          "name": "句型 2 · Seizing / Maximizing this ... calls for ...（积极赋能型）",
+          "formula": "Maximizing this positive impact calls for mutual commitment from both sides.",
+          "fitFor": "师生互动、中国梦机遇、校园实践、友好讨论等双边共建题。",
+          "exampleEn": "Maximizing this positive impact calls for mutual commitment from both sides.",
+          "exampleZh": "将这一积极影响最大化，需要双方的共同投入。"
+        },
+        {
+          "name": "句型 3 · Addressing this ... requires A rather than B（问题治理型）",
+          "formula": "Addressing this challenge calls for clear boundaries rather than outright rejection.",
+          "fitFor": "AI 规范、社交媒体使用、手机依赖、缓解焦虑等需要破除“一刀切”的题。",
+          "exampleEn": "Addressing this challenge calls for clear ethical boundaries rather than outright rejection of technology.",
+          "exampleZh": "应对这一挑战需要划定清晰的伦理边界，而非对技术采取一刀切的排斥。"
+        }
+      ]
+    },
+    {
+      "slot": "S9",
+      "paraGroup": "P3",
+      "paraName": "第三段 · 落地收束（3 句闭环）",
+      "budget": "18–22 词",
+      "isHighlight": false,
+      "badge": "🧱 双主体精准落地",
+      "job": "将空泛口号落地为「机构/社会 + 个体/学生」两个具体可执行的动作，告别流水清单。",
+      "connectors": [
+        "【单句首选】[机构] should [措施], while [个人] ought to [行动].",
+        "【两句拆分】On the institutional front, ... Meanwhile, individuals should ...",
+        "【平衡路径】Rather than [极端做法], a pragmatic path lies in ...",
+        "【三微习惯】Students can begin by [动作1], [动作2], and [动作3]."
+      ],
+      "watchOut": "不要用分号强行连接两个主体！直接用 , while 一句打包，或者干脆句号断开写 . Meanwhile, ...，零失误！",
+      "patterns": [
+        {
+          "name": "句型 1 · , while 双主体一句打包（最高效零分号！）",
+          "formula": "[Universities / Society / Platforms] should [制度托举], while [students / young adults] ought to [个人践行].",
+          "fitFor": "绝大多数需要“高校+学生”“社会+青年”“平台+个人”双线发力的真题。",
+          "exampleEn": "Universities should expand industry-academia collaboration, while students ought to step outside their comfort zones and reflect critically on failures.",
+          "exampleZh": "高校应当拓展产教融合，而学生应当主动走出舒适区并对失败进行批判性反思。"
+        },
+        {
+          "name": "句型 2 · 句号 + Meanwhile 两句分述（最稳妥！）",
+          "formula": "On the public front, [社会/政府] should [制度保障]. Meanwhile, individuals need to [日常动作].",
+          "fitFor": "当两个主体的动作内容都稍长时，用句号断开写得清清楚楚。",
+          "exampleEn": "On the public front, platforms should enforce transparent fact-checking standards. Meanwhile, everyday users need to verify sources before sharing heated claims.",
+          "exampleZh": "在公共层面，平台应当执行透明的事实核查标准。与此同时，普通用户在转发激烈言论前需要先核实信源。"
+        },
+        {
+          "name": "句型 3 · Rather than ..., a more pragmatic path lies in ... 平衡对策",
+          "formula": "Rather than [极端做法], a more pragmatic path lies in [平衡行动1] and [平衡行动2].",
+          "fitFor": "应对科技争议、学习与休息平衡、传统与现代融合等题。",
+          "exampleEn": "Rather than banning generative tools outright, a more pragmatic path lies in updating academic standards and teaching critical verification.",
+          "exampleZh": "与其一刀切禁止生成式工具，更务实的路径在于更新学术评价标准并教授批判性核查能力。"
+        },
+        {
+          "name": "句型 4 · 个人三连微习惯（自律/成长品质题专用）",
+          "formula": "Students can begin by [微动作1], [微动作2], and [微动作3].",
+          "fitFor": "自律、专注、阅读、感恩等高度聚焦个人日常行动的题目。",
+          "exampleEn": "Students can begin by setting realistic daily milestones, silencing non-essential notifications, and reviewing their progress honestly each week.",
+          "exampleZh": "学生可以从设定切合实际的每日小目标、关闭非必要通知以及每周诚实复盘进度做起。"
+        }
+      ]
+    },
+    {
+      "slot": "S10",
+      "paraGroup": "P3",
+      "paraName": "第三段 · 落地收束（3 句闭环）",
+      "budget": "17–21 词",
+      "isHighlight": true,
+      "badge": "⭐ 高光位 ③ · 压轴定音句",
+      "job": "用 1 句干净零失误的高级句式回扣全篇主题与升华格局，给阅卷官留下最强尾印象分。",
+      "connectors": [
+        "Ultimately, only by [核心行动] can [主体] [长远收获].",
+        "Ultimately, it is through [核心纽带] that [主体] [崇高价值].",
+        "Armed with [品质1] and [品质2], [主体] will be far better equipped to ...",
+        "In the final analysis, [主题] is less [狭隘定义] than [长远投资]."
+      ],
+      "watchOut": "写 Only by/when 倒装句时，记住口诀「前头放条件，主句助动词 can/will 提到主语前」！如果担心倒装出错，改用 It is through ... that ... 强调句或 Armed with ... 分词句，同样满分质感。",
+      "patterns": [
+        {
+          "name": "句型 1 · Only by / Only when ... can ... 部分倒装（压轴第一神句！）",
+          "formula": "Ultimately, only by [动名词核心行动] can [主体] [动词原形 + 长远展望].",
+          "fitFor": "几乎通杀全部六级议论文！把第二段两个核心词装进 by 后面即可无缝回扣全文。",
+          "exampleEn": "Ultimately, only by uniting academic depth with practical adaptability can college graduates navigate future uncertainties with confidence.",
+          "exampleZh": "归根结底，唯有将学术深度与实践适应力融为一体，大学毕业生才能从容应对未来的不确定性。"
+        },
+        {
+          "name": "句型 2 · It is through ... that ... 强调句（零倒装风险，高级换口味！）",
+          "formula": "Ultimately, it is through [核心机制/情感纽带] that [教育/社会/青年] fulfills [崇高使命].",
+          "fitFor": "教师影响、人际沟通、文化传承、家庭亲情等带人文温度的主题。",
+          "exampleEn": "Ultimately, it is through this enduring bond of wisdom and trust that education fulfills its noblest mission.",
+          "exampleZh": "归根结底，正是借由这份持久的智慧与信任纽带，教育才得以完成其最崇高的使命。"
+        },
+        {
+          "name": "句型 3 · Armed with ... 过去分词展望句（自然流畅！）",
+          "formula": "Armed with [品质/能力1] and [品质/能力2], the younger generation will be far better equipped to [未来愿景].",
+          "fitFor": "青年成长、独立学习、社会责任、创新进取类题目。",
+          "exampleEn": "Armed with independent judgment and civic awareness, the younger generation will be far better equipped to shape a resilient future.",
+          "exampleZh": "兼具独立判断力与公民意识的年轻一代，将更有底气去塑造一个富有韧性的未来。"
+        },
+        {
+          "name": "句型 4 · less A than B 外刊社论式收尾（极显思想深度！）",
+          "formula": "In the final analysis, [核心主题] is less [浅层理解] than [本质投资/长远价值].",
+          "fitFor": "自律、热爱自然、基础研究、理性消费、环保等需要拉升格调的题。",
+          "exampleEn": "In the final analysis, reconnecting with nature is less a nostalgic luxury than a vital investment in urban well-being.",
+          "exampleZh": "归根结底，重新亲近自然与其说是一种怀旧奢侈，不如说是对城市身心福祉的重要投资。"
+        }
+      ]
+    }
+  ],
+  "patternMatrix": [
+    {
+      "id": "pm01",
+      "name": "时代背景 + not A, but B 定调",
+      "category": "首段定调",
+      "bestSlots": "S2 ⭐",
+      "formula": "Amid [背景], [现状痛点]. [主题] therefore demands not [误区], but [路径].",
+      "whenToUse": "现象价值题、求职竞争题首段承接给定首句，拆成两句零分号最稳。",
+      "pitfall": "not 和 but 后面的词性/结构要保持平行（如都是名词短语）。",
+      "exampleEn": "Amid rapid automation, a single degree rarely suffices. Career readiness therefore demands not passive waiting, but continuous skill renewal.",
+      "exampleZh": "在快速自动化背景下，单一学位已难保底。因此，职业准备需要的不是被动等待，而是持续的技能更新。"
+    },
+    {
+      "id": "pm02",
+      "name": "Far from being ..., ... 破除刻板印象",
+      "category": "首段定调",
+      "bestSlots": "S2 ⭐",
+      "formula": "Far from being [刻板误解], [主题] [积极动词] [结果].",
+      "whenToUse": "把“自律=受苦”“中国梦=口号”“老人=负担”等老话题立刻写出新意。",
+      "pitfall": "Far from being 后面直接接名词或形容词，主句主语必须与它逻辑一致。",
+      "exampleEn": "Far from being a form of joyless restriction, genuine self-discipline liberates students from impulsive distractions.",
+      "exampleZh": "真正的自律绝非枯燥的自我束缚，相反，它将学生从冲动的干扰中解放出来。"
+    },
+    {
+      "id": "pm03",
+      "name": "Even in an era when ... 时代反差引入",
+      "category": "首段定调",
+      "bestSlots": "S2 ⭐",
+      "formula": "Even in an era when [现代科技/趋势], [核心主体] remain(s) irreplaceable.",
+      "whenToUse": "教师影响、阅读、人际沟通、自然之爱、传统文化等适合跨界拉高格局的题。",
+      "pitfall": "era when 引导定语从句，从句内必须有完整主谓，不要多加 in。",
+      "exampleEn": "Even in an era when algorithms curate instant information, face-to-face mentorship remains irreplaceable for moral growth.",
+      "exampleZh": "即便在算法能够即时推送信息的时代，面对面的导师指引对品格成长依然不可替代。"
+    },
+    {
+      "id": "pm04",
+      "name": "Foremost / Equally vital 表语倒装",
+      "category": "主体推进",
+      "bestSlots": "S3 / S5",
+      "formula": "Foremost among [复数名词] is [核心点]. / Equally vital is [第二核心点].",
+      "whenToUse": "完美取代低幼的 Firstly / Secondly，阅卷官扫主体段首句瞬间加分。",
+      "pitfall": "主语是单数概念或动名词短语时，系动词一定要用 is，不要受前面复数名词干扰写成 are！",
+      "exampleEn": "Foremost among the rewards of self-discipline is converting vague ambition into steady daily progress.",
+      "exampleZh": "自律最首要的回报，是将模糊的抱负转化为稳步的日常进展。"
+    },
+    {
+      "id": "pm05",
+      "name": "Because ... + , which ... 因果递进链",
+      "category": "主体推进",
+      "bestSlots": "S4",
+      "formula": "Because [原因变化], [主句后果], which makes [核心能力] indispensable.",
+      "whenToUse": "主体段第 2 句（Explain 1）专门拆解深层原因，杜绝车轱辘话。",
+      "pitfall": "Because 后面不能再加 so！which 前必须加逗号，且动词随前文整件事用单数 makes/enables。",
+      "exampleEn": "Because modern workplaces reward hybrid problem-solving, narrow textbook knowledge soon hits a ceiling, which makes interdisciplinary learning vital.",
+      "exampleZh": "由于现代职场看重复合型问题解决能力，狭隘的课本知识很快会触及天花板，这使得跨学科学习至关重要。"
+    },
+    {
+      "id": "pm06",
+      "name": "分词短语作状语（By doing / Driven by）",
+      "category": "主体推进",
+      "bestSlots": "S4 / S6 / S10",
+      "formula": "Driven by [外部动因], [主句主体] [动词], thereby [现在分词结果].",
+      "whenToUse": "压缩啰嗦的 When / Because 从句，让 20 词的句子紧凑干练。",
+      "pitfall": "分词的逻辑主语必须和主句主语一致（如 Confronted with competition, students... 不能写成 Confronted with competition, pressure increases）。",
+      "exampleEn": "Confronted with relentless digital noise, undergraduates often lose deep focus, thereby struggling to absorb complex ideas.",
+      "exampleZh": "面对源源不断的数字喧嚣，大学生常常丧失深度专注力，从而难以消化复杂思想。"
+    },
+    {
+      "id": "pm07",
+      "name": "Shell Noun + not only ..., but also ...",
+      "category": "隐性连贯",
+      "bestSlots": "S6",
+      "formula": "Such [摘要名词] not only [动词1] [成果1], but also [动词2] [成果2].",
+      "whenToUse": "承接上一句的具体做法，一箭双雕实现【无缝回指 + 双重成果深化】。",
+      "pitfall": "普通语序下 not only 放在主语后，不需要倒装，语法零失误率最高！",
+      "exampleEn": "Such constructive dialogue not only resolves immediate misunderstandings, but also builds lasting mutual trust.",
+      "exampleZh": "这种建设性对话不仅能化解眼前的误解，还能建立持久的相互信任。"
+    },
+    {
+      "id": "pm08",
+      "name": "破折号微场景插入语",
+      "category": "主体推进",
+      "bestSlots": "S5 / S6",
+      "formula": "[核心概念]—such as [微场景1] and [微场景2]—[谓语动词] [结果].",
+      "whenToUse": "在不写长篇故事的前提下，用 5–7 个词给抽象道理钉上当代生活锚点。",
+      "pitfall": "英文破折号前后成对出现（—...—），去掉破折号里的内容后，剩下句子必须语法完全完整。",
+      "exampleEn": "Practical campus engagement—such as volunteer clinics and design contests—turns abstract ethics into lived responsibility.",
+      "exampleZh": "务实的校园实践——如志愿服务诊所与设计竞赛——能将抽象伦理转化为切身担当。"
+    },
+    {
+      "id": "pm09",
+      "name": "两句式 Admittedly, .... Yet ... 让步反驳",
+      "category": "思辨高光",
+      "bestSlots": "S7 ⭐",
+      "formula": "Admittedly, [表面合理性/现实隐忧]. Yet [深层代价/理性反转].",
+      "whenToUse": "14 分核心杀招！完全不用分号，用句号断开更清晰、更震撼。",
+      "pitfall": "Yet 引导的是全新独立句子，句首 Y 大写、后面不必须加逗号，且绝不要与 but 连用。",
+      "exampleEn": "Admittedly, overly rigid schedules can occasionally trigger fatigue. Yet balanced self-discipline actually protects space for genuine rest and creativity.",
+      "exampleZh": "诚然，过于僵化的日程偶尔会引发疲惫。然而，张弛有度的自律实际上为真正的休息与创造力守护了空间。"
+    },
+    {
+      "id": "pm10",
+      "name": "单句式 While ..., ... / Compelling as ... 让步",
+      "category": "思辨高光",
+      "bestSlots": "S2 ⭐ / S7 ⭐",
+      "formula": "While [让步从句], [核心主句]. / Compelling as [主语] may seem, [主句反转].",
+      "whenToUse": "想把让步与反转揉进同一句且不用分号时的最佳选择。",
+      "pitfall": "While / Although 已经表示“虽然”，主句开头绝对不能再加 but！",
+      "exampleEn": "While focusing purely on test scores may bring short-term praise, it leaves young graduates unprepared for real-world ambiguity.",
+      "exampleZh": "尽管只盯着考试分数或许能换来短期称赞，但这会让年轻毕业生在面对真实世界的不确定性时束手无策。"
+    },
+    {
+      "id": "pm11",
+      "name": "双主体对比落地（, while / . Meanwhile,）",
+      "category": "尾段收束",
+      "bestSlots": "S9",
+      "formula": "[机构/社会] should [举措], while [个人/学生] ought to [行动].",
+      "whenToUse": "把第三段对策迅速拆成两股合力，避免单薄说教或散乱清单。",
+      "pitfall": "用 , while 时逗号加 while 连接两句；若用 Meanwhile 则必须前面打句号（. Meanwhile,），绝不可只打逗号！",
+      "exampleEn": "Schools should uphold teachers' status and reduce administrative burdens, while students ought to engage actively and cherish mentorship.",
+      "exampleZh": "学校应当维护教师地位并减轻行政负担，而学生应当积极参与课堂并珍视师长指引。"
+    },
+    {
+      "id": "pm12",
+      "name": "Only by ... can ... 倒装 / It is ... that ... 强调",
+      "category": "尾段收束",
+      "bestSlots": "S10 ⭐",
+      "formula": "Ultimately, only by [动名词] can [主体] [动词原形]. / Ultimately, it is through [核心] that [主句].",
+      "whenToUse": "全文最后一句定音锤！两套句型轮着用，零失误拿满尾印象分。",
+      "pitfall": "Only by 后必须是动名词短语（by doing），助动词 can/will 必须放在主语前面；It is ... that 句不倒装，最稳。",
+      "exampleEn": "Ultimately, only by translating idealism into tangible action can young people fulfill both their personal aspirations and national hopes.",
+      "exampleZh": "归根结底，唯有将理想化为切实行动，年轻人才能同时成就个人抱负与国家期许。"
+    }
+  ],
+  "liveSamples": [
+    {
+      "id": "sample_2026_1",
+      "tag": "样板 1 · 2026.6 卷一",
+      "title": "竞争世界中的大学生准备（骨架 A · 10 句零分号示范）",
+      "prompt": "Living in an increasingly competitive world, college students should better prepare themselves to confront various challenges.",
+      "corpusLinks": "联动语料馆：TOP 03 大学教育与职业发展 + TOP 01 独立学习与个人成长",
+      "fourCutTip": "锁定 various challenges（不止求职，涵盖技术淘汰与抗挫韧性）→ P2 拆成「专业+终身学习」+「实践+软技能」+「警惕刷简历伪努力」→ P3 高校与学生双主体落地。",
+      "paragraphs": [
+        {
+          "label": "第一段 · 破题定调（S1–S2）",
+          "sentences": [
+            {
+              "slot": "S1",
+              "role": "照抄首句",
+              "patternUsed": "给定首句原样抄写",
+              "en": "Living in an increasingly competitive world, college students should better prepare themselves to confront various challenges.",
+              "zh": "生活在竞争日益激烈的世界里，大学生应当为应对各种挑战做好更充分的准备。"
+            },
+            {
+              "slot": "S2 ⭐",
+              "role": "背景痛点 + 中心立论",
+              "patternUsed": "两句式零分号定调：Amid ... + not A, but B",
+              "en": "Amid rapid technological disruption and credential inflation, a university diploma alone no longer guarantees stability. Genuine readiness therefore demands not anxious conformity, but proactive intellectual and practical growth.",
+              "zh": "在技术剧烈变革与学历贬值的背景下，仅凭一纸大学文凭已不再保证稳定。因此，真正的准备需要的不是焦虑盲从，而是主动的智识与实践成长。"
+            }
+          ]
+        },
+        {
+          "label": "第二段 · 五句核心论证（S3–S7）",
+          "sentences": [
+            {
+              "slot": "S3",
+              "role": "维度一主题句（P1）",
+              "patternUsed": "Foremost among ... is ... 表语倒装",
+              "en": "Foremost among effective preparations is pairing solid professional grounding with a lifelong learning mindset.",
+              "zh": "在各项有效准备中，最首要的是将扎实的专业功底与终身学习思维相结合。"
+            },
+            {
+              "slot": "S4",
+              "role": "深层机理（E1）",
+              "patternUsed": "Because 因果从句 + , which 非限制性定语从句",
+              "en": "Because accelerating knowledge obsolescence constantly reshapes industries, relying solely on rote memorization leaves graduates vulnerable, which makes continuous self-renewal indispensable.",
+              "zh": "由于加速的知识更新不断重塑行业，仅靠死记硬背会让毕业生陷入脆弱境地，这使得持续自我更新变得不可或缺。"
+            },
+            {
+              "slot": "S5",
+              "role": "维度二递进（P2+微例）",
+              "patternUsed": "Equally vital is ... + such as 微场景",
+              "en": "Equally vital is bridging theory and practice through real-world engagement, such as internships and interdisciplinary projects.",
+              "zh": "同样关键的是通过实习和跨学科项目等现实参与，弥合理论与实践之间的鸿沟。"
+            },
+            {
+              "slot": "S6",
+              "role": "摘要回指深化（E2）",
+              "patternUsed": "Shell Noun（Such hands-on exposure）+ not only ..., but also ...",
+              "en": "Such hands-on exposure not only sharpens transferable soft skills, but also nurtures resilience in the face of setbacks.",
+              "zh": "这种实践历练不仅能打磨可迁移软技能，还能培育面对挫折时的心理韧性。"
+            },
+            {
+              "slot": "S7 ⭐",
+              "role": "隐忧与辩证思考",
+              "patternUsed": "两句式零分号让步反驳：Admittedly, .... Yet ...",
+              "en": "Admittedly, fierce competition often tempts undergraduates into anxious resume padding. Yet chasing superficial certificates at the expense of real competence proves counterproductive in the long run.",
+              "zh": "诚然，激烈竞争常常诱使大学生陷入焦虑的刷简历内耗。然而，以牺牲真正能力为代价追逐表面证书，长远来看只会适得其反。"
+            }
+          ]
+        },
+        {
+          "label": "第三段 · 落地收束（S8–S10）",
+          "sentences": [
+            {
+              "slot": "S8",
+              "role": "短句承接",
+              "patternUsed": "Shell Noun 超短过渡句（调剂长短节奏）",
+              "en": "Turning this awareness into lasting strength demands concerted effort.",
+              "zh": "将这一认知转化为持久力量，需要多方协同发力。"
+            },
+            {
+              "slot": "S9",
+              "role": "双主体落地",
+              "patternUsed": ", while 双主体一句打包",
+              "en": "Universities should expand industry-academia collaboration, while students ought to step outside their comfort zones and reflect critically on failures.",
+              "zh": "高校应当拓展产教融合，而学生应当主动走出舒适区并对失败进行批判性反思。"
+            },
+            {
+              "slot": "S10 ⭐",
+              "role": "压轴升华收尾",
+              "patternUsed": "Only by ... can ... 部分倒装收尾",
+              "en": "Ultimately, only by uniting academic depth with practical adaptability can college graduates navigate future uncertainties with confidence.",
+              "zh": "归根结底，唯有将学术深度与实践适应力融为一体，大学毕业生才能从容应对未来的不确定性。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sample_2026_2",
+      "tag": "样板 2 · 2026.6 卷二",
+      "title": "中国梦与青年实现自我价值（宏大题落地 · 10 句零分号示范）",
+      "prompt": "While striving for the Chinese Dream, young people enjoy more opportunities to realize their self-worth.",
+      "corpusLinks": "联动语料馆：TOP 05 社会治理与青年责任 + 48h 翻译热词 + TOP 03 职业发展",
+      "fourCutTip": "专治宏大题写空！把抽象的中国梦翻译成「自主创新、绿色转型、乡村振兴」三大具体赛道，再升维到「超越狭隘功利空虚」，最后用 While 警示“机会不会自动兑现”。",
+      "paragraphs": [
+        {
+          "label": "第一段 · 破题定调（S1–S2）",
+          "sentences": [
+            {
+              "slot": "S1",
+              "role": "照抄首句",
+              "patternUsed": "给定首句原样抄写",
+              "en": "While striving for the Chinese Dream, young people enjoy more opportunities to realize their self-worth.",
+              "zh": "在追逐中国梦的进程中，年轻人享有更多实现自我价值的机遇。"
+            },
+            {
+              "slot": "S2 ⭐",
+              "role": "破除误区 + 中心立论",
+              "patternUsed": "Far from being ..., ... + 分词与 in which 定语从句",
+              "en": "Far from being a distant slogan, national rejuvenation aligns personal ambition with societal progress, opening up unprecedented arenas in which youth can turn talent into lasting impact.",
+              "zh": "民族复兴绝非遥远的口号，它将个人抱负与社会进步紧密相连，为青年开辟了把才华转化为持久影响力的空前舞台。"
+            }
+          ]
+        },
+        {
+          "label": "第二段 · 五句核心论证（S3–S7）",
+          "sentences": [
+            {
+              "slot": "S3",
+              "role": "维度一主题句（P1）",
+              "patternUsed": "Foremost among ... is ... + 过去分词后置定语",
+              "en": "Foremost among these opportunities is the rapid expansion of emerging sectors driven by high-quality development.",
+              "zh": "在这些机遇中，最突出的是高质量发展所驱动的新兴行业蓬勃扩张。"
+            },
+            {
+              "slot": "S4",
+              "role": "具象赛道机理（E1）",
+              "patternUsed": "From A to B and C 具象化铺开",
+              "en": "From independent technological innovation to green transition and rural revitalization, diverse frontiers now allow graduates with varied strengths to find their own stage.",
+              "zh": "从科技自主创新到绿色转型与乡村振兴，多元前沿领域如今让各有所长的毕业生都能找到属于自己的舞台。"
+            },
+            {
+              "slot": "S5",
+              "role": "维度二精神升维（P2）",
+              "patternUsed": "Beyond ..., ... 由物质平台跨入精神价值",
+              "en": "Beyond material platforms, serving a larger public cause elevates self-worth far above narrow self-interest.",
+              "zh": "在物质平台之外，投身更宏大的公共事业能将自我价值提升至远超狭隘利己的境界。"
+            },
+            {
+              "slot": "S6",
+              "role": "摘要回指深化（E2）",
+              "patternUsed": "Shell Noun（This alignment）+ 现在分词结果状语",
+              "en": "This alignment shields young adults from the emptiness of purely utilitarian ambition, transforming everyday work into a meaningful source of fulfillment.",
+              "zh": "这种同频共振让年轻人免受纯粹功利野心的空虚侵蚀，将日常工作转化为充满意义的成就感源泉。"
+            },
+            {
+              "slot": "S7 ⭐",
+              "role": "隐忧与辩证思考",
+              "patternUsed": "单句式零分号让步警告：While ..., ... unless ...",
+              "en": "While expanding national opportunities offer favorable tailwinds, grand ideals easily fade into empty talk unless young people back them with solid competence and perseverance.",
+              "zh": "尽管不断拓展的国家机遇提供了有利顺风，但若年轻人不以扎实本领与持久毅力作支撑，宏大理想也很容易沦为空谈。"
+            }
+          ]
+        },
+        {
+          "label": "第三段 · 落地收束（S8–S10）",
+          "sentences": [
+            {
+              "slot": "S8",
+              "role": "短句承接",
+              "patternUsed": "Shell Noun 超短过渡句",
+              "en": "Seizing this historic promise therefore calls for grounded, sustained action.",
+              "zh": "因此，把握这一历史契机需要脚踏实地的持久行动。"
+            },
+            {
+              "slot": "S9",
+              "role": "双主体落地",
+              "patternUsed": ", while 双主体一句打包",
+              "en": "Society should maintain fair, open channels for young innovators, while young adults themselves must align their pursuits with real societal needs.",
+              "zh": "社会应为青年创新者维护公平开放的通道，而年轻人自身也必须将个人追求与真实社会需求相对接。"
+            },
+            {
+              "slot": "S10 ⭐",
+              "role": "压轴升华收尾",
+              "patternUsed": "Only by ... can ... 部分倒装收尾",
+              "en": "Ultimately, only by translating idealism into tangible action can young people fulfill both their personal aspirations and national hopes.",
+              "zh": "归根结底，唯有将理想化为切实行动，年轻人才能同时成就个人抱负与国家期许。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sample_2026_3",
+      "tag": "样板 3 · 2026.6 卷三",
+      "title": "教师对学术追求与个人发展的影响（双轨平衡 · 10 句零分号示范）",
+      "prompt": "It is believed that teachers can exert a profound influence on their students' academic pursuit and personal development.",
+      "corpusLinks": "联动语料馆：TOP 03 大学教育 + TOP 01 独立学习 + TOP 02 AI 时代反差破题",
+      "fourCutTip": "严防只写提分不写品格！首段借 AI 时代反衬良师不可替代；主体段双轨均衡推进（S3–S4 学术探究，S5–S6 人格浸润），S7 点破“过度包办会扼杀自主性”的深层隐忧。",
+      "paragraphs": [
+        {
+          "label": "第一段 · 破题定调（S1–S2）",
+          "sentences": [
+            {
+              "slot": "S1",
+              "role": "照抄首句",
+              "patternUsed": "给定首句原样抄写",
+              "en": "It is believed that teachers can exert a profound influence on their students' academic pursuit and personal development.",
+              "zh": "人们相信，教师能够对学生的学术追求和个人发展产生深远影响。"
+            },
+            {
+              "slot": "S2 ⭐",
+              "role": "时代反差 + 双轨定调",
+              "patternUsed": "Even in an era when ... + both A and B 双轨预告",
+              "en": "Even in an era when digital tools and AI deliver instant answers, dedicated educators remain irreplaceable mentors who shape both how students think and who they become.",
+              "zh": "即便在数字工具与人工智能能够秒出答案的时代，敬业的教育者依然是不可替代的导师，塑造着学生的思维方式与人格底色。"
+            }
+          ]
+        },
+        {
+          "label": "第二段 · 五句核心论证（S3–S7）",
+          "sentences": [
+            {
+              "slot": "S3",
+              "role": "轨道一主题句（学术）",
+              "patternUsed": "On the academic front, ... 双轨清晰切分",
+              "en": "On the academic front, inspiring teachers move beyond rote memorization to spark genuine intellectual passion.",
+              "zh": "在学术层面，富有启发性的教师超越死记硬背，点燃学生真正的求知热情。"
+            },
+            {
+              "slot": "S4",
+              "role": "学术影响机理（E1）",
+              "patternUsed": "By doing ... + , which 非限制性定语从句",
+              "en": "By challenging superficial assumptions and demonstrating rigorous inquiry, they cultivate critical thinking, which equips learners to explore unfamiliar fields independently.",
+              "zh": "通过质疑肤浅预设并示范严谨探究，他们培养学生的批判性思维，从而使学习者能够独立探索陌生领域。"
+            },
+            {
+              "slot": "S5",
+              "role": "轨道二递进（人格）",
+              "patternUsed": "Equally vital is ... 表语倒装切入人格轨道",
+              "en": "Equally vital is the lasting imprint educators leave on students' character and emotional growth.",
+              "zh": "同样重要的是教育者在学生品格与情感成长上留下的持久印记。"
+            },
+            {
+              "slot": "S6",
+              "role": "摘要回指深化（E2）",
+              "patternUsed": "Shell Noun（Such mentorship）+ 三动词平行结构",
+              "en": "Such mentorship models integrity, nurtures empathy, and guides young adults through moments of self-doubt with quiet encouragement.",
+              "zh": "这种导师般的指引以身作则传递诚信，滋养同理心，并以沉静的鼓励陪伴年轻人走过自我怀疑的时刻。"
+            },
+            {
+              "slot": "S7 ⭐",
+              "role": "教育隐忧与思辨",
+              "patternUsed": "两句式零分号让步反驳：Admittedly, .... Yet ... + 分词",
+              "en": "Admittedly, overly prescriptive instruction can inadvertently foster passive dependence. Yet true educators empower rather than dictate, encouraging students to take ownership of their own growth.",
+              "zh": "诚然，过度指令化的教导可能会在无意中助长被动依赖。然而，真正的教育者是赋能而非支配，他们鼓励学生主动为自己的成长负责。"
+            }
+          ]
+        },
+        {
+          "label": "第三段 · 落地收束（S8–S10）",
+          "sentences": [
+            {
+              "slot": "S8",
+              "role": "短句承接",
+              "patternUsed": "Shell Noun 超短过渡句",
+              "en": "Maximizing this positive impact calls for mutual commitment from both sides.",
+              "zh": "将这一积极影响最大化，需要双方的共同投入。"
+            },
+            {
+              "slot": "S9",
+              "role": "双主体落地",
+              "patternUsed": ", while 双主体一句打包",
+              "en": "Schools should uphold teachers' status and reduce bureaucratic burdens, while students ought to engage actively and cherish mentorship with respect.",
+              "zh": "学校应当维护教师地位并减轻繁琐行政负担，而学生应当积极参与并以敬意珍视师长指引。"
+            },
+            {
+              "slot": "S10 ⭐",
+              "role": "压轴升华收尾",
+              "patternUsed": "It is through ... that ... 强调句收尾（零倒装风险！）",
+              "en": "Ultimately, it is through this enduring bond of wisdom and trust that education fulfills its noblest mission.",
+              "zh": "归根结底，正是借由这份持久的智慧与信任纽带，教育才得以完成其最崇高的使命。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -439,6 +439,102 @@
     table.clean-tbl th, table.clean-tbl td { border-bottom: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top; }
     table.clean-tbl th { background: var(--surface-2); font-weight: 800; color: var(--text-2); }
 
+    /* ================= 10-SENTENCE ZERO-SEMICOLON BLUEPRINT ================= */
+    .sub-tabs {
+      display: flex; gap: 7px; flex-wrap: wrap; margin-bottom: 16px;
+      background: var(--surface); border: 1px solid var(--border);
+      padding: 6px; border-radius: 15px; box-shadow: var(--shadow);
+    }
+    .sub-tab {
+      border: 1px solid transparent; background: transparent; color: var(--muted);
+      padding: 8px 14px; border-radius: 10px; font-size: 13.5px; font-weight: 800;
+      cursor: pointer; transition: all 0.15s; min-height: 38px;
+      display: inline-flex; align-items: center; gap: 5px;
+    }
+    .sub-tab.active {
+      background: var(--accent); color: #fff;
+      box-shadow: 0 4px 12px -4px color-mix(in srgb, var(--accent) 55%, transparent);
+    }
+    @media (hover: hover) {
+      .sub-tab:not(.active):hover { background: var(--surface-2); color: var(--text); }
+    }
+
+    .bp-math-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px; margin: 12px 0 16px;
+    }
+    .bp-math-box {
+      background: var(--surface-2); border: 1px solid var(--border);
+      border-radius: 13px; padding: 12px 14px;
+    }
+    .bp-math-wide { grid-column: span 2; }
+    .bp-math-k { font-size: 11.8px; font-weight: 850; color: var(--accent); text-transform: uppercase; letter-spacing: 0.3px; }
+    .bp-math-v { font-size: calc(13.8px * var(--fs)); font-weight: 700; color: var(--text); margin-top: 4px; line-height: 1.5; }
+
+    .filter-pills { display: flex; gap: 7px; flex-wrap: wrap; margin-bottom: 14px; }
+    .filter-pill {
+      border: 1px solid var(--border); background: var(--surface-2); color: var(--text-2);
+      padding: 6px 12px; border-radius: 999px; font-size: 12.8px; font-weight: 800;
+      cursor: pointer; transition: all 0.14s; min-height: 34px;
+    }
+    .filter-pill.active { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+
+    .slot-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+      padding: 18px 20px; margin-bottom: 16px; border-left: 5px solid var(--accent);
+      box-shadow: var(--shadow);
+    }
+    .slot-card.is-hl { border-left-color: var(--gold); background: linear-gradient(135deg, color-mix(in srgb, var(--gold) 5%, var(--surface)), var(--surface)); }
+    .slot-head {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
+      padding-bottom: 10px; border-bottom: 1px solid var(--border); margin-bottom: 11px;
+    }
+    .slot-code {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 40px; height: 30px; padding: 0 10px; border-radius: 9px;
+      background: var(--accent); color: #fff; font-family: var(--mono);
+      font-weight: 900; font-size: 14px;
+    }
+    .slot-card.is-hl .slot-code { background: var(--gold); }
+    .conn-list { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 11px; }
+    .conn-chip {
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px;
+      padding: 4px 10px; font-family: var(--serif); font-size: calc(13.2px * var(--fs));
+      color: var(--accent); font-weight: 700;
+    }
+    .pat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 11px; margin-top: 10px; }
+    .pat-card {
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 13px;
+      padding: 13px 15px; display: flex; flex-direction: column; gap: 7px;
+    }
+    .pat-formula {
+      background: var(--surface); border-left: 3px solid var(--indigo);
+      border-radius: 8px; padding: 7px 10px;
+      font-family: var(--serif); font-size: calc(13.5px * var(--fs)); font-weight: 700;
+      color: var(--indigo); line-height: 1.55;
+    }
+    .pat-ex-en {
+      font-family: var(--serif); font-size: calc(15.6px * var(--fs));
+      color: var(--text); line-height: 1.68;
+    }
+    .pat-ex-zh { font-size: calc(13px * var(--fs)); color: var(--muted); line-height: 1.55; }
+    .watch-out {
+      background: var(--rose-soft); color: var(--rose);
+      border-radius: 10px; padding: 8px 12px; font-size: calc(13px * var(--fs));
+      margin-bottom: 10px; line-height: 1.58;
+    }
+
+    .matrix-card {
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 14px;
+      padding: 14px 16px; margin-bottom: 11px;
+    }
+
+    @media (max-width: 640px) {
+      .pat-grid { grid-template-columns: 1fr; }
+      .bp-math-wide { grid-column: auto; }
+      .slot-card { padding: 15px 14px; }
+    }
+
     /* ================= 8 REAL EXAM SURGICAL CASES ================= */
     .case-selector-wrap { margin-bottom: 14px; }
     .case-strip {
@@ -672,8 +768,9 @@
           <div class="hero-sub">完整教学为主 · 辅助测验巩固。打通「手里有语料 → 2 分钟审题 → 3 分钟搭架 → 流水级连贯 → 稳拿 13–15 分」的最后一公里。</div>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button class="btn btn-primary" id="btn-go-cases">🩺 直达 8 大高频真题手术台 →</button>
-          <button class="btn btn-outline" id="btn-go-fourcuts">🔪 先学四刀审题法</button>
+          <button class="btn btn-primary" id="btn-go-blueprint">📐 10 句施工图与零分号句型 →</button>
+          <button class="btn btn-gold" id="btn-go-cases">🩺 8 大高频真题手术台</button>
+          <button class="btn btn-outline" id="btn-go-fourcuts">🔪 四刀审题法</button>
         </div>
       </div>
       <div id="grading-stage"></div>
@@ -743,7 +840,7 @@
   <script>
   (function () {
     const STORAGE_KEY = "cet6_writing_lab_v1";
-    const DATA = window.CET6_MASTERCLASS || { grading: {}, fourCuts: {}, structure: {}, cases: [] };
+    const DATA = window.CET6_MASTERCLASS || { grading: {}, fourCuts: {}, structure: {}, blueprint: {}, cases: [] };
 
     function defaultState() {
       return {
@@ -774,6 +871,11 @@
     let bandCompareMode = false;
     let showBandDiag = true;
     let trapMaskThesis = false;
+    let structureSub = "blueprint"; // blueprint | skeletons | peel | cohesion
+    let bpParaFilter = "ALL";       // ALL | P1 | P2 | P3 | HL
+    let bpMatrixCat = "全部";
+    let bpSampleIdx = 0;
+    let bpSampleXray = true;
     let practiceSub = "blind";
     let blindCaseIdx = 0;
     let blindOrder = [];
@@ -1001,6 +1103,7 @@
     }
     document.querySelectorAll(".nav-tab, .bnav-btn").forEach(b => b.onclick = () => switchView(b.dataset.view));
     document.getElementById("brand-home").onclick = () => switchView("grading");
+    document.getElementById("btn-go-blueprint").onclick = () => { structureSub = "blueprint"; switchView("structure"); };
     document.getElementById("btn-go-cases").onclick = () => switchView("cases");
     document.getElementById("btn-go-fourcuts").onclick = () => switchView("fourcuts");
 
@@ -1162,136 +1265,419 @@
       document.getElementById("btn-to-quiz").onclick = () => { practiceSub = "quiz"; switchView("practice"); };
     }
 
-    // ================= 3. STRUCTURE & COHESION =================
+    // ================= 3. STRUCTURE, 10-SENTENCE BLUEPRINT & COHESION =================
     function renderStructure() {
       const st = DATA.structure || {};
       const pe = st.peelEngine || {};
+      const bp = DATA.blueprint || {};
       const stage = document.getElementById("structure-stage");
-      stage.innerHTML = `
-        <div class="panel">
-          <h2 class="sec-h"><span class="pill pill-accent">第三课 · 上</span> 三套高弹性“反模板”逻辑骨架</h2>
-          <p class="sub-p">${esc(st.subtitle)}</p>
-          ${(st.skeletons || []).map((sk, idx) => `
-            <div class="skel-card ${idx === 1 ? "sk2" : idx === 2 ? "sk3" : ""}">
-              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
-                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-                  <span class="pill ${idx === 0 ? "pill-accent" : idx === 1 ? "pill-gold" : "pill-indigo"}">${esc(sk.code)}</span>
-                  <h3 style="font-size:16.5px;font-weight:850;">${esc(sk.name)}</h3>
-                </div>
-                <span class="pill pill-emerald">${esc(sk.share)}</span>
-              </div>
-              <div style="font-size:calc(13.8px * var(--fs));color:var(--text-2);margin-bottom:6px;"><b>适用题型：</b>${esc(sk.fitFor)}</div>
-              <div style="font-size:13px;background:var(--surface-2);padding:8px 12px;border-radius:9px;font-weight:750;color:var(--accent);">📐 ${esc(sk.formula)}</div>
-              <div class="skel-parts">
-                ${sk.paragraphs.map(p => `
-                  <div class="skel-part">
-                    <div style="font-weight:850;color:var(--text);margin-bottom:6px;">${esc(p.part)}</div>
-                    ${p.steps.map(s => `<div style="margin-bottom:4px;color:var(--text-2);line-height:1.58;">${esc(s)}</div>`).join("")}
-                  </div>
-                `).join("")}
-              </div>
-              <div style="font-size:12.5px;color:var(--muted);margin-top:10px;font-weight:700;">🩺 对应真题手术台：${esc(sk.realCases)}</div>
-            </div>
-          `).join("")}
-        </div>
 
-        <div class="panel">
-          <h2 class="sec-h"><span class="pill pill-gold">第三课 · 中</span> 主体段「PEEL 四步多米诺推进引擎」</h2>
-          <p class="sub-p">${esc(pe.intro || "")}</p>
-          <div class="peel-steps">
-            ${(pe.steps || []).map(s => `
-              <div class="peel-step">
-                <div style="display:flex;align-items:center;margin-bottom:6px;">
-                  <span class="peel-letter">${esc(s.letter)}</span>
-                  <span style="font-weight:850;font-size:14.2px;">${esc(s.name)}</span>
+      const subTabsHtml = `
+        <div class="sub-tabs" role="tablist" aria-label="结构与连贯子模块">
+          <button class="sub-tab ${structureSub === "blueprint" ? "active" : ""}" data-stsub="blueprint">📐 10 句施工图与零分号句型 <span class="pill ${structureSub === "blueprint" ? "pill-gold" : "pill-accent"}" style="font-size:10.5px;padding:1px 6px;">升级</span></button>
+          <button class="sub-tab ${structureSub === "skeletons" ? "active" : ""}" data-stsub="skeletons">🦴 三套逻辑骨架</button>
+          <button class="sub-tab ${structureSub === "peel" ? "active" : ""}" data-stsub="peel">⚙️ PEEL 推进引擎</button>
+          <button class="sub-tab ${structureSub === "cohesion" ? "active" : ""}" data-stsub="cohesion">🔗 4 招隐性连贯</button>
+        </div>
+      `;
+
+      let bodyHtml = "";
+
+      if (structureSub === "blueprint") {
+        const wm = bp.wordMath || {};
+        const allSlots = bp.slots || [];
+        const filteredSlots = allSlots.filter(sl => {
+          if (bpParaFilter === "ALL") return true;
+          if (bpParaFilter === "HL") return !!sl.isHighlight;
+          return sl.paraGroup === bpParaFilter;
+        });
+
+        const allMatrix = bp.patternMatrix || [];
+        const matrixCats = ["全部", ...Array.from(new Set(allMatrix.map(x => x.category)))];
+        const filteredMatrix = bpMatrixCat === "全部" ? allMatrix : allMatrix.filter(x => x.category === bpMatrixCat);
+
+        const samples = bp.liveSamples || [];
+        const curSample = samples[bpSampleIdx] || samples[0];
+        const sampleFullText = curSample
+          ? curSample.paragraphs.map(p => p.sentences.map(s => s.en).join(" ")).join("\n\n")
+          : "";
+
+        bodyHtml = `
+          <!-- A. Word Math & Zero-Semicolon Rules -->
+          <div class="panel">
+            <h2 class="sec-h">
+              <span class="pill pill-gold">重磅升级</span>
+              ${esc(bp.title || "黄金 10 句逐句排兵布阵施工图（全程零分号）")}
+            </h2>
+            <p class="sub-p">${esc(bp.subtitle || "")}</p>
+
+            <div class="bp-math-grid">
+              <div class="bp-math-box">
+                <div class="bp-math-k">🎯 总字数黄金区</div>
+                <div class="bp-math-v">${esc(wm.targetWords || "")}</div>
+              </div>
+              <div class="bp-math-box">
+                <div class="bp-math-k">📏 单句均长换算</div>
+                <div class="bp-math-v">${esc(wm.avgPerSent || "")}</div>
+              </div>
+              <div class="bp-math-box bp-math-wide">
+                <div class="bp-math-k">📐 三段标准句数配比</div>
+                <div class="bp-math-v">${esc(wm.allocation || "")}</div>
+              </div>
+            </div>
+
+            <div style="background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent);border-radius:13px;padding:12px 15px;font-size:calc(13.6px * var(--fs));color:var(--text);margin-bottom:16px;line-height:1.65;">
+              <b>💡 节奏铁律：</b>${esc(wm.coreRule || "")}
+            </div>
+
+            <h3 style="font-size:15.5px;font-weight:850;color:var(--emerald);margin-bottom:10px;">✅ 全程零分号！3 招彻底替代分号（绝不犯逗号拼接）</h3>
+            <div class="timeline-grid" style="margin-bottom:0;">
+              ${(bp.zeroSemicolonRules || []).map(r => `
+                <div class="time-card" style="border-top-color:var(--emerald);">
+                  <div class="time-zone" style="font-size:14.5px;margin-top:0;">${esc(r.name)}</div>
+                  <div class="time-body" style="margin-bottom:8px;">${esc(r.desc)}</div>
+                  <div style="background:var(--surface);border-radius:10px;padding:9px 11px;border:1px solid var(--border);">
+                    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:6px;">
+                      <span style="font-family:var(--serif);font-size:calc(14.5px * var(--fs));color:var(--text);line-height:1.58;">${esc(r.exampleEn)}</span>
+                      <button class="act-btn" data-say="${esc(r.exampleEn)}" style="min-height:28px;padding:2px 8px;flex-shrink:0;">🔊</button>
+                    </div>
+                    <div style="font-size:12.5px;color:var(--muted);margin-top:4px;">${esc(r.exampleZh)}</div>
+                  </div>
                 </div>
-                <div style="font-size:calc(13.4px * var(--fs));color:var(--text-2);line-height:1.6;">${esc(s.desc)}</div>
+              `).join("")}
+            </div>
+          </div>
+
+          <!-- B. S1-S10 Slot-by-Slot Blueprint -->
+          <div class="panel">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
+              <h2 class="sec-h" style="margin-bottom:0;"><span class="pill pill-accent">核心地图</span> S1–S10 逐句槽位与常用句型安排（共 ${allSlots.reduce((a, x) => a + (x.patterns || []).length, 0)} 套零分号例句）</h2>
+            </div>
+            <p class="sub-p">按段落或高光位筛选，每个槽位都给出字数预算、逻辑粘合剂、避坑提示，以及 3–4 套最常用的零分号高分句型与示范例句：</p>
+
+            <div class="filter-pills" id="bp-slot-filters">
+              ${[
+                { k: "ALL", label: "全部 10 句 (S1–S10)" },
+                { k: "P1", label: "第一段 · 破题定调 (S1–S2)" },
+                { k: "P2", label: "第二段 · 五句论证 (S3–S7)" },
+                { k: "P3", label: "第三段 · 落地收尾 (S8–S10)" },
+                { k: "HL", label: "⭐ 只看 3 处高光位 (S2/S7/S10)" },
+              ].map(f => `<button class="filter-pill ${bpParaFilter === f.k ? "active" : ""}" data-bpfilter="${f.k}">${f.label}</button>`).join("")}
+            </div>
+
+            ${filteredSlots.map(sl => `
+              <div class="slot-card ${sl.isHighlight ? "is-hl" : ""}">
+                <div class="slot-head">
+                  <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                    <span class="slot-code">${esc(sl.slot)}</span>
+                    <span style="font-size:15px;font-weight:850;color:var(--text);">${esc(sl.paraName)}</span>
+                    <span class="pill ${sl.isHighlight ? "pill-gold" : "pill-accent"}">${esc(sl.badge)}</span>
+                  </div>
+                  <span class="pill pill-indigo">字数预算：${esc(sl.budget)}</span>
+                </div>
+
+                <div style="font-size:calc(14.2px * var(--fs));color:var(--text);font-weight:700;margin-bottom:8px;">
+                  🎯 核心任务：${esc(sl.job)}
+                </div>
+
+                <div style="font-size:12.5px;font-weight:800;color:var(--muted);">🔗 推荐零分号逻辑粘合剂 / 开头方式：</div>
+                <div class="conn-list">
+                  ${(sl.connectors || []).map(c => `<span class="conn-chip">${esc(c)}</span>`).join("")}
+                </div>
+
+                <div class="watch-out"><b>⚠️ 避坑提醒：</b>${esc(sl.watchOut)}</div>
+
+                <div style="font-size:12.8px;font-weight:850;color:var(--accent);margin-bottom:4px;">🧩 本句位常用零分号高分句型安排（${(sl.patterns || []).length} 套可选 · 点击朗读或复制）：</div>
+                <div class="pat-grid">
+                  ${(sl.patterns || []).map(pt => `
+                    <div class="pat-card">
+                      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:6px;">
+                        <div style="font-weight:850;font-size:13.8px;color:var(--text);">${esc(pt.name)}</div>
+                        <div style="display:flex;gap:4px;flex-shrink:0;">
+                          <button class="act-btn" data-say="${esc(pt.exampleEn)}" title="朗读例句" style="min-height:28px;padding:2px 8px;">🔊</button>
+                          <button class="act-btn" data-copy="${esc(pt.exampleEn)}" title="复制例句" style="min-height:28px;padding:2px 8px;">📋</button>
+                        </div>
+                      </div>
+                      <div style="font-size:12.4px;color:var(--muted);"><b>适用：</b>${esc(pt.fitFor)}</div>
+                      <div class="pat-formula">${esc(pt.formula)}</div>
+                      <div class="pat-ex-en">${esc(pt.exampleEn)}</div>
+                      <div class="pat-ex-zh">${esc(pt.exampleZh)}</div>
+                    </div>
+                  `).join("")}
+                </div>
               </div>
             `).join("")}
           </div>
 
-          ${(pe.makeovers || []).map(mk => `
-            <div style="background:var(--surface-2);border-radius:16px;padding:18px;margin-bottom:14px;">
-              <h3 style="font-size:15.5px;font-weight:850;margin-bottom:10px;color:var(--accent);">${esc(mk.topic)}</h3>
-              <div class="cut-bad" style="margin-bottom:10px;">
-                <div style="font-weight:850;margin-bottom:4px;">${esc(mk.beforeLabel)}</div>
-                <div style="font-family:var(--serif);font-size:calc(15px * var(--fs));margin-bottom:5px;">${esc(mk.beforeText)}</div>
-                <div style="font-size:12.8px;opacity:0.9;">病灶：${esc(mk.beforeProblem)}</div>
-              </div>
-              <div style="background:var(--surface);border:1px solid color-mix(in srgb,var(--emerald) 30%,var(--border));border-radius:13px;padding:14px 16px;">
-                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
-                  <b style="color:var(--emerald);font-size:14px;">${esc(mk.afterLabel)}</b>
-                  <button class="act-btn" data-say="${esc(mk.afterParts.map(x => x.text).join(" "))}">🔊 朗读改造后段落</button>
+          <!-- C. 12 High-Score Zero-Semicolon Pattern Placement Matrix -->
+          <div class="panel">
+            <h2 class="sec-h"><span class="pill pill-indigo">速查矩阵</span> 12 大常用零分号高分句型「位置安排总表」</h2>
+            <p class="sub-p">不知道背过的倒装、强调、分词、非限制性定语从句到底该插在哪一句？直接按这张位置表对号入座：</p>
+
+            <div class="filter-pills">
+              ${matrixCats.map(cat => `<button class="filter-pill ${bpMatrixCat === cat ? "active" : ""}" data-mcat="${esc(cat)}">${esc(cat)}</button>`).join("")}
+            </div>
+
+            ${filteredMatrix.map(pm => `
+              <div class="matrix-card">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:7px;">
+                  <div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap;">
+                    <span class="pill pill-gold">最佳槽位：${esc(pm.bestSlots)}</span>
+                    <span class="pill pill-accent">${esc(pm.category)}</span>
+                    <b style="font-size:15px;color:var(--text);">${esc(pm.name)}</b>
+                  </div>
+                  <div style="display:flex;gap:5px;">
+                    <button class="act-btn" data-say="${esc(pm.exampleEn)}" style="min-height:30px;padding:3px 9px;">🔊 朗读示范</button>
+                    <button class="act-btn" data-copy="${esc(pm.exampleEn)}" style="min-height:30px;padding:3px 9px;">📋</button>
+                  </div>
                 </div>
-                ${mk.afterParts.map(pt => `
-                  <div style="margin-bottom:7px;line-height:1.68;">
-                    <span class="pill pill-accent" style="margin-right:6px;">${esc(pt.tag)}</span>
-                    <span style="font-family:var(--serif);font-size:calc(16px * var(--fs));">${esc(pt.text)}</span>
+                <div class="pat-formula" style="margin-bottom:7px;">公式：${esc(pm.formula)}</div>
+                <div style="font-size:calc(13.2px * var(--fs));color:var(--text-2);margin-bottom:4px;"><b>什么时候用：</b>${esc(pm.whenToUse)}</div>
+                <div style="font-size:calc(13px * var(--fs));color:var(--rose);margin-bottom:8px;"><b>⚠️ 高频避坑：</b>${esc(pm.pitfall)}</div>
+                <div style="background:var(--surface);border-radius:10px;padding:9px 12px;border:1px solid var(--border);">
+                  <div class="pat-ex-en">${esc(pm.exampleEn)}</div>
+                  <div class="pat-ex-zh" style="margin-top:3px;">${esc(pm.exampleZh)}</div>
+                </div>
+              </div>
+            `).join("")}
+          </div>
+
+          <!-- D. 3 Live 2026.6 Zero-Semicolon Assembled Samples -->
+          ${curSample ? `
+            <div class="panel">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
+                <div>
+                  <h2 class="sec-h" style="margin-bottom:4px;"><span class="pill pill-emerald">整篇实操</span> 2026.6 三套真题 · S1–S10 零分号组装样板</h2>
+                  <div style="font-size:13.4px;color:var(--text-2);">直观感受同一张 10 句零分号施工图，如何丝滑拼出 3 篇截然不同的 ~185 词 14 分成品！</div>
+                </div>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  ${samples.map((sm, i) => `
+                    <button class="btn btn-sm ${i === bpSampleIdx ? "btn-primary" : "btn-outline"}" data-bpsample="${i}">${esc(sm.tag)}</button>
+                  `).join("")}
+                </div>
+              </div>
+
+              <div style="background:var(--surface-2);border-left:4px solid var(--accent);border-radius:12px;padding:12px 15px;margin-bottom:12px;">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:5px;">
+                  <b style="font-size:15px;color:var(--text);">${esc(curSample.title)}</b>
+                  <span class="pill pill-emerald">${curSample.wordCount} 词 · 全程 0 分号</span>
+                </div>
+                <div style="font-family:var(--serif);font-size:calc(14.8px * var(--fs));color:var(--text);margin-bottom:6px;"><b>给定首句：</b>${esc(curSample.prompt)}</div>
+                <div style="font-size:12.8px;color:var(--accent);font-weight:750;margin-bottom:3px;">🔗 ${esc(curSample.corpusLinks)}</div>
+                <div style="font-size:13px;color:var(--text-2);">🔪 <b>架构思路：</b>${esc(curSample.fourCutTip)}</div>
+              </div>
+
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <button class="btn btn-sm ${bpSampleXray ? "btn-primary" : "btn-outline"}" id="btn-bp-xray">🔍 逐句槽位与句型拆解</button>
+                  <button class="btn btn-sm ${!bpSampleXray ? "btn-primary" : "btn-outline"}" id="btn-bp-pure">📖 纯净纸书精读</button>
+                </div>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <button class="act-btn" data-say="${esc(sampleFullText)}">🔊 通篇朗读</button>
+                  <button class="act-btn" id="btn-bp-stop">⏹</button>
+                  <button class="act-btn" data-copy="${esc(sampleFullText)}">📋 复制全文</button>
+                </div>
+              </div>
+
+              ${bpSampleXray ? `
+                ${curSample.paragraphs.map(p => `
+                  <div class="xray-para">
+                    <div class="xray-para-head">${esc(p.label)}</div>
+                    ${p.sentences.map(s => `
+                      <div class="xray-sent">
+                        <div class="xray-sent-top">
+                          <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+                            <span class="pill ${s.slot.includes("⭐") ? "pill-gold" : "pill-accent"}">${esc(s.slot)} · ${esc(s.role)}</span>
+                            <span class="pill pill-indigo">${esc(s.patternUsed)}</span>
+                          </div>
+                          <button class="act-btn" data-say="${esc(s.en)}" style="min-height:30px;padding:3px 9px;">🔊 朗读</button>
+                        </div>
+                        <div class="xray-en">${esc(s.en)}</div>
+                        <div class="xray-zh">${esc(s.zh)}</div>
+                      </div>
+                    `).join("")}
                   </div>
                 `).join("")}
-              </div>
-            </div>
-          `).join("")}
-        </div>
-
-        <div class="panel">
-          <h2 class="sec-h"><span class="pill pill-violet">第三课 · 下</span> 4 招阅卷官最爱的“隐性连贯术”</h2>
-          ${(st.cohesionMastery || []).map(cm => `
-            <div style="background:var(--surface-2);border-radius:16px;padding:18px;margin-bottom:14px;">
-              <h3 style="font-size:15.5px;font-weight:850;color:var(--accent);margin-bottom:6px;">${esc(cm.num)} · ${esc(cm.title)}</h3>
-              <p style="font-size:calc(13.8px * var(--fs));color:var(--text-2);margin-bottom:10px;">${esc(cm.principle)}</p>
-              ${cm.badExample ? `
-                <div class="cut-bad" style="margin-bottom:7px;">❌ 断裂句群：<span style="font-family:var(--serif)">${esc(cm.badExample)}</span></div>
-                <div class="cut-good" style="margin-bottom:7px;">✅ 接力连贯：<span style="font-family:var(--serif)">${esc(cm.goodExample)}</span></div>
-                <div style="font-size:13px;color:var(--text-2);">💡 ${esc(cm.note)}</div>
-              ` : ""}
-              ${cm.shellNouns ? `
-                <div class="table-wrap">
-                  <table class="clean-tbl">
-                    <thead><tr><th>学术摘要名词回指（点击朗读）</th><th>中文含义</th><th>适用场景</th></tr></thead>
-                    <tbody>
-                      ${cm.shellNouns.map(sn => `
-                        <tr>
-                          <td><button class="act-btn" data-say="${esc(sn.phrase.split("/")[0].trim())}" style="font-family:var(--serif);color:var(--accent);">🔊 ${esc(sn.phrase)}</button></td>
-                          <td><b>${esc(sn.zh)}</b></td>
-                          <td>${esc(sn.use)}</td>
-                        </tr>
-                      `).join("")}
-                    </tbody>
-                  </table>
-                </div>
-              ` : ""}
-              ${cm.matrix ? `
-                <div class="table-wrap">
-                  <table class="clean-tbl">
-                    <thead><tr><th>逻辑功能</th><th>❌ 戒掉机械套词</th><th>✅ 14 分语义级过渡</th></tr></thead>
-                    <tbody>
-                      ${cm.matrix.map(m => `
-                        <tr>
-                          <td><b>${esc(m.fn)}</b></td>
-                          <td style="color:var(--rose);text-decoration:line-through">${esc(m.avoid)}</td>
-                          <td style="font-family:var(--serif);font-weight:700;color:var(--accent)">${esc(m.use)}</td>
-                        </tr>
-                      `).join("")}
-                    </tbody>
-                  </table>
-                </div>
-              ` : ""}
-              ${cm.hooks ? `
-                <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;">
-                  ${cm.hooks.map(hk => `
-                    <div style="background:var(--surface);border-radius:12px;padding:12px 14px;border-left:3.5px solid var(--gold);">
-                      <div style="font-weight:850;font-size:13.8px;color:var(--gold);margin-bottom:4px;">${esc(hk.spot)}</div>
-                      <div style="font-size:calc(13.4px * var(--fs));color:var(--text-2);">${esc(hk.move)}</div>
+              ` : `
+                <div class="essay-paper">
+                  ${curSample.paragraphs.map(p => `
+                    <div class="essay-para-block">
+                      <p class="essay-serif">
+                        ${p.sentences.map(s => `<span class="essay-sent" data-say="${esc(s.en)}" title="轻触朗读此句">${esc(s.en)} </span>`).join("")}
+                      </p>
                     </div>
                   `).join("")}
                 </div>
-              ` : ""}
+              `}
             </div>
-          `).join("")}
-        </div>
-      `;
-      stage.querySelectorAll("[data-say]").forEach(b => b.onclick = () => speak(b.dataset.say));
+          ` : ""}
+        `;
+      } else if (structureSub === "skeletons") {
+        bodyHtml = `
+          <div class="panel">
+            <h2 class="sec-h"><span class="pill pill-accent">第三课 · 上</span> 三套高弹性“反模板”逻辑骨架</h2>
+            <p class="sub-p">${esc(st.subtitle)}</p>
+            ${(st.skeletons || []).map((sk, idx) => `
+              <div class="skel-card ${idx === 1 ? "sk2" : idx === 2 ? "sk3" : ""}">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+                  <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                    <span class="pill ${idx === 0 ? "pill-accent" : idx === 1 ? "pill-gold" : "pill-indigo"}">${esc(sk.code)}</span>
+                    <h3 style="font-size:16.5px;font-weight:850;">${esc(sk.name)}</h3>
+                  </div>
+                  <span class="pill pill-emerald">${esc(sk.share)}</span>
+                </div>
+                <div style="font-size:calc(13.8px * var(--fs));color:var(--text-2);margin-bottom:6px;"><b>适用题型：</b>${esc(sk.fitFor)}</div>
+                <div style="font-size:13px;background:var(--surface-2);padding:8px 12px;border-radius:9px;font-weight:750;color:var(--accent);">📐 ${esc(sk.formula)}</div>
+                <div class="skel-parts">
+                  ${sk.paragraphs.map(p => `
+                    <div class="skel-part">
+                      <div style="font-weight:850;color:var(--text);margin-bottom:6px;">${esc(p.part)}</div>
+                      ${p.steps.map(s => `<div style="margin-bottom:4px;color:var(--text-2);line-height:1.58;">${esc(s)}</div>`).join("")}
+                    </div>
+                  `).join("")}
+                </div>
+                <div style="font-size:12.5px;color:var(--muted);margin-top:10px;font-weight:700;">🩺 对应真题手术台：${esc(sk.realCases)}</div>
+              </div>
+            `).join("")}
+          </div>
+        `;
+      } else if (structureSub === "peel") {
+        bodyHtml = `
+          <div class="panel">
+            <h2 class="sec-h"><span class="pill pill-gold">第三课 · 中</span> 主体段「PEEL 四步多米诺推进引擎」</h2>
+            <p class="sub-p">${esc(pe.intro || "")}</p>
+            <div class="peel-steps">
+              ${(pe.steps || []).map(s => `
+                <div class="peel-step">
+                  <div style="display:flex;align-items:center;margin-bottom:6px;">
+                    <span class="peel-letter">${esc(s.letter)}</span>
+                    <span style="font-weight:850;font-size:14.2px;">${esc(s.name)}</span>
+                  </div>
+                  <div style="font-size:calc(13.4px * var(--fs));color:var(--text-2);line-height:1.6;">${esc(s.desc)}</div>
+                </div>
+              `).join("")}
+            </div>
+
+            ${(pe.makeovers || []).map(mk => `
+              <div style="background:var(--surface-2);border-radius:16px;padding:18px;margin-bottom:14px;">
+                <h3 style="font-size:15.5px;font-weight:850;margin-bottom:10px;color:var(--accent);">${esc(mk.topic)}</h3>
+                <div class="cut-bad" style="margin-bottom:10px;">
+                  <div style="font-weight:850;margin-bottom:4px;">${esc(mk.beforeLabel)}</div>
+                  <div style="font-family:var(--serif);font-size:calc(15px * var(--fs));margin-bottom:5px;">${esc(mk.beforeText)}</div>
+                  <div style="font-size:12.8px;opacity:0.9;">病灶：${esc(mk.beforeProblem)}</div>
+                </div>
+                <div style="background:var(--surface);border:1px solid color-mix(in srgb,var(--emerald) 30%,var(--border));border-radius:13px;padding:14px 16px;">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
+                    <b style="color:var(--emerald);font-size:14px;">${esc(mk.afterLabel)}</b>
+                    <button class="act-btn" data-say="${esc(mk.afterParts.map(x => x.text).join(" "))}">🔊 朗读改造后段落</button>
+                  </div>
+                  ${mk.afterParts.map(pt => `
+                    <div style="margin-bottom:7px;line-height:1.68;">
+                      <span class="pill pill-accent" style="margin-right:6px;">${esc(pt.tag)}</span>
+                      <span style="font-family:var(--serif);font-size:calc(16px * var(--fs));">${esc(pt.text)}</span>
+                    </div>
+                  `).join("")}
+                </div>
+              </div>
+            `).join("")}
+          </div>
+        `;
+      } else {
+        bodyHtml = `
+          <div class="panel">
+            <h2 class="sec-h"><span class="pill pill-violet">第三课 · 下</span> 4 招阅卷官最爱的“隐性连贯术”</h2>
+            ${(st.cohesionMastery || []).map(cm => `
+              <div style="background:var(--surface-2);border-radius:16px;padding:18px;margin-bottom:14px;">
+                <h3 style="font-size:15.5px;font-weight:850;color:var(--accent);margin-bottom:6px;">${esc(cm.num)} · ${esc(cm.title)}</h3>
+                <p style="font-size:calc(13.8px * var(--fs));color:var(--text-2);margin-bottom:10px;">${esc(cm.principle)}</p>
+                ${cm.badExample ? `
+                  <div class="cut-bad" style="margin-bottom:7px;">❌ 断裂句群：<span style="font-family:var(--serif)">${esc(cm.badExample)}</span></div>
+                  <div class="cut-good" style="margin-bottom:7px;">✅ 接力连贯：<span style="font-family:var(--serif)">${esc(cm.goodExample)}</span></div>
+                  <div style="font-size:13px;color:var(--text-2);">💡 ${esc(cm.note)}</div>
+                ` : ""}
+                ${cm.shellNouns ? `
+                  <div class="table-wrap">
+                    <table class="clean-tbl">
+                      <thead><tr><th>学术摘要名词回指（点击朗读）</th><th>中文含义</th><th>适用场景</th></tr></thead>
+                      <tbody>
+                        ${cm.shellNouns.map(sn => `
+                          <tr>
+                            <td><button class="act-btn" data-say="${esc(sn.phrase.split("/")[0].trim())}" style="font-family:var(--serif);color:var(--accent);">🔊 ${esc(sn.phrase)}</button></td>
+                            <td><b>${esc(sn.zh)}</b></td>
+                            <td>${esc(sn.use)}</td>
+                          </tr>
+                        `).join("")}
+                      </tbody>
+                    </table>
+                  </div>
+                ` : ""}
+                ${cm.matrix ? `
+                  <div class="table-wrap">
+                    <table class="clean-tbl">
+                      <thead><tr><th>逻辑功能</th><th>❌ 戒掉机械套词</th><th>✅ 14 分语义级过渡</th></tr></thead>
+                      <tbody>
+                        ${cm.matrix.map(m => `
+                          <tr>
+                            <td><b>${esc(m.fn)}</b></td>
+                            <td style="color:var(--rose);text-decoration:line-through">${esc(m.avoid)}</td>
+                            <td style="font-family:var(--serif);font-weight:700;color:var(--accent)">${esc(m.use)}</td>
+                          </tr>
+                        `).join("")}
+                      </tbody>
+                    </table>
+                  </div>
+                ` : ""}
+                ${cm.hooks ? `
+                  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;">
+                    ${cm.hooks.map(hk => `
+                      <div style="background:var(--surface);border-radius:12px;padding:12px 14px;border-left:3.5px solid var(--gold);">
+                        <div style="font-weight:850;font-size:13.8px;color:var(--gold);margin-bottom:4px;">${esc(hk.spot)}</div>
+                        <div style="font-size:calc(13.4px * var(--fs));color:var(--text-2);">${esc(hk.move)}</div>
+                      </div>
+                    `).join("")}
+                  </div>
+                ` : ""}
+              </div>
+            `).join("")}
+          </div>
+        `;
+      }
+
+      stage.innerHTML = subTabsHtml + bodyHtml;
+
+      stage.querySelectorAll("[data-stsub]").forEach(b => b.onclick = () => {
+        structureSub = b.dataset.stsub;
+        renderStructure();
+      });
+      stage.querySelectorAll("[data-bpfilter]").forEach(b => b.onclick = () => {
+        bpParaFilter = b.dataset.bpfilter;
+        renderStructure();
+      });
+      stage.querySelectorAll("[data-mcat]").forEach(b => b.onclick = () => {
+        bpMatrixCat = b.dataset.mcat;
+        renderStructure();
+      });
+      stage.querySelectorAll("[data-bpsample]").forEach(b => b.onclick = () => {
+        bpSampleIdx = Number(b.dataset.bpsample);
+        renderStructure();
+      });
+      const bpXrayBtn = document.getElementById("btn-bp-xray");
+      const bpPureBtn = document.getElementById("btn-bp-pure");
+      const bpStopBtn = document.getElementById("btn-bp-stop");
+      if (bpXrayBtn) bpXrayBtn.onclick = () => { bpSampleXray = true; renderStructure(); };
+      if (bpPureBtn) bpPureBtn.onclick = () => { bpSampleXray = false; renderStructure(); };
+      if (bpStopBtn) bpStopBtn.onclick = () => { if ("speechSynthesis" in window) window.speechSynthesis.cancel(); };
+
+      stage.querySelectorAll("[data-say]").forEach(el => {
+        el.onclick = () => {
+          if (el.classList.contains("essay-sent")) {
+            stage.querySelectorAll(".essay-sent.speaking").forEach(x => x.classList.remove("speaking"));
+            el.classList.add("speaking");
+          }
+          speak(el.dataset.say);
+        };
+      });
+      stage.querySelectorAll("[data-copy]").forEach(b => b.onclick = () => copyText(b.dataset.copy));
     }
 
     // ================= 4. 8 REAL EXAM SURGICAL CASES =================
